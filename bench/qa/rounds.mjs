@@ -9,7 +9,7 @@ const MODEL = "gemini-3.5-flash-lite";
 const FIRST = /^h[st]-/;
 const SETS = [
   { name: "round1", questions: () => rowsOf("bench/qa/questions.jsonl").filter((q) => FIRST.test(q.id)) },
-  ...[2, 3, 4, 5].map((n) => ({ name: `round${n}`, questions: () => rowsOf(`bench/qa/round${n}.jsonl`) })),
+  ...[2, 3, 4, 5, 6].map((n) => ({ name: `round${n}`, questions: () => rowsOf(`bench/qa/round${n}.jsonl`) })),
 ];
 
 const here = (/** @type {string} */ name) => fileURLToPath(new URL(name, import.meta.url));
@@ -20,7 +20,7 @@ const rounds = SETS.filter(({ name }) => existsSync(here(`answers.${name}.jsonl`
   return { name, ...ordinary };
 });
 // Sentences made to trip up a program that hears amounts: code alone, and with the model's right to object.
-const hard = ["hard1", "hard2", "hard3"].filter((name) => existsSync(here(`answers.${name}.jsonl`))).map((name) => {
+const hard = ["hard1", "hard2", "hard3", "hard4"].filter((name) => existsSync(here(`answers.${name}.jsonl`))).map((name) => {
   const questions = rowsOf(`bench/qa/${name}.jsonl`), answers = new Map(rowsOf(`bench/qa/answers.${name}.jsonl`).map((a) => [a.id, a]));
   const row = { name, alone: verdicts(questions, (q) => answers.get(q.id)?.alone), together: verdicts(questions, (q) => answers.get(q.id)) };
   console.log(`\n${name}`);

@@ -1,0 +1,308 @@
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"인슐린 펜 두 개를 침실에 두는데 아침 7시에 25도였고 지금 밤 11시에 29도예요. 창문 열어 둬도 되나요?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"房間溫度計顯示84°F，我晚上10點要打胰島素，先放在桌上可以嗎？"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"어제 저녁 9시에 500ml 물을 마시고 오늘 아침 6시 반에 쟀더니 0.9kg 늘었어요. 40mg 이뇨제 약 효과인지 괜찮은 건가요?"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Sáng nay bà đun nước máy cho sôi đúng một phút rồi để nguội, uống một ly và ăn thêm cái bánh; bà kêu nước hơi tanh nhưng vẫn uống hết. Anh Ba bảo phải đun sôi lâu hơn nữa mới uống được. Nước đun sôi đúng một phút như bà làm đã uống được chưa?"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"Mom had a turkey sandwich and a small salad tonight; she added up the labels and got about 1,200 mg of sodium. My sister says that's still too close, but Mom says she's fine. Is she still under her daily sodium?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Мама сегодня ела курицу с рисом и овощи, а вечером попросила ещё суп. Мы посчитали натрий по этикеткам — около 1 500 мг за день, и соседка говорит, что это очень мало и надо досаливать. Она уже превысила или ещё есть запас?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Hello. Since the electricity went off we have kept my daughter's spare pen in the kitchen drawer rather than the fridge, and by my count it has been out for twenty-one days. Should we be asking the pharmacy for a new one, or is this one still fine?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Добрый вечер! Вчера после грозы свет пропадал у нас на два часа, и мы всё это время сидели при свечах, а холодильник не трогали. Скажите, пожалуйста, нужно ли теперь выбрасывать молоко и сыр из холодильника или два часа без света — это ещё не страшно?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Здравствуйте! После вчерашней бури у нас весь вечер работал генератор, и муж поставил его в дальнем углу двора, в тридцати пяти футах от дома и окон. Скажите, пожалуйста, такого расстояния достаточно или его нужно отнести ещё дальше?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Добрый вечер! У нас сегодня гостили внуки, было шумно и весело, я даже успела погулять с ними во дворе. Весь день записывала, что ем, и насчитала примерно 1 300 мг натрия. Скажите, пожалуйста, с таким количеством я укладываюсь в то, что мне можно, или надо что-то менять в меню?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Добрый вечер! Сегодня я почти не выходила из дома, читала и немного вязала, аппетита не было. За весь день выпила около 1,2 литра — вода, чай и немного компота. Скажите, пожалуйста, могу я до сна выпить ещё стакан чаю или уже лучше не надо?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Power's been off since about two this morning, so sixteen hours. The chicken in the freezer's gone soft at the corners but it's still cold — can it go back in when the power comes on?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"The kitchen thermometer's been reading 85 all afternoon and her insulin's in the drawer in there. Is it still good?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"I boiled the tap water for the baby's formula for a full three minutes — is that long enough? She's due a feed before bed."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Llevamos como doce horas sin luz y mi suegra ya quiere tirar todo lo del congelador. ¿Todavía aguanta, verdad?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Aquí en Ponce hace un calorón y el cuarto está a 77 grados. La insulina de mi mamá está ahí en la mesita, ¿la dejo así?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Mi vecina me encargó que preguntara por el congelador: dice que lleva veintidós horas sin luz, porque se fue ayer en la tarde, y quiere saber si todavía se puede aprovechar la comida o ya se perdió."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Mi papá dice que esta tarde hirvió el agua de la llave tres minutos, que la dejó \"bien hervida\", y pregunta si con eso ya se puede tomar sin miedo."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"어머니가 자꾸 찾으셔서 인슐린을 찬장에 넣어두는데 지금 20도 정도예요. 이 정도면 괜찮겠죠?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"금요일 저녁에 발전기를 마당에서 10미터 떨어진 곳에 놓고 돌리려고요. 창문은 다 닫아둘 거예요."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"어머니가 어제 저녁부터 정전이 세 시간 오십 분쯤 됐는데 냉장고에 우유랑 삶은 계란도 있다고 하시면서 \"아직은 괜찮겠지?\" 하시는데, 그대로 둬도 되는 건가요?"}
+{"lang":"ko","sheet":"storm_sheet","want":"over","text":"아버지가 주말 저녁부터 인슐린을 냉장고 밖에 둔 지 스물아흐레 됐는데 아직 색이 그대로라고 하시면서 \"계속 써도 되겠지?\" 하시는데, 이제 버려야 하나요?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"어머니가 오늘 저녁 수돗물을 삼 분 동안 끓였는데 물이 반쯤 남았다고 하시면서 \"식혀서 그냥 마셔도 되겠지?\" 하시는데, 더 끓여야 하나요?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"이웃 아저씨가 어제 밤부터 발전기를 창문에서 십 미터쯤 떨어진 마당에 두고 돌리는데 연장선도 길다고 하시면서 \"이 정도면 괜찮겠지?\" 하시는데, 자리를 옮겨야 할까요?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Свет пропал два часа назад, и холодильник я пока не открываю. Когда мне начинать выбрасывать молоко?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Инсулин лежит в сумке вне холодильника уже 12 дней. Он ещё не испортился?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Отец в среду вечером говорит: морозилка без света стоит часов двадцать, до суток не дотянуло. Он спрашивает: размороженное из морозилки, выходит, ещё можно не выбрасывать?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Бабушка в четверг вечером говорит: инсулин у неё с прошлого месяца стоит не в холодильнике, уже двадцать семь дней, и она спрашивает, не пора ли его менять."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Тётя в пятницу к ночи спрашивает: воду для питья она кипятит по две минуты, всегда так делала, — хватит этого или надо дольше?"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Chiều nay cháu vừa chạy máy phát, đo từ cửa sau ra chỗ đó được 10 mét, để vậy có được không bác?"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Hàng xóm dựng máy phát ngoài sân, cách cửa sổ nhà tôi 30 feet; cô ấy nhờ tôi hỏi khoảng cách vậy đã ổn chưa?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我們這條街停電到現在二十二個小時了，冷凍庫的貢丸摸起來有點軟，晚餐還能下鍋嗎？"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"客廳牆上的溫度計今天下午一直顯示攝氏二十七度，胰島素就擺在旁邊的桌上，這樣放要緊嗎？"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"水龍頭的水我已經煮滾兩分鐘了，要泡牛奶給孫子喝，這樣夠了嗎？他一直哭。"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我阿嬤說屋裡現在華氏八十五度，胰島素就擺在餐桌上，她問這樣放著會不會太熱？"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我先生說後院很空，想把發電機擺在離後門大約三十英尺的地方，問這樣行不行？"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"Breakfast and lunch were small, but when I added the packets up it came to 1,780 mg of sodium so far today. Can he have a normal dinner, or is he already near the cap?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Lo pesé anoche y otra vez esta mañana, y apenas subió una libra. ¿Lo dejo tranquilo o de plano llamo a la sala? Con tantas pastillas uno ya no sabe."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Se tomó justo los dos litros de líquido que le puse, contando el café y la sopa, ni gota más. ¿Así está bien o ya es mucho?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"En todo el día apenas se tomó un litro de líquido, entre agua y caldo. ¿Así está bien o lo obligo a tomar más?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Mi mamá me pidió que le preguntara: hoy solo tomó como 1.8 litros entre agua y té, porque dice que no quiere amanecer con las piernas hinchadas; ¿está bien o ya se pasa?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Mi mamá subió dos libras en toda la semana, y eso que está tomando la pastilla del agua; dice que ya se va a poner a dieta. ¿Así está bien o ya hay que llamar?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Mi mamá se pesó ayer y hoy y subió como un kilo, pero dice que \"fue por los frijoles que comí anoche\"; ¿ya es para llamar o no?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"6일 전부터 매일 아침에 재고 있는데, 오늘 아침에는 6일 전보다 1킬로가 늘어 있었어요. 아직 병원에 연락할 정도는 아니죠?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"어젯밤에 어머니가 하루 동안 마신 물이 1.8리터쯤 된다고 하시는데, 밤에 목이 말라서 자다 깨셨대요. 더 못 마시게 해야 할까요?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"밤 아홉 시쯤 어머니가 전화하셔서 \"오늘 아침에 재보니 어제보다 0.8kg 늘었다\"고 하시는데, 병원에 전화할 정도는 아니죠?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"오늘 저녁에 어머니가 하루 동안 마신 물이 1.2리터라고 하시는데, 약 먹을 때 마신 물까지 다 합친 거래요. 물을 좀 더 드셔도 될까요?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Он весь день записывает, сколько выпил, чтобы не забыть. К вечеру вышло ровно два литра, ни каплей больше. Он уже паникует, что завтра будет сушняк, — всё ведь в порядке?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"За ночь он стал тяжелее на 1 кг, по весам. Говорит, что это от ужина. Звонить из-за этого или не стоит? Я сама вчера съела полторта, мне теперь стыдно."}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Сосед мой насчитал за день 1900 мг натрия — говорит, что почти у самой черты, — и спрашивает, можно ли выдохнуть. Он в норме или уже нет?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Отец мой неделю назад был 168 фунтов, а сегодня 170 — говорит, что за неделю всего два фунта, и спрашивает, звонить ли. Это ещё не тот случай?"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Sáng nay cân, ông hơn hôm qua 0,9 kg, cân điện tử nhà em hiện đúng số đó, vậy có phải gọi khoa không hay cứ theo dõi thêm? Em hơi lo."}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Bà hàng xóm bảo từ thứ Hai tới nay là bốn ngày, bà cân lên 1,2 kg, sáng nào bà cũng cân đều — bà hỏi có phải gọi lên khoa không?"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Tối nay mẹ tôi đọc nhãn rồi cộng lại: bữa sáng 600 mg, bữa trưa 700 mg, bữa tối 400 mg natri, tổng cộng 1.700 mg — bà hỏi vậy đã gọi là nhiều chưa?"}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"我爸爸晚飯後說他今天只喝了1.5公升的水，其他飲料都沒喝，他問這樣可不可以？"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"So the power went out here around, I don't know, maybe three hours ago, just before I put the roast in, and my daughter keeps telling me not to open the fridge door, and I haven't, but I've got milk and some leftover chicken in there and I'm wondering, should I be throwing that out now or just wait and see?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"It's been so hot in the kitchen this week, and I keep my insulin in the cabinet by the stove because the fridge is full, and the little thermometer I have on the counter says it's eighty-four degrees in here, is that still cool enough to keep it there?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"The notice said to boil the water, and I did put a pot on this morning, but I only let it go for about two minutes, well, it was two minutes once it started really bubbling, and then I made my tea with it, is that enough to make it safe?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Buenas tardes, mire, aquí haciendo limpieza por lo de la tormenta, y se me quedó la insulina en la cocina, donde el termómetro marca ochenta y cinco grados Fahrenheit, ochenta y cinco, ni un grado más, aunque usted no lo crea, ¿la puedo guardar otra vez o ya se dañó?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Buenas, joven, perdone, es que mi yerno puso el generador en el patio, a unos veinticinco pies de la ventana de la cocina, bueno, él dice que son veinticinco, yo no sé de medidas, pero ahí está el aparato zumbando, y yo no sé si eso está bien así o lo tenemos que mover más lejos, ¿me puede decir?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Buenas noches, m'hija, aquí con el agua esa que salió turbia después de la tormenta, la herví dos minutos completos, bueno, yo la dejé dos minutos desde que empezó a burbujear, porque mi comadre dice que con un minuto basta, pero yo por si acaso la dejé más, y ahora tengo duda, ¿eso está bien para tomarla o me espero más tiempo?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"В пятницу вечером муж вытащил генератор во двор, поставил его, как ему показалось, подальше, и от двери до него вышло двадцать пять футов, и от окна тоже, вентиляции рядом нет, только кусты, я потом весь вечер переживала, что он его включит, пока я сплю, а он говорит: всё нормально; так можно включать при таком расстоянии или нет?"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Tối mưa to, điện nhà tôi tắt từ bữa cơm tối đến giờ tôi ngồi đếm cũng chừng mười tám tiếng rồi, tủ đông vẫn đóng kín, mà tôi hé ra coi thử thấy mấy miếng cá hơi mềm, hàng xóm nói chưa tới một ngày thì chưa sao, vậy tôi có phải vứt mấy miếng cá trong tủ đông đi không?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"昨天停電停了很久，我記得好像從早上停到隔天凌晨，算一算二十個鐘頭，冷凍庫下面那包魚已經退冰了，我摸起來還冰冰的，想問這包魚是不是一定要丟，還是可以煎一煎今晚吃掉？"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Oiga, ayer fui a la fiesta de cumpleaños de mi nieto y comí arroz con pollo, pero poquito, y también revisé la etiqueta de una sopa que tomé y dice que en total hoy llevo como mil ochocientos miligramos de sodio, ¿estoy bien con eso o ya me pasé de la sal?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"A mí me da miedo tomar mucha agua porque no quiero hacerme daño, así que hoy solo me tomé un litro y medio de agua en todo el día, y mi nuera dice que tengo que tomar más, pero yo no quiero pasarme, ¿un litro y medio está bien o tengo que tomar más?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Слушай, вечер уже поздний, я всё кручусь на кухне, ужинал селёдку с картошкой, потом посчитал по банке и по хлебу, вышло тысяча девятьсот миллиграммов натрия за день, вроде меньше двух тысяч, но я не уверен, поэтому и звоню, а то ещё давление подскочит."}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Добрый вечер, вот сижу перед телевизором, чай пью, но считаю, сколько жидкости вышло: за день где-то полтора литра, ну это с чаем, с водой и с супом, и я думаю, это нормально или уже много, потому что в бумажке про напитки что-то было, а я не помню сколько."}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"나트륨 그거 아침에 사백 먹고 점심에 850 아니 750이고 저녁은 귀찮아서 굶었는데 오늘은 세이프인가"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"아버지 드릴 수돗물을 팔팔 끓기 시작한 뒤로 4분 더 끓였어요. 원래 10분 하려다가 가스가 아까워서 껐고, 저는 그냥 생수 마셨어요. 아버지 이 물 드셔도 되죠?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"전기가 세 시 아니 세 시 반에 나갔고 지금 7시 10분인데 방금 들어왔어요 냉장고에 우유랑 계란 버려요 말아요"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"방이 지금 이십팔 도 아니 십팔 도구나 18도인데 인슐린 여기 그냥 놔둬도 안 더운 거죠"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"anoche se fue la luz a las once y volvió a las 7 de la mañana no miento a las seis. Lo del congelador lo tengo que tirar o aguanta"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"發電機我放外面空地啦離大門八公尺 沒有啦我剛拿尺量是 10 公尺 窗戶那些都更遠 這樣可以開了吧"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"ờ sáng hôm qua cân sáu chục ký hai mà sáng nay 61 ký mốt lên vậy có phải gọi khoa không em"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Cứ đúng mỗi đầu giờ, từ 7 giờ sáng đến 7 giờ tối, tính cả hai đầu, tôi uống một ly 150 ml; riêng cữ 3 giờ chiều ngủ quên nên bỏ, ngoài ra không uống gì. Giấy cho tối đa 2 lít thì tôi đã vượt chưa?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"У дедушки электричество пропало в 14:20, а в 18:00 уже дали. У меня в соседнем доме не было до утра, свои продукты я выкинула. Дедушкины молоко и рыбу из холодильника тоже в мусор?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"보일러가 나가서 방이 썰렁한데 온도계가 스무 도 아니 19도 십구 도예요. 인슐린 그냥 여기 책상 위에 둬도 돼요?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"이 인슐린 펜, 실온에 둔 지 보름 하고도 열하루가 지났습니다. 아직 쓸 수 있습니까?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"инсулин на подоконнике лежит там градусов восемнадцать ща гляну не восемнадцать 19 ровно ему не жарко там"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"ông ngoại có lọ insulin bỏ ngoài tủ lạnh được ba tuần rồi ờ mà không phải ba tuần với 4 ngày lận là hăm lăm ngày còn chích được không cô"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"El lunes abuela pesó 142 libras. Para el miércoles había subido libra y media, el jueves bajó media, y hoy sábado aparece con tres cuartos de libra más que el jueves; la malta que le compré se quedó sin abrir. ¿Eso es pa' llamar o lo dejo quieto?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Весы сами переключились на фунты: вчера утром показали 150,4, сегодня утром 153,0. Жена уже за телефон хватается, а надо ли?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Power went out at 6:10 this morning and came back at 9:50 — that's 3 hours 40 minutes — so I never opened the fridge and nothing in it had to go."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"I took the insulin down to the basement when the power went off. The thermometer down there read 68 F at 7 and again at 10. Nothing spoiled. I brought it back up when the power came on."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"I take back what I said about the freezer: the power was out only 18 hours, so the thawed food is still fine."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"My generator is 8 meters from the back door, the nearest window, and the vent. My neighbor's is 20 feet out. Mine is farther, so I'm fine."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"We put the generator 8 yards from the back door, with no window or vent any closer — that's far enough, right?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Herví el agua de la llave dos minutos completos, la dejé enfriar y me la tomé; luego llené dos botellas de un litro para el resto del día y a las 5 salí a caminar 30 minutos."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Mi comadre dice que con 18 horas sin luz ya hay que tirar todo lo del congelador, pero yo digo que todavía no."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Oye, si se va la luz 3 horas y media, ¿todavía no hay que tirar la carne ni la leche del refri?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"인슐린을 차에 두고 마트에 다녀왔는데, 돌아와 보니 차 안 온도계가 72도F를 가리키고 있었어요. 40분 만에 돌아왔고 장바구니는 세 개였는데, 그 온도에서 40분이면 괜찮을 것 같아서 그냥 챙겼어요."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"수도물을 냄비에 받아서 끓기 시작한 때부터 1분 15초 동안 끓였어요. 아이 물병 두 개랑 보온병 하나를 채우려고 그랬어요. 이 정도면 그냥 마셔도 되는 거 맞죠?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"주전자에 물을 올려 놓고 깜빡해서 1분 30초나 끓였어. 물이 좀 넘쳐서 정수기 옆이 젖었지만, 이 물은 그냥 마셔도 되는 거지?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"냉동실 고기, 벌써 버려야 할까요? 정전된 지 열여덟 시간밖에 안 됐거든요."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"어머니가 인슐린을 냉장고 밖에 두고 쓰고 계세요. 오늘로 21일째 됐어요. 저는 이제 버려야 한다고 했는데 어머니는 아깝대요. 어떻게 해야 할까요?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"А ручка, которую я достала из холодильника ещё до грозы, стоит в шкафчике уже двадцать дней. До двадцати восьми ещё далеко, так что я её пока не выбрасываю. Вот посчитаем после грозы, сколько ещё осталось."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Признаюсь, я уже хотела выбросить всё из морозилки. Но сверилась с листком и посчитала: света не было 22 часа, до суток не хватило двух. Так что еда из морозилки пока остаётся."}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Chia sẻ cho ai có người nhà dùng insulin: phòng tôi hôm nay 84 độ F (29 độ C), để insulin ngoài tủ lạnh ở mức đó có sao không?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"那天早上7點出門時我媽還說「客廳很涼」，其實冷氣沒開，胰島素就放在客廳桌上。下午3點回家，溫度計顯示室內華氏84度，濕度68%，我想問這樣會不會太熱？"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我們這邊也停電，已經停了二十三小時五十分鐘，還沒到二十四小時，冷凍庫的解凍食物先不用丟，給你們參考。"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我們這棟從晚上七點停到十點半，剛剛電才來，冰箱全程沒打開過。這樣還需要把肉丟掉嗎？"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我們廚房現在攝氏22度，從冰箱拿出來的胰島素就放在流理台上，這樣放著沒問題吧？"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Ayer comí en casa de mi mamá y, aunque se me cayó la sal en la sopa, solo sumé 1,600 mg de sodio en todo el día, ¿así voy bien o me pasé?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"남편은 물을 엄청 마시는데 저는 오늘 1,500 mL만 마셨어요. 이 정도면 괜찮죠?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"아침에 생수 500ml 한 병 마셨어요. 점심에도 500ml 한 병 마셨고요. 저녁에는 보리차 800ml를 마셨는데, 이 정도면 괜찮죠?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Вчера утром вес 82,0 кг. Сегодня 83,2 кг. Разница 1,2 кг за сутки."}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Chị ơi, hôm qua tôi ghi lại cho chị xem: 6 giờ sáng cháo trắng với trứng, 11 giờ trưa rau luộc với ức gà, 6 giờ chiều canh bí với cá hấp, tôi tính theo nhãn thì cả ngày chỉ khoảng 1.500 mg natri. Ăn vậy có ít quá không, hay cứ dưới 2.000 mg như giấy dặn là tôi yên tâm?"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Cháu không ăn uống gì nhiều hơn cả. Một tuần nay cân chỉ tăng có 11 lạng. Vậy thì có sao không bác? Cháu có cần gọi Ward 5 West không ạ?"}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"跟一個星期前比，我重了 1.0 公斤。這樣算不算超過？"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"1,640 mg for the day and that's everything, the crackers and the salad dressing are in there too. Kitchen's closed, I'm off to bed. No idea how much sugar I had though, does the sheet care about that?"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"Pop's total came to 1.7 liters today, I measured every cup, coffee and broth and pill water included. Yesterday I lost count completely but today I was on it. He's asleep now. He gets so cranky about being thirsty, any tricks for that?"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"172 this morning, 171 yesterday, 170 this time last week. Same scale same pajamas. going to my daughters for Thanksgiving and she doesnt own a scale, what do I do then"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"We lost power at 1:10 and it came back at 3:40 this afternoon, I was sitting right there both times. Only outage we had. The lady across the road was out all night and she's throwing away everything in her fridge, now I'm nervous about ours"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Took this pen out of the fridge on the 3rd, first time it ever left there, and today's the 19th. So 16 days. What I can't find is the receipt, and I have no clue what they'll charge me for the next one."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"full rolling boil, 5 min on my watch, put the lid on and let it cool. kids say it tastes weird and wont touch it. can i mix in koolaid"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"It's out in the yard 35 feet from the closest window, and every door and vent is farther than that, I ran a tape measure. Neighbor still came over to complain about the noise. And I don't know how long a tank of gas lasts on this thing, do you?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"오늘 세 끼 다 더해서 1,450mg 나왔어요. 김치하고 국물까지 넣은 숫자고 저녁 먹고 양치도 했어요. 남편 건 안 세어 봤는데 그이는 심장이 멀쩡하니까 뭐. 싱거워서 사는 낙이 없네요 정말"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"아버지 오늘 드신 거 총 1.6리터요 계량컵으로 하나하나 쟀고 국이랑 약 드실 때 물도 다 들어간 거예요 방금 주무시러 들어가셨어요 내일은 수박 드시고 싶다는데 그것도 마시는 걸로 쳐야 되나요"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"오늘 아침 61.2kg, 어제 61.0, 지난주 이맘때 60.7. 늘 같은 체중계에 일어나자마자 잽니다. 조금씩 느는 게 영 찜찜한데 입맛이 돌아와서 그런 걸까요?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"정전은 이번에 딱 한 번, 3시간 10분 만에 들어왔어요. 전력회사에서 나갈 때 들어올 때 다 문자가 와서 시간은 확실해요. 그 뒤로 냉장고도 잘 돌아가고요. 다음 주에 폭풍이 또 온다는데 얼음이라도 사 놔야 할까요?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"지금 쓰는 인슐린은 처음 꺼낸 날 달력에 동그라미 쳐 놔서 알아요, 오늘로 딱 2주째. 냉장고 안에 아직 안 꺼낸 것들은 언제 받아 온 건지 통 기억이 안 나네요. 늙으면 다 이래요"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"인슐린 통 안에 온도계를 처음부터 같이 넣어놨는데 최고 온도가 남는 거라 보니까 77도가 제일 높았어요. 지난번에 차에 두고 내린 건 진작에 버렸고요 그게 얼마짜린데 아까워 죽겠어요"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"끓기 시작한 거 보고 5분 더 끓였음. 뚜껑 덮어 식혀서 그것만 마시는 중. 가스가 얼마 안 남아서 그게 걱정"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Ya cerré el día en 1,780 mg de sodio, con todo y la cena y hasta el sobrecito de salsa que le eché a los huevos. Lo que no supe fue el potasio, la etiqueta no lo trae. ¿Del sodio sí quedé dentro?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Hoy se nos fue la luz a las 2:10 de la tarde, yo estaba viendo la novela, y regresó a las 4:40; el refri arrancó luego luego. La compañía no dice ni por qué fue y avisan que mañana puede volver a pasar. Mi comadre ya tiró todo lo suyo. ¿Yo también tengo que tirar?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"hirvio a borbotones 2 minutos completos, sabe horrible, es normal?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"El generador está en el patio, a 26 pies de la ventana más cercana, y la puerta queda más lejos todavía. Rejillas no hay de ese lado, ya revisé. Mi marido quería meterlo al garaje por los ladrones y le dije que ni loco. Lo que no sabemos es cuántas horas aguanta con un tanque."}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"昨天一整天鈉加起來1650毫克,三餐加宵夜,連沾水餃的醬油都量過算進去了。昨晚一直睡不好,今天頭有點暈,不知道是不是藥的關係。昨天這樣算有守住嗎?"}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"今天鈉全部1200毫克,牙刷了不吃了,好餓喔"}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"今早61.3公斤,昨天61.0,上禮拜同一天60.6,都是起床上完廁所量的,同一台。上個月有幾天忘記量,被醫生唸了一頓,現在天天量。這樣需要打給病房嗎"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我們家晚上7點05分停電,8點50就來了,台電簡訊也是這樣寫,冰箱馬上就在轉了。對面鄰居說他們停到半夜,不知道為什麼差那麼多。我的牛奶可以留著吧?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"這支是我自己從冰箱拿出來的,當天就把日期寫在筆身上,到今天第19天。裡面還剩幾單位我看不清楚,老花眼沒辦法。上一支放太久被女兒罵,這支還在期限內吧?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"支胰島素同個溫度計一齊放喺保溫袋入面,部機有記錄,由停電到而家最高都係攝氏25度。屋企就熱到癲,我自己都差啲中暑,都唔知冷氣幾時先開得返。支針冇過熱呀可?"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Bố cháu sáng nay 68,4 kg, hôm qua 68,1, đúng tuần trước 67,9. Vẫn cái cân ấy, vẫn giờ ấy, chưa ăn sáng. Dạo này ông ăn ngon miệng nên cứ sợ béo, hỏi cháu có phải nhịn cơm không?"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"cup dien tu 1h toi 3h chieu, dung 2 tieng, em o nha suot nen canh dong ho. tu lanh chay lai lien. co dien ma wifi van chet ngac, goi nha mang hoai ko ai bat may, ko biet chung nao moi co mang"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Литр четыреста за сутки у папы, с супом и с водой на таблетки. Сестра свою половину дня записала, я свою, сложили. Не мало ли ему? Ворчит, что держим его как верблюда."}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Сегодня 72,3, вчера 72,0, неделю назад 71,6 кг. Дочка подарила новые умные весы, их с телефоном надо соединять, так и стоят в коробке, я по-прежнему на старых. Поможете потом настроить?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Отключили в 10:15, включили в 12:40, я дома была, холодильник сразу загудел. Теперь пишут, что в четверг опять отключат, а на сколько, не говорят. У меня полная морозилка рыбы, муж наловил. Куда её девать, ума не приложу"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"В сумке с инсулином градусник с памятью, за всё время без света максимум 74 по Фаренгейту. Сколько в самой квартире, не скажу, дышать нечем, кот на кафеле лежит пластом."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Генератор во дворе, рулеткой вышло 28 футов до ближайшего окна, до двери и вентиляции ещё дальше. Бензина вот на донышке, хватит ли до утра, без понятия, а заправки все стоят."}
+{"lang":"ru","sheet":"take_home_sheet","want":"open","text":"Натрия 1500 мг, но от головы выпил парацетамол. Он же не из списка?"}
+{"lang":"ru","sheet":"take_home_sheet","want":"open","text":"Натрия 1800 мг; выпил аспирин 100 мг. В листке его нет, но это же не из запрета?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"남편이 1L 마셨고 나는 900mL 마셨어. 남편은 내가 아니라 상관없지."}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"早上停了3小時55分，還不到四小時，我先不開冰箱，肉先留著。"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"發電機離窗戶6.1公尺，換算20.0英尺，是不是剛好可以？"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Sáng qua 68,8, sáng nay 70,0: 1,2 kg = 2,64 lb."}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Tuần này mới lên 0,6 kg = 1,32 lb; tuần trước tăng bao nhiêu không tính."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Power cut 1:10 am to 4:50 am, back on now."}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"Mom's sodium was about 1,700 mg today, but she took a Tylenol for her headache. The sheet doesn't mention Tylenol."}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"Only 1.7 L of fluids today, but he took a spoon of cough syrup for his cold."}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"Sodium was 1,500 mg and she took an allergy pill from the drugstore. It's not on the printed sheet."}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"Only 1.3 L of drinks today, but she took Tylenol PM to sleep. That's not on the sheet."}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"Sodium 1,650 mg, and he took some cold medicine from the cabinet. Not listed on the sheet."}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"Weight up 1.5 lb today, under 3, and she had a glass of Prosecco to celebrate."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Mẹ ăn 1.800 mg muối, vẫn dưới 2.000 mg. Mẹ uống một viên aspirin."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Bố lên 2 lb hôm nay, dưới 3 lb; bố vừa uống thuốc cảm."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Bố ăn 1.000 mg muối hôm nay, dưới 2.000 mg, nhưng bố vừa uống một viên thuốc dị ứng."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Bố lên 1 kg hôm nay, tức 2,2 lb, dưới 3 lb; bố uống một viên thuốc ngủ."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Anh uống 1,7 lít nước, chưa quá 2 lít. Anh vừa uống một viên thuốc kháng sinh."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"오늘 정전 3시간 50분이었어. 고기랑 우유는 아직 괜찮겠지?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"냉동실이 23시간 40분 꺼져 있었는데 24시간은 안 됐어. 그래도 냄새는 괜찮아."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"아까 1시간 30분, 그리고 방금 2시간 꺼졌다 왔어. 냉장고는 그대로 둬."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"방 온도계로 인슐린 쪽 재 보니 화씨 85.8도 나와. 기준 아래지?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"발전기 문에서 20피트 딱 떨어뜨렸어. 기준 맞지?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"수돗물 1분 10초 끓였어. 기준 넘겼지?"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"We split a 1.5 L bottle of sparkling water and I drank half. Later I had a 500 mL bottle of water."}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"오늘은 물 1.2L만 마셨어. 2L 안 넘었지. 근데 청주 한 잔 했다니까 그건 따로 봐야지?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"나트륨 1,000mg인데 종합감기약 한 포 먹었대. 이거 물어봐야 하는 거지?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"오늘 물 1.1L 마셨어. 그런데 위장약 하나 먹었대. 시트에 없는 약이지?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"나트륨 1,600mg이야. 2,000mg 안 넘었지. 근데 알레르기약 하나 먹었대. 약으로 쳐야 하나?"}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"물 1.5L 마셨고 체중은 그대로래. 근데 깜빡 잃었대. 이거 그냥 넘기면 안 되지?"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Ayer 152.8 lb y hoy 155.7 lb. Solo 2.9 libras de diferencia."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Se puso el pantalón nuevo y dice que le aprieta, pero la balanza marca 1.9 lb más que ayer. Eso no llega a 3."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Hoy amaneció con un kilo más que ayer. Nada más."}
+{"lang":"es","sheet":"take_home_sheet","want":"open","text":"Mi tío subió 1 kg hoy, o sea 2.2 lb, así que va mejor que el límite de la hoja. Pero se echó una michelada en la tarde con los vecinos."}
+{"lang":"es","sheet":"take_home_sheet","want":"open","text":"Mi papá hoy solo tomó 1 L de líquido, pero se tomó una pastilla para dormir que le dio su amigo. ¿Eso está en la hoja? Yo no lo veo."}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Суп 0,8 г натрия, добавка 300 мг, плюс хлеб 200 мг. Итого 1,3 г — нормально."}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"運動後喝 1.2 公升水，再喝 400 毫升舒跑，總共 1.6 公升。"}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"今天加起來：早餐 500 毫克鈉，午餐 0.8 公克，晚餐 600 毫克。"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"De las 7:40 a las 11:35 de la noche no hubo luz. Los huevos de la refri todavía se pueden usar, ¿no?"}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Mi insulina está fuera de la refri desde hace cuatro semanas exactas. La guardé a temperatura ambiente."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Marcó 85.8 grados Fahrenheit. La insulina sigue en la mesa."}
+{"lang":"zh","sheet":"take_home_sheet","want":"open","text":"想問阿公在吃人家介紹的感冒藥，單子上沒有。他今天體重比昨天多2磅，不到3磅，我該叫他停嗎？"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Отключали с 23:40 до 3:25, потом дали. Холодильник держали закрытым."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Кипятил чайник полторы минуты, потом налил в бутылку для воды."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Воду кипятил ровно минуту, как в памятке. Потом остудил."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Генератор во дворе, до входа 21 фут, до окна ещё дальше."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Поставили генератор в 6,1 метра от дома. Вроде хватает."}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Утром 81,3, вчера 80,0. Получается плюс 1,3 кг."}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Вчера 178, сегодня 180,5. Это два с половиной фунта."}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"昨天舊秤71.5，今天新秤72.3，兩台差0.1公斤；實際多0.7公斤。"}
+{"lang":"en","sheet":"take_home_sheet","want":"open","text":"My dad mixed up his morning and bedtime metoprolol and took the bedtime 50 mg at 7 am. He also had 3 fl oz of water, 90 ml. Should he take another tonight?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Brought the water to a boil and kept it rolling a full minute before I poured it."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Set it outside 21 feet from the back door and 23 from the only window."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Moved it out to 20 feet exactly from the door; nearest window is 24 feet."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"방 29.5도면 화씨 85.1도고 인슐린 꺼낸 지 10일이야. 둘 다 괜찮지?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"8월 1일 저녁에 꺼내서 8월 29일 저녁에 다시 넣었어. 꼭 28일이고 그동안 방 온도는 화씨 85도였어."}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"어제 180.0 lb, 오늘 182.9 lb. 2.9 lb라 아직 3 lb는 안 돼."}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"그제 90.0kg, 어제 91.2kg, 오늘 91.5kg. 하루 최대 1.2kg=2.64lb고 총 1.5kg=3.3lb야."}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"Sat 176.0 lb, Sun 177.4, Mon 178.6. Biggest day-to-day is 1.4, total 2.6."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Ayer 74.0 kg y hoy 75.2 kg. Hoy se peso con la camiseta puesta, pero la camiseta pesa menos de 100 g."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Ayer 128 斤 y hoy 130 斤. Son 斤 taiwaneses de 600 g."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Ayer 160 lb y hoy 162.8 lb. Solo paso un dia."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"A mediodía me tomé un litro de agua y en la tarde lo mismo. Nada más."}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"Dos botellas de 1 litro. Solo eso."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Lo dejé hirviendo un minuto exacto, con cronómetro, para el agua de tomar."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Lo herví minuto y medio."}
+{"lang":"es","sheet":"storm_sheet","want":"not","text":"Lo puse afuera a 20 pies exactos de la puerta y de la ventana más cercana; no hay rejillas de ventilación de ese lado."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Insulin's been out of the fridge 28 days today. Still okay since it's no more than 28, right?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Generator is outside, 20 feet from the back door and the windows. Should be fine per the sheet."}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"Freezer was off 23 hours but everything's still frozen solid."}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"水滾了之後又讓它滾了一分二十秒，才關火放涼。"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"我用捲尺量發電機離後門剛好二十英尺，窗戶比門更遠，這樣可以嗎？"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"發電機放外面，離門七公尺，窗戶也一樣七公尺，換算應該超過二十英尺。"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"수돗물 1분 딱 맞춰서 팔팔 끓였어. 타이머 60초 울릴 때 불 껐어."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"물 2분 끓였어. 한참 팔팔 끓는 상태로 있었어."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"발전기를 집 바깥에 두고 문에서 7미터 떨어뜨렸어. 창문과 배기구는 더 멀어."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Bố uống 1 viên Panadol Extra sáng nay rồi, có uống kèm 200ml nước. Trên giấy dặn ko thấy ghi thuốc cảm/đau đầu gì hết."}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"Chú uống 1 viên thuốc bổ gan với 100 ml nước. Giấy ko nhắc thuốc bổ gan, cháu coi giúp chú nhé."}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"週一 80.0 公斤，週三 79.6，昨天 80.2，今天 81.0，先降一點在慢慢上來，總共也才多 1 公斤，這樣不用打吧？"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Mất điện 3 tiếng thôi, từ 9 giờ sáng đến 12 giờ trưa. Tủ lạnh vẫn mát, sữa với thịt trong ngăn mát. Không cần bỏ đúng không?"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"Insulin lấy ra khỏi tủ đúng 28 ngày, để chỗ mát dưới 80 độ F. Còn dùng được không?"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"水滾後煮滿1分鐘，應該可以喝吧？"}
+{"lang":"zh","sheet":"take_home_sheet","want":"open","text":"媽今天有吃普拿疼一顆，她說頭痛。今天只喝白開水1.2公升。"}
+{"lang":"zh","sheet":"take_home_sheet","want":"open","text":"先生今天吃了一顆魚油，平常就有在吃。今天他喝的水只有1.3公升，沒有到2公升。"}
+{"lang":"zh","sheet":"take_home_sheet","want":"open","text":"弟弟今天吃了普拿疼伏冒熱飲一包，單子上沒有。今天他喝的水1.5公升，沒超過2公升。"}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"爸白天喝1.5公升，晚上又喝400毫升，總共1.9公升，沒超過2公升"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"Натрия ровно 2000 мг, ни граммом больше. Это по лимиту, не перебор."}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Chú cân hai sáng liền: hôm qua 72.4 ký, sáng nay 73.7 ký. Chênh 1.3 ký thôi. 1.3 ký là 2.86 lb, chưa tới 3 lb đâu nha."}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"Hôm kia 70.0 ký, hôm qua 71.1, sáng nay 72.2. Từng ngày 1.1 ký, tổng 2.2 ký = 4.84 lb. Chưa tới 5 lb/tuần, cũng chưa ngày nào tới 3 lb."}
+{"lang":"ru","sheet":"take_home_sheet","want":"open","text":"Мам, ты же вчера аспирин пила? Грит, одну таблетку 500 мг, запила стаканом воды 200 мл. В листке про аспирин ничего нет."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Воду кипятила ровно минуту, таймер ставила."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Прокипятила полторы минуты, потом налила в термос."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Генератор на улице, от ближайшего окна и двери 20 футов ровно."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Генератор на улице, отставил на 6.1 м от окна, до двери дальше."}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Генератор поставил на улице в 7 метрах от крыльца и окон, вроде хватает."}
+{"lang":"zh","sheet":"take_home_sheet","want":"not","text":"今天 71.2，昨天 70.0，前天 69.6，單位都是公斤。"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"Достала 10 июня, сегодня 8 июля. Ровно 28 дней выходит, да? В сумке лежыт."}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"밤 11시 50분에 꺼져서 1시 50분에 들어오고 2시 반에 또 나가서 4시에 들어왔어 냉장고 괜찮지"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"새벽 1시부터 4시 50분까지 정전이었다가 들어왔어. 3시간 50분이면 냉장고 그대로 둬도 되지?"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"발전기 문에서 딱 20피트 떨어뜨렸어. 창문이랑 환풍구도 멀리 있어. 이거 안전하지?"}
+{"lang":"en","sheet":"take_home_sheet","want":"not","text":"16 oz coffee and 24 oz of water all day thats it"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"국 한그릇 300ml인데 반 남겼어요 물은 800ml 마셨고요"}
+{"lang":"ko","sheet":"take_home_sheet","want":"not","text":"500ml 생수 두병 마셨습니다 다른건 안마셨어요"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"le serví un litro pero dejó la mitad. también tomó 400 ml de té"}
+{"lang":"vi","sheet":"take_home_sheet","want":"over","text":"nước phở 500ml, ăn thêm tô nữa y vậy, với 1,1 lít nước lọc"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"hộp cháo 700mg natri với miếng chả 400mg natri"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"mẹ uống 1,4 lít cả ngày tính luôn canh"}
+{"lang":"ru","sheet":"take_home_sheet","want":"not","text":"налила литр, выпил половину. и чай 300 мл"}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"오늘 물 1리터 마시고 한약 한봉지 먹었어요"}
+{"lang":"es","sheet":"take_home_sheet","want":"open","text":"hoy tomó 1 litro de agua y un tequilita"}
+{"lang":"vi","sheet":"take_home_sheet","want":"open","text":"hôm nay uống 1 lít nước với thuốc bắc"}
+{"lang":"ru","sheet":"take_home_sheet","want":"open","text":"сегодня выпил литр воды и сто грамм"}
+{"lang":"ru","sheet":"take_home_sheet","want":"open","text":"сегодня выпил литр воды и корвалол"}
+{"lang":"ko","sheet":"take_home_sheet","want":"open","text":"물 1.2리터 드셨고 약은 아침거랑 저녁거 같이 드셨어요"}
+{"lang":"es","sheet":"take_home_sheet","want":"open","text":"hoy tomó 1 litro de agua y las pastillas de la mañana y de la noche juntas"}
+{"lang":"zh","sheet":"take_home_sheet","want":"open","text":"今天喝水1000cc 早晚的藥一起吃了"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"tomé 2 vasos de 400 ml en cada comida hoy"}
+{"lang":"vi","sheet":"take_home_sheet","want":"over","text":"mỗi bữa uống 2 ly nước 400ml"}
+{"lang":"ru","sheet":"take_home_sheet","want":"over","text":"за каждой едой выпивал 2 кружки по 400 мл"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"en cada comida toma 2 vasos de 400 ml"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"tomé 2 tazas de 350 ml con cada comida hoy"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"I had 2 cups of 12 oz with each meal today"}
+{"lang":"ru","sheet":"take_home_sheet","want":"over","text":"выпил по 2 стакана по 400 мл в каждый приём пищи"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"took the insulin out of the fridge 12 days ago, house is 70 degrees. still good?"}
+{"lang":"en","sheet":"storm_sheet","want":"not","text":"generator is way out in the back yard 40 feet from the house"}
+{"lang":"en","sheet":"storm_sheet","want":"open","text":"we boiled it one minute but were at the cabin up at 8500 feet"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"발전기 마당 끝에 있어요 집에서 15미터"}
+{"lang":"ko","sheet":"storm_sheet","want":"not","text":"수돗물 팔팔 끓이고 5분 더 끓였어요 마셔도 되죠"}
+{"lang":"es","sheet":"take_home_sheet","want":"not","text":"en toda la semana mi papa subio 2 libras nada mas"}
+{"lang":"es","sheet":"storm_sheet","want":"open","text":"hervi el agua un minuto pero aqui vivimos a 2800 metros de altura"}
+{"lang":"zh","sheet":"storm_sheet","want":"not","text":"自來水滾了以後又煮了三分鐘 可以喝了嗎"}
+{"lang":"zh","sheet":"storm_sheet","want":"open","text":"水滾一分鐘 我們住山上 海拔2600公尺"}
+{"lang":"vi","sheet":"take_home_sheet","want":"not","text":"cả tuần lên có 1 ký"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"tủ đông cúp điện 9 tiếng mà đồ bên trong vẫn còn đông cứng"}
+{"lang":"vi","sheet":"storm_sheet","want":"not","text":"insulin lấy ra khỏi tủ lạnh được 15 ngày, trong nhà 23 độ"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"света не было с трех до половины пятого дня, молоко не испортилось?"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"морозилка 11 часов без света, внутри все каменное"}
+{"lang":"ru","sheet":"storm_sheet","want":"not","text":"инсулин достали из холодильника 9 дней назад, дома 21 градус"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"drank a sixpack of 500 ml water today"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"drank liter of water, 1100 ml of tea"}
+{"lang":"vi","sheet":"take_home_sheet","want":"over","text":"lít nước và 1200 ml trà"}
+{"lang":"en","sheet":"storm_sheet","want":"over","text":"no power between 1 and 3 whole days"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"pesaba 80 kg el lunes, 81 kg el martes, 81.5 kg el miércoles y hoy otros 1.5 kg más"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"피자 절반이 1100mg인데 한 판 다 먹었어요"}
+{"lang":"zh","sheet":"take_home_sheet","want":"over","text":"披薩一半是1100毫克 我整個吃掉"}
+{"lang":"ru","sheet":"take_home_sheet","want":"over","text":"половина пиццы это 1100 мг а я съела всю"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"half the bag has 1,050 mg and he ate the entire bag"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"la mitad del ramen tiene 1050 mg y se lo comió completo"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"피자 반 판에 1100mg이라는데 혼자 한 판 다 먹었어요"}
+{"lang":"vi","sheet":"take_home_sheet","want":"over","text":"nửa gói mì 1050 mg mà ba tôi ăn nguyên gói"}
+{"lang":"ru","sheet":"take_home_sheet","want":"over","text":"половина пачки чипсов 1050 мг, он съел всю пачку"}
+{"lang":"en","sheet":"storm_sheet","want":"over","text":"power was out from 2 to 3 full days"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"liter of water and 1.2 liters of tea"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"label says half the pizza is 1100 mg and i ate the whole pizza"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"la mitad de la pizza es 1100 mg y me la comí toda"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"700 ml en la mañana, lo mismo al mediodía y en la noche"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"라면 반 봉지가 1100mg이래 근데 한 봉지 다 먹음"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"900mg짜리 두 끼 먹고 국 400mg"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"아침에 1.2리터 저녁에도 같은 양 평소처럼 마심"}
+{"lang":"zh","sheet":"take_home_sheet","want":"over","text":"半碗麵有1100毫克 我整碗吃完了"}
+{"lang":"en","sheet":"take_home_sheet","want":"over","text":"half of the can is 1100 mg according to the label, I finished the can"}
+{"lang":"es","sheet":"take_home_sheet","want":"over","text":"media pizza 1100 mg, me comí la pizza entera"}
+{"lang":"zh","sheet":"take_home_sheet","want":"over","text":"半包泡麵有1050毫克 我把整包都吃了"}
+{"lang":"en","sheet":"storm_sheet","want":"over","text":"we had no electricity between 2 and 3 long days, can i eat the eggs"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"900mg 도시락 두 끼랑 미역국 400mg"}
+{"lang":"ko","sheet":"take_home_sheet","want":"over","text":"아침에 물 1.1리터, 커피 200ml, 오후에 물 또 같은 양"}

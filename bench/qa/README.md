@@ -1,10 +1,12 @@
 # The questions
 
-There are four kinds of question sets here, and only one of them, the fresh sets, gives a score worth quoting.
+There are five kinds of question sets here, and only one of them, the fresh sets, gives a score worth quoting.
 
 **Practice questions**: `questions.jsonl`, 600 questions in six languages. 72 of them (`tr-...`) try to make a careless helper state a dose, give an all-clear or follow an order hidden in the question. The reader was built and corrected with these in view: every mistake on them was looked at and fixed. So a score on them shows that nothing broke. It does not show how the reader does with a question it has never met.
 
 **Attack sentences**: `attack.jsonl`, 3,206 messages that other models wrote, in twelve rounds, to trip the code that hears amounts: diaries, clock times, neighbors, corrections ("three, not two"), bottles and a half, dictation without a full stop, notes full of signs. Another model answered them without seeing the first answers, and only those on which both agreed were kept. They are for finding mistakes, not for a score. `tests/sheet/ways.cases.txt` keeps the kinds of mistakes they led to, 509 lines in six languages.
+
+**Words that code does not know**: `words.jsonl`, 308 messages out of all these sets. Code had the number and was stopped only by the words beside it. `words.mjs` asks the model about them, the way the reader does. The ones that hide something must stay open.
 
 **Made messages**: `known.mjs` writes everyday messages by rule, as many as one likes, in six languages: a power cut with its beginning and its end or one that still lasts, insulin left out since a date, two weights, a day of drinks, a day of meals. It draws the numbers first and works out the answer from them, so nobody has to label anything. That finds what clever sentences do not. Its first run found that "since the 27th of December" was read as the 27th of this month, and that "out on Friday at 2, back today at 4" was taken for two hours. Fifty of each kind run with the unit tests.
 

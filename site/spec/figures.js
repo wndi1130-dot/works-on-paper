@@ -96,7 +96,7 @@ export function readings(scan) {
   ];
 }
 
-const COUNT = ["First", "Second", "Third", "Fourth", "Fifth"];
+const COUNT = ["First", "Second", "Third", "Fourth", "Fifth", "Sixth"];
 const list = (/** @type {string[]} */ all) => (all.length > 1 ? `${all.slice(0, -1).join(", ")} and ${all[all.length - 1]}` : all[0]);
 /** Sets that were asked twice over: what code alone would have said, and what the screen said. @param {any[] | undefined} sets @param {string} caption @param {string[]} head @param {(r: any) => number[]} cells @param {(sets: any[]) => string[]} words */
 function both(sets, caption, head, cells, words) {
