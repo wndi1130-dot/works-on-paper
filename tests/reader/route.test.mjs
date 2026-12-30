@@ -19,6 +19,7 @@ before(async () => {
     if (mode === "busy" || (mode === "busy twice" && got.length < 3) || (mode === "down once" && got.length < 2)) { response.writeHead(mode === "down once" ? 503 : 429); return response.end(KEY); }
     if (mode === "busy for long") { response.writeHead(429, { "retry-after": "30" }); return response.end(KEY); }
     if (mode === "capitals") { response.writeHead(200, { "content-type": "Text/Event-Stream; charset=UTF-8" }); return response.end("data: [DONE]\n\n"); }
+    if (mode === "named") { response.writeHead(400, { "content-type": "application/json" }); return response.end(JSON.stringify([{ error: { code: 400, message: `API key ${KEY} of account 12345 is not valid`, status: "INVALID_ARGUMENT", details: [{ reason: "API_KEY_INVALID", metadata: { key: KEY } }] } }])); }
     if (mode === "html") { response.writeHead(200, { "content-type": "text/html" }); return response.end(`<p>${KEY}`); }
     response.writeHead(200, { "content-type": "text/event-stream" });
     response.write('data: {"choices":[{"delta":{"content":"one"}}]}\n\n');
@@ -117,6 +118,18 @@ test("what goes wrong upstream stays there", async () => {
     const everything = (await reply.text()) + JSON.stringify([...reply.headers]);
     assert.doesNotMatch(everything, /secret|Bearer|bad key/);
   }
+});
+
+test("the owner's log gets the number and the name of an error, and nothing else", async (t) => {
+  const said = t.mock.method(console, "error", () => {});
+  for (const [how, line] of [["named", "400 INVALID_ARGUMENT API_KEY_INVALID"], ["error", "401"], ["html", "200"]]) {
+    mode = how;
+    assert.equal((await ask()).status, 502);
+    assert.deepEqual(said.mock.calls.at(-1)?.arguments, [`The provider of the free model answered ${line}`]);
+  }
+  mode = "ok";
+  await (await ask()).text();
+  assert.equal(said.mock.callCount(), 3, "a question that is answered leaves no line");
 });
 
 test("a provider that writes its headers in another way is understood", async () => {

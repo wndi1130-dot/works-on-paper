@@ -3,7 +3,8 @@
 //
 // It is not a free model for the world. It takes a request only from this site's own pages, only
 // when it carries the opening words of one of our agents, and only so much of it, so often. It
-// chooses the model and the length of the answer itself. It keeps nothing and writes no log.
+// chooses the model and the length of the answer itself. It keeps nothing. When the
+// provider fails, the owner's log gets the number and the name of the error, and never a question or a key.
 //
 //   UPSTREAM_BASE_URL  an OpenAI-compatible address, such as https://host/v1
 //   UPSTREAM_KEY       its key. It is sent there and nowhere else
@@ -71,12 +72,18 @@ export async function POST(request) {
   } catch {
     return say(502, "The service that runs the free model could not be reached.");
   }
-  // What the provider says about a failure stays here: it may name the account or repeat the key.
+  // What the provider says about a failure stays here: it may name the account or repeat the key. Its number and its name go to the owner's log.
   if (!reply.ok || !reply.body || !/^text\/event-stream\b/i.test(reply.headers.get("content-type") || "")) {
-    await reply.body?.cancel().catch(() => {});
+    console.error(`The provider of the free model answered ${[reply.status, ...await names(reply)].join(" ")}`);
     return reply.status === 429 ? say(429, "The free helper is busy. Try again in a minute, or use your own key.", { "retry-after": "60" }) : say(502, "The service that runs the free model reported an error.");
   }
   return new Response(reply.body, { headers: { "content-type": "text/event-stream; charset=utf-8", "cache-control": "no-store", "x-accel-buffering": "no", "x-content-type-options": "nosniff", "x-nsdeploy-llm-route": "site" } });
+}
+
+/** The names in an error, such as NOT_FOUND: capital letters only, so nothing else can come along. @param {Response} reply @returns {Promise<string[]>} */
+async function names(reply) {
+  const text = await reply.text().catch(() => "");
+  return [...new Set([...text.slice(0, 8000).matchAll(/"(?:status|reason|code)"\s*:\s*"([A-Z][A-Z_]{2,50})"/g)].map((m) => m[1]))].slice(0, 4);
 }
 
 /** How long to wait before the provider is asked once more. Null when it has answered, or when that would not help. @param {Response} reply @param {number} tries so far @returns {number | null} */
