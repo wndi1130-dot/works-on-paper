@@ -68,6 +68,8 @@ test("a line under the mouse, the corner under the keyboard, an answer in the ea
     await page.keyboard.type("Who do I call with a question at night?");
     await page.click("#ask .send");
     await page.waitForFunction(() => document.querySelector('#panel .answer-line[data-line="13"]') && !document.querySelector("#panel .waiting"));
+    const air = await page.$eval('#panel .answer-line[data-line="13"]', (row) => { const right = (/** @type {Element | null} */ of) => { const words = document.createRange(); words.selectNodeContents(/** @type {Element} */ (of)); return words.getBoundingClientRect(); }; return right(row.querySelector(".text")).left - right(row.querySelector(".n [aria-hidden]")).right; });
+    assert.ok(air >= 4, `"13" stands ${air} px from its line`);
     const rows = await page.$eval('#panel .answer-line[data-line="13"] .n [aria-hidden]', (n) => { const words = document.createRange(); words.selectNodeContents(n); return new Set([...words.getClientRects()].map((r) => Math.round(r.top))).size; });
     assert.equal(rows, 1, `the number stands in ${rows} rows`);
   });

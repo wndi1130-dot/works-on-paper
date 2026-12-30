@@ -35,16 +35,21 @@ test("the head of the sheet: a long name, and a change at the wrong moment", { t
         /** @type {any} */ (globalThis).shut = [field.readOnly, one("#note").readOnly, one("#add").disabled];
         field.value = "Somewhere Else";
         field.dispatchEvent(new Event("change", { bubbles: true }));
+        // And a word to the clerk, sent at the same time: it is not taken, and it is not lost.
+        one("#tell-text").value = "Add a line about salt";
+        one("#tell").dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
+        /** @type {any} */ (globalThis).kept = one("#tell-text").value;
       });
       watch.observe(document.body, { subtree: true, childList: true, characterData: true });
       /** @type {HTMLElement} */ ([...document.querySelectorAll("dialog[open] button")].find((b) => b.textContent === "Press it")).click();
     });
     await page.waitForSelector("#after:not([hidden])");
-    const now = await page.evaluate(() => ({ head: document.querySelector("#head-said")?.textContent ?? "", field: /** @type {any} */ (document.querySelector('#head input[name="from"]')).value, paper: document.querySelector("#paper")?.textContent ?? "", shut: /** @type {any} */ (globalThis).shut }));
+    const now = await page.evaluate(() => ({ head: document.querySelector("#head-said")?.textContent ?? "", field: /** @type {any} */ (document.querySelector('#head input[name="from"]')).value, paper: document.querySelector("#paper")?.textContent ?? "", shut: /** @type {any} */ (globalThis).shut, kept: /** @type {any} */ (globalThis).kept }));
     assert.match(now.paper, /Marrow Point General/);
     assert.match(now.head, /Marrow Point General/, "the page says another hospital than the paper");
     assert.equal(now.field, "Marrow Point General");
     assert.deepEqual(now.shut, [true, true, true], "the fields were open while it was pressed");
+    assert.equal(now.kept, "Add a line about salt", "what was typed for the clerk is still in its box");
     assert.deepEqual(await shut(), [false, false, false], "and are open again");
   });
 

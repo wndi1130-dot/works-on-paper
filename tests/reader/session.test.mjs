@@ -109,7 +109,7 @@ test("the helper may point at typed words that leave the answer open, and at not
     // The helper reads the words, and code finds them in what was typed.
     ["Breakfast was 900 mg of sodium and my sister's bag is in the car", "My sister's  BAG is in the car", "unsure", "my sister's bag is in the car"],
     // Words that no list has leave it open before the helper has said anything.
-    ["Breakfast was 900 mg of sodium and my sister's thingamajig went by the wayside", "", "unsure", undefined],
+    ["Breakfast was 900 mg of sodium and my sister's thingamajig went by the wayside", "", "unsure", "thingamajig went by the wayside"],
     ["I had 900 mg of sodium today, that is all of it", "the soup was not counted", "under", undefined],
     ["I had 900 mg of sodium today, that is all of it", "It is safe to skip tonight.", "under", undefined],
     // It opens an answer and never closes one.

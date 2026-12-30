@@ -149,6 +149,18 @@ test("what could not be compared, and what the sheet does not say, is said as su
   assert.ok(answerAloud(partly, going, "ko").some((text) => text.includes(about)), "part of the question had no answer");
 });
 
+test("they agreed to ask the ward and it could not be asked: the answer says so, once, in every language", () => {
+  const said = answerLocally("Is this sheet still current?", going, { now: EVENING }), site = "ward.example";
+  const unasked = /** @type {any} */ ({ ...said, unasked: { who: "sheet_guide", site } });
+  for (const lang of ids) {
+    const heard = answerAloud(unasked, going, lang).filter((text) => text.includes(site));
+    assert.deepEqual(heard, [t("notReached", lang, { site })], lang);
+    assert.ok(!heard[0].includes("sheet_guide"), "a family does not know what that is");
+    assert.ok(!answerAloud(/** @type {any} */ (said), going, lang).some((text) => text === t("notReached", lang, { site })), "nobody was to be asked, so nothing is said about it");
+  }
+  assert.notEqual(reads(unasked, going, "en"), reads(/** @type {any} */ (said), going, "en"), "a second answer that says this is another answer");
+});
+
 test("a number stays with its unit, and a telephone number in one piece", () => {
   assert.equal(glue("call 555-0142 - now"), "call\u0020555-\u20600142 - now");
   assert.equal(glue("take 2 pills, 1 알을, 3 lb (1.4 kg)"), "take 2\u00a0pills, 1\u00a0알을, 3\u00a0lb (1.4\u00a0kg)");

@@ -176,7 +176,7 @@ function drawWho() {
   $("tell").hidden = none || !lines || Boolean(table.pressed);
   const left = !lines ? (sample ? "We wrote the lines for this note by hand, so you can still try the rest." : "Pick lines from the book and fill them in.")
     : laid.some((r) => r.by === "clerk") ? "The lines on the table stay, and more can be added from the book." : laid.some((r) => r.by === "hand") ? "These lines were written by hand." : "Lines can be added from the book.";
-  const who = !busy && nothing && !lines ? NO_LINE : busy || !stopped ? (none ? `No model is answering here. ${left}` : `An agent named press_clerk reads the note. ${WHERE[kind ?? "site"]}`)
+  const who = !busy && nothing && !lines && !none ? NO_LINE : busy || !stopped ? (none ? `No model is answering here. ${left}` : `An agent named press_clerk reads the note. ${WHERE[kind ?? "site"]}`)
     : `The clerk could not finish: ${stopped} ${none || lines ? left : "Lines can still be added from the book."}`;
   for (const place of document.querySelectorAll(".who")) place.textContent = who;
   for (const button of $("notes").children) {
@@ -260,7 +260,7 @@ function fillHead() {
 
 /** What the clerk says in words is not shown: what it did is on the table. @param {string} title @param {() => Promise<void>} work */
 async function withClerk(title, work) {
-  if (busy) return;
+  if (busy || table.pressing) return;
   busy = true;
   stopped = "";
   nothing = false;
@@ -409,7 +409,7 @@ $("press").addEventListener("click", pressIt);
 $("tell").addEventListener("submit", (/** @type {Event} */ event) => {
   event.preventDefault();
   const text = $("tell-text").value.trim();
-  if (!text || busy) return;
+  if (!text || busy || table.pressing) return; // the words stay in the box
   $("tell-text").value = "";
   withClerk(text, () => clerk.tell(text, { note: table.draft.note, lines: table.draft.rows.map((r) => `${r.text}${r.ticked ? " (ticked)" : ""}`) }));
 });
@@ -420,7 +420,7 @@ $("head").addEventListener("change", (/** @type {Event} */ event) => {
 });
 for (const button of document.querySelectorAll(".settings-of")) button.addEventListener("click", () => {
   const box = $("settings");
-  box.replaceChildren(el("h2", { id: "settings-title" }, "Model settings"), modelSettings(models, { onChange: () => whoAnswers() }), el("button", { type: "button", class: "button quiet close", on: { click: () => box.close() } }, "Done"));
+  box.replaceChildren(el("h2", { id: "settings-title" }, "Model settings"), modelSettings(models, { onChange: () => { nothing = false; whoAnswers(); } }), el("button", { type: "button", class: "button quiet close", on: { click: () => box.close() } }, "Done"));
   box.showModal();
 });
 models.addEventListener("change", whoAnswers);

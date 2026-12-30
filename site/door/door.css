@@ -185,7 +185,7 @@ html { scrollbar-gutter: auto; } /* this page always scrolls */
 .panel .answer { gap: .7rem; }
 /* The number of a line is one word: "13" stands beside its line, never as a 1 over a 3. */
 .panel .answer-line { grid-template-columns: minmax(1.6rem, max-content) minmax(0, 1fr); }
-.panel .answer-line .n { white-space: nowrap; }
+.panel .answer-line .n { white-space: nowrap; padding-inline-end: .4em; }
 .panel .text-button { min-height: 2.25rem; padding: .3rem 0; }
 .panel-close { float: right; margin: -.45rem -.2rem 0 .6rem; }
 .panel .asked { color: var(--fg-2); margin-bottom: .6rem; }
