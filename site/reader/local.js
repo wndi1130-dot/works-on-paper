@@ -12,7 +12,7 @@ import { LANGS } from "../sheet/words.js";
 
 /** @typedef {import("../sheet/sheet.js").Sheet} Sheet */
 /** @typedef {import("../sheet/lines.js").Line} Line */
-/** @typedef {{ what: string, over: boolean, line: number, why: "span" | "number" | null, because?: string, disputed?: true, clock?: true, word: "over" | "reached" | "short" | "under" | "notShort" | "unsure", unsure: number[], also: number[], given: { amount: number, unit: string, days?: number | null }, limit: { amount: number, unit: string, span: { n: number, unit: string } | null }, then: string | null, call: number | null }} Verdict */
+/** @typedef {{ what: string, over: boolean, line: number, why: "span" | "number" | null, because?: string, disputed?: true, clock?: true, held?: { word: "under" | "notShort", unsure: number[], then: string | null }, word: "over" | "reached" | "short" | "under" | "notShort" | "unsure", unsure: number[], also: number[], given: { amount: number, unit: string, days?: number | null }, limit: { amount: number, unit: string, span: { n: number, unit: string } | null }, then: string | null, call: number | null }} Verdict */
 /** @typedef {{ slot: string, lines: number[], next?: { slot: string, lines: number[] }, ifNeeded?: number[] }} Doses */
 /**
  * @typedef {object} Answer
@@ -43,10 +43,13 @@ import { LANGS } from "../sheet/words.js";
 export const answer = (parts) => ({ by: "code", model: "none", verdict: null, counted: null, lines: [], same: [], about: null, words: null, cut: false, none: false, need: null, doses: null, partner: [], unasked: null, asOf: null, trouble: null, steps: [], ...parts });
 
 /** @param {Extract<import("../sheet/check.js").Result, { ok: true }>} r @param {string} what what was compared @returns {Verdict} why: what makes an unsure one unsure, the length of time or a number that could not be read */
-export const verdictOf = (r, what) => ({ what, over: r.passed, line: r.line, why: r.why ?? null, ...(r.because && { because: r.because }), ...(r.disputed && { disputed: r.disputed }), ...(r.clock && { clock: r.clock }), word: r.word, unsure: r.unsure, also: r.also, given: r.given, limit: r.limit, then: r.then, call: r.call });
+export const verdictOf = (r, what) => ({ what, over: r.passed, line: r.line, why: r.why ?? null, ...(r.because && { because: r.because }), ...(r.disputed && { disputed: r.disputed }), ...(r.clock && { clock: r.clock }), ...(r.held && { held: r.held }), word: r.word, unsure: r.unsure, also: r.also, given: r.given, limit: r.limit, then: r.then, call: r.call });
+
+/** What code would have said of a number, had it known every word beside it. @param {Verdict} v @returns {Verdict} */
+export const freed = ({ held, because, ...v }) => ({ ...v, word: "under", ...held, over: false, why: null });
 
 /** A result that says "not over" and may not: something typed about it could not be read. @param {Verdict} v @returns {Verdict} */
-export const doubted = (v) => (v.over || v.word === "unsure" ? v : { ...v, word: "unsure", why: "number", unsure: [...new Set([v.line, ...v.unsure])], then: null });
+export const doubted = ({ held, ...v }) => (v.over || v.word === "unsure" ? v : { ...v, word: "unsure", why: "number", unsure: [...new Set([v.line, ...v.unsure])], then: null });
 
 /**
  * One verdict out of two: what the helper claimed and code accepted, and what code heard for itself.
@@ -62,13 +65,15 @@ export const doubted = (v) => (v.over || v.word === "unsure" ? v : { ...v, word:
  */
 export function settle(claimed, own, { refused, missing, agreed = false, disputed = false, apart = false }) {
   const first = claimed?.over ? claimed : own?.over ? own : claimed ?? own;
+  // Open for a better reason than a word that nobody knows: then reading that word again does not close it.
+  const kept = (/** @type {Verdict} */ v) => (v.held && [claimed, own].some((other) => other?.what === v.what && other.word === "unsure" && !other.held) ? doubted(v) : v);
   if (disputed && first) return { ...doubted({ ...first, over: false }), disputed: true };
   if (claimed?.over) return claimed;
   if (own?.over) return own;
   // The helper read something in the question that code could not.
   if (claimed) {
     const mine = refused.has(claimed.what) && !agreed ? doubted(claimed) : claimed;
-    return own?.word === "unsure" && own.what === claimed.what ? own : mine;
+    return own?.word === "unsure" && own.what === claimed.what ? kept(own) : kept(mine);
   }
   if (!own || !refused.size || apart) return own;
   return missing ? null : agreed ? own : doubted(own);

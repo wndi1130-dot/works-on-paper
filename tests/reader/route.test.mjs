@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { readFileSync } from "node:fs";
 import { GET, POST } from "../../api/llm/chat/completions.js";
-import { LONG_ANSWER, LOOK, OPENINGS, WEIGH } from "../../site/reader/openings.js";
+import { LONG_ANSWER, OPENINGS, SECOND } from "../../site/reader/openings.js";
 
 const KEY = "sk-very-secret-key", SITE = "https://works-on-paper.vercel.app";
 const got = [];
@@ -184,6 +184,6 @@ test("every agent on the door, at the press, and the ward's, begins with one of 
       seen.add(opening);
     }
   }
-  // The two that are no agent's are the second look's own.
-  assert.deepEqual(OPENINGS.filter((opening) => !seen.has(opening)), [LOOK, WEIGH]);
+  // The three that are no agent's are the second look's own.
+  assert.deepEqual(OPENINGS.filter((opening) => !seen.has(opening)), SECOND);
 });

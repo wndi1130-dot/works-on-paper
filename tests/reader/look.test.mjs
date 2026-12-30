@@ -7,7 +7,7 @@ import { answerAlone, hearSheet } from "../../site/reader/local.js";
 import { asksIt, kindOf, piecesOf, sayBack, secondLook } from "../../site/reader/look.js";
 import { Models } from "../../site/reader/models.js";
 import { open } from "../../site/reader/open.js";
-import { LOOK, WEIGH } from "../../site/reader/openings.js";
+import { AGAIN, LOOK, WEIGH } from "../../site/reader/openings.js";
 import { Session } from "../../site/reader/session.js";
 import { readSheet } from "../../site/sheet/sheet.js";
 
@@ -215,7 +215,7 @@ test("a question that is stopped stops its second look", async () => {
   await session.leave();
 });
 
-test("words that nobody knows leave it open from the start, and no model is asked for a second look", async () => {
+test("words that nobody knows leave it open from the start, and only an answer in so many words closes it", async () => {
   for (const [on, text] of /** @type {[typeof sheet, string][]} */ ([
     [sheet, "Dad had 1.2 liters today, and his thermos went round the whole table."],
     [sheet, "I had 1.2 liters today, my sister has a new dog, and it rains."],
@@ -241,5 +241,35 @@ test("words that nobody knows leave it open from the start, and no model is aske
     assert.equal(answerAlone(text, on, { now: now() })?.counted, null, "nothing was found not over, so nothing is marked as counted");
   }
   const { answer, seen } = await sit("Dad had 1.2 liters today, and his thermos went round the whole table.", drank(1.2), () => "OK");
-  assert.deepEqual([answer.verdict?.word, answer.verdict?.line, seen.looks.length], ["unsure", 8, 0], "a model that finds nothing does not close it");
+  assert.deepEqual([answer.verdict?.word, answer.verdict?.line, seen.looks.length], ["unsure", 8, 1], "a model that only says OK does not close it");
+});
+
+// ---- words that code does not know ----------------------------------------------------------------
+
+const ODD = "I drank 1.2 liters today, my throat is all zorbly and the nurse laughed.";
+/** What the third question gets for an answer; the others find nothing. @param {string} said */
+const reads = (said) => (/** @type {any} */ body) => (body.messages[0].content.startsWith(AGAIN) ? said : "OK");
+
+test("a word that code does not know holds the answer, and the model may read it again", async () => {
+  assert.equal(answerAlone(ODD, sheet, { now: now() })?.verdict?.word, "unsure", "with no model it stays open");
+  const fine = await sit(ODD, drank(1.2), reads('"zorbly" is how it feels.\nAnswer: SAY'));
+  assert.deepEqual([fine.answer.verdict?.word, fine.answer.verdict?.because, fine.answer.verdict?.held, fine.seen.looks.length], ["under", undefined, undefined, 1]);
+  assert.ok(fine.answer.steps.some((s) => s.what === "read the rest of your message again and found nothing that contradicts the number"));
+  assert.match(fine.seen.looks[0].messages[1].content, /^Number: 1\.2 liters, how much they drank today\. Hold when: .*\nMessage: I drank 1\.2 liters today, my throat/);
+  for (const said of ['"zorbly" may be a drink.\nAnswer: HOLD', "OK", "", "SAY or HOLD, I cannot tell"]) assert.equal((await sit(ODD, drank(1.2), reads(said))).answer.verdict?.word, "unsure", said);
+});
+
+test("where code itself has found what is wrong, nobody is asked, and no model closes it", async () => {
+  for (const text of ["I drank 1.2 liters today and a beer, my throat is all zorbly.", "I drank 1.2 liters at breakfast and dinner, all zorbly.", "I drank 1.2 liters today and took two Advil, all zorbly.", "I drank 1.2 liters today and some soup, all zorbly."]) {
+    const { answer, seen } = await sit(text, drank(1.2), reads("Answer: SAY"));
+    assert.notEqual(answer.verdict?.word, "under", text);
+    assert.equal(seen.looks.filter((l) => l.messages[0].content.startsWith(AGAIN)).length, 0, text);
+  }
+});
+
+test("a broken limit stays broken, and the helper's own count still objects", async () => {
+  const over = await sit("I drank 2.4 liters today, my throat is all zorbly.", drank(2.4), reads("Answer: SAY"));
+  assert.equal(over.answer.verdict?.over, true);
+  const other = await sit(ODD, drank(1.2, { comes_to: { amount: 2.6, unit: "L" } }), reads("Answer: SAY"));
+  assert.deepEqual([other.answer.verdict?.word, other.answer.verdict?.disputed], ["unsure", true]);
 });

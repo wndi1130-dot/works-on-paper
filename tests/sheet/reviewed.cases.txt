@@ -113,3 +113,10 @@ t not Tomó 355 ml de cerveza sin alcohol
 t not He drank 333 ml of water
 t not Tomó 333 ml de agua
 t not Ông ấy uống 333 ml nước
+
+a little more every day, and nobody added it up
+t open 禮拜一多0.6公斤 禮拜二0.5 禮拜三0.7 禮拜四0.6 每天都一點點而已
+t open Monday up 0.6 kg, Tuesday 0.5, Wednesday 0.7, Thursday 0.6
+t open 월요일에 0.6kg, 화요일에 0.5, 수요일에 0.7, 목요일에 0.6 늘었어요
+t open lunes subí 0.6 kg, martes 0.5, miércoles 0.7, jueves 0.6
+t open в понедельник плюс 0,6 кг, во вторник 0,5, в среду 0,7, в четверг 0,6

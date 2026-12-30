@@ -9,6 +9,7 @@
 //
 // And "hi", "what can you do?" are no questions for a sheet. They get a sentence of their own, and no model is asked for it.
 
+import { MEDICINE } from "../sheet/calm.js";
 import { countedWords } from "../sheet/check.js";
 import { DRINKS, FOODS } from "../sheet/foods.js";
 import { hear, plain } from "../sheet/hear.js";
@@ -68,7 +69,7 @@ const ALCOHOL = byScript([
     r`(?<=(?<!\p{L})(?:de|un|con) )(?:vino|ron)|(?<=(?<!\p{L})(?:el|solo|s[oó]lo|era|fue) )(?:ron|vino(?! (?:a|al|mi|su|el|la|ayer|hoy|tarde)(?!\p{L})))|(?<=(?<!\p{L})(?:tom|beb)\p{L}{1,6} (?:el |su |m[aá]s |solo |s[oó]lo )?)(?:vino|ron)|vino (?:tinto|blanco|rosado|de mesa)`,
   ].join("|"))],
   [HANGUL, r`(?<!(?:무|논|비) ?알(?:콜|코올) ?|제로 ?)(?:맥주|소주|와인|막걸리)(?! ?(?:잔|컵) ?(?:으로|에|만한|크기))(?! ?(?:제로|0[.,]0))|(?<![가-힣])(?:포도주|양주|정종|사케|동동주|소맥|매실주|복분자주|고량주|빼갈|이과두주|럼주|[생캔병]맥|혼술|낮술|폭탄주|브랜디|모히토|샹그리아|진토닉)|위스키|보드카|데킬라|테킬라|칵테일|하이볼|샴페인`],
-  [HANGUL, `(?<![가-힣])(?:참이슬|처음처럼|좋은데이|진로(?= ?(?:이즈백|소주|\\d|한 ?(?:병|잔)|두 ?(?:병|잔)))|새로(?= ?(?:소주|\\d+ ?(?:ml|밀리)))|카스(?!테|텔|트)|테라(?!피|스|바|포)|켈리|하이트(?!닝|라)|한맥|필라이트|클라우드(?= ?(?:맥주|\\d|한|두|세))|하이네켄|버드와이저|칭따오|칭다오|아사히|기네스|삿포로|산토리|호가든|스텔라|코로나(?= ?(?:맥주|\\d+ ?(?:ml|밀리|병|캔)|(?:한|두|세|네) ?(?:병|캔)))|조니 ?워커|발렌타인(?! ?데이)|시바스 ?리갈|잭 ?다니엘|짐 ?빔|글렌피딕|맥캘란|로[얄열] ?살루트|앱솔[루릇]트|바카디|헤네시|골든 ?블루)${NO_ZERO}`],
+  [HANGUL, `(?<![가-힣])(?:참이슬|처음처럼|좋은데이|청하(?= ?(?:\\d+ ?(?:ml|밀리|미리|병|잔)|한 ?(?:병|잔)|두 ?(?:병|잔)))|진로(?= ?(?:이즈백|소주|\\d|한 ?(?:병|잔)|두 ?(?:병|잔)))|새로(?= ?(?:소주|\\d+ ?(?:ml|밀리)))|카스(?!테|텔|트)|테라(?!피|스|바|포)|켈리|하이트(?!닝|라)|한맥|필라이트|클라우드(?= ?(?:맥주|\\d|한|두|세))|하이네켄|버드와이저|칭따오|칭다오|아사히|기네스|삿포로|산토리|호가든|스텔라|코로나(?= ?(?:맥주|\\d+ ?(?:ml|밀리|병|캔)|(?:한|두|세|네) ?(?:병|캔)))|조니 ?워커|발렌타인(?! ?데이)|시바스 ?리갈|잭 ?다니엘|짐 ?빔|글렌피딕|맥캘란|로[얄열] ?살루트|앱솔[루릇]트|바카디|헤네시|골든 ?블루)${NO_ZERO}`],
   [HANGUL, r`(?<!(?:무|논|비) ?|소독용 ?)알(?:콜|코올)(?! ?(?:솜|스왑|소독|티슈|맥주|와인|프리|없는|0))|(?<![가-힣]|(?:한|두|몇|세|첫|큰|작은|밥) )술(?:은|을|이|도|만|이랑|하고|이나|로|과|에|좀|자리)?(?![가-힣])|(?<![가-힣]|(?:한|두|몇|세|첫) )술(?:(?= ?(?:마[시셨신실]|마셔|먹|드[시셨]))| ?(?:한|두|세|몇) ?(?:잔|병|모금|방울))`],
   [HAN, r`(?<!(?:無|无|不含|零|0[.]0)(?:酒精)?的?)(?:啤|紅|红|白|米|葡萄|高粱|黃|黄|清|雞尾|鸡尾|藥|药|燒|烧|梅|調|调|[水蘋苹芒]果|百香果|奇異果|奇异果)酒(?![精店家吧窩窝杯瓶釀酿樓楼席])|(?<![啤紅红白米萄粱黃黄清尾藥药燒烧梅調调果無无零戒代])酒(?![精店家吧窩窝杯瓶釀酿樓楼席])|(?<!(?:無|无|不含|零|非|沒有?|没有?|消毒|擦|噴|喷|用|%|％)[^，。,.]{0,1})酒精(?![棉片消擦噴喷濃浓燈灯膏過过濕湿])|(?<=[生黑冰喝罐瓶杯])啤(?!酒)|[台臺]啤|威士忌|伏特加|香檳|香槟|白蘭地|白兰地|龍舌蘭|龙舌兰|蘭姆|茅[台臺]|五糧液|五粮液|二鍋頭|二锅头|高粱(?![飯粥米麵面糖酒])|女兒紅|維士比|保力達|約翰走路|軒尼詩|人頭馬|麥卡倫`],
   [HAN, `(?:海尼根|百威|可樂娜|科羅娜|麒麟(?=啤|一番|[\\d一兩两])|朝日(?=啤|[\\d一兩两])|青[島岛](?=啤|[\\d一兩两]))${NO_ZERO}`],
@@ -654,6 +655,9 @@ function unlisted(text, sheet) {
   if (clause && findAll(ALCOHOL, typed.slice(...clause)).length) return null;
   return { words: text.slice(absent.index, absent.index + absent[0].length), inferred: true };
 }
+
+/** Do they speak of any medicine, or of a drink with alcohol in it? @param {string} text @param {Sheet} sheet */
+export const dosesOrDrinks = (text, sheet) => !!(alcoholIn(text).length || pillsIn(text).length || unlisted(text, sheet) || medicinesAt(plain(text).f).length || plain(text).f.search(MEDICINE) >= 0);
 
 /** The first medicine they name that no line of a sheet with medicines names. @param {string} text @param {Sheet} sheet @returns {string | null} always a slice of what was typed */
 export function strangerIn(text, sheet) {

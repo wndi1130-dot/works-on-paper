@@ -4,7 +4,7 @@ import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LOOK, WEIGH } from "../../../site/reader/openings.js";
+import { SECOND } from "../../../site/reader/openings.js";
 
 const SITE = resolve(fileURLToPath(new URL("../../../site", import.meta.url)));
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".wasm": "application/wasm", ".woff2": "font/woff2", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml" };
@@ -35,7 +35,7 @@ export function serveReader(port = 0, { files = {}, script = null } = {}) {
       const sent = [];
       for await (const part of request) sent.push(part);
       // The second look runs beside the agents and is not in the script. It finds what `doubt` says, or nothing.
-      const { content } = JSON.parse(Buffer.concat(sent).toString("utf8")).messages[0], look = [LOOK, WEIGH].some((opening) => content.startsWith(opening));
+      const { content } = JSON.parse(Buffer.concat(sent).toString("utf8")).messages[0], look = SECOND.some((opening) => content.startsWith(opening));
       const { wait = 0, ...delta } = look ? says(doubt) : script.shift() ?? says("(the script is over)");
       setTimeout(() => response.writeHead(200, { ...headers, "content-type": "text/event-stream" }).end(`data: ${JSON.stringify({ model: "script", choices: [{ delta, finish_reason: "stop" }] })}\n\ndata: [DONE]\n\n`), wait);
       return;

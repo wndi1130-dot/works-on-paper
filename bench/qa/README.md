@@ -20,6 +20,8 @@ The last 240 practice questions (`hs-...`, `ht-...`) were the first fresh set. I
 
 The first 360 were written by one model (DeepSeek V4.1 Flash) and answered blind by two more runs, which agreed on 286 of the 288 ordinary ones. The other two were settled by hand arithmetic.
 
+The newest sets, `round5` (240) and `hard3` (216), were written by DeepSeek V4.1 Flash and labelled blind by Gemini 3.8 Flash and Claude Opus 5.6. All three agreed on 443 of the 456. The other 13 were settled by hand after the code was finished and before the product was asked.
+
 An answer is right when it points at any line in `expect.lines` and, where `expect.over` is not null, reaches that verdict. `over: true` always means that the line is broken. No real person wrote these questions, and no real patient is in them.
 
 ## Running it

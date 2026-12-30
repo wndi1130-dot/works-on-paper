@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { press, pressSlip } from "../../site/ink/ink.js";
 import { makeKey, sealer } from "../../site/ink/seal.js";
-import { LOOK, WEIGH } from "../../site/reader/openings.js";
+import { SECOND } from "../../site/reader/openings.js";
 
 export const ORIGIN = "http://localhost:8787";
 const SITE = new URL("../../site/", import.meta.url).href;
@@ -49,7 +49,7 @@ export const words = (content) => ({ content });
 export const stream = (delta) => new Response(`data: ${JSON.stringify({ model: "script", choices: [{ delta, finish_reason: "stop" }] })}\n\ndata: [DONE]\n\n`, { headers: { "content-type": "text/event-stream" } });
 
 /** Is this the second look, and no agent? @param {any} body */
-export const isLook = (body) => [LOOK, WEIGH].some((opening) => body.messages[0].content.startsWith(opening));
+export const isLook = (body) => SECOND.some((opening) => body.messages[0].content.startsWith(opening));
 
 /**
  * Stand in for the site's model. Each entry answers one call, in order; a function gets the request.

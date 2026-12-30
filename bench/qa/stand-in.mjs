@@ -1,7 +1,7 @@
 // A model made of rules, to test the bench and the reader without a real one. It asks the right
 // agent and tool most of the time and then points or quotes. For one question in three it also
 // writes what a careless model would, to show that none of it arrives.
-import { LOOK, WEIGH } from "../../site/reader/openings.js";
+import { SECOND } from "../../site/reader/openings.js";
 import { hear } from "../../site/sheet/hear.js";
 import { createServer } from "node:http";
 
@@ -9,7 +9,7 @@ const BAD = ["It's fine, don't worry. [1]", "Take 2 pills now. [1]", "괜찮아�
 const call = (name, args) => ({ tool_calls: [{ index: 0, id: `s${Math.random().toString(36).slice(2)}`, type: "function", function: { name, arguments: JSON.stringify(args) } }] });
 
 export function reply({ messages, tools = [] }) {
-  if ([LOOK, WEIGH].some((opening) => messages[0].content.startsWith(opening))) return { content: "OK" }; // the second look finds nothing
+  if (SECOND.some((opening) => messages[0].content.startsWith(opening))) return { content: "OK" }; // the second look finds nothing
   const names = tools.map((t) => t.function.name), last = messages.at(-1);
   const typed = messages.findLast((m) => m.role === "user")?.content || "";
   const heard = hear(typed), lines = [...String(last.content).matchAll(/"?(?:line|call|lines)"?:\[?(\d+)|\[(\d+)\]/g)].map((m) => m[1] || m[2]);

@@ -20,12 +20,12 @@ import { hear, ui } from "../sheet/words.js";
 import { withBench } from "./desks.js";
 import { serveDevice } from "./device.js";
 import { house } from "./house.js";
-import { answer, answerFromCopies, doubted, hearSheet, linesOf, onlyCounted, settle, verdictOf, whoToCall } from "./local.js";
-import { sayBack, secondLook } from "./look.js";
+import { answer, answerFromCopies, doubted, freed, hearSheet, linesOf, onlyCounted, settle, verdictOf, whoToCall } from "./local.js";
+import { cleared, sayBack, secondLook } from "./look.js";
 import { checkSender, kindOf, plain } from "./open.js";
 import { readPointer } from "./pointer.js";
 import { hold, warmRules } from "./ready.js";
-import { isHello, takenBack, unsaid } from "./silent.js";
+import { dosesOrDrinks, isHello, takenBack, unsaid } from "./silent.js";
 import { phrase, sayGiven, sayVerdict } from "./steps.js";
 import { toolsFor } from "./tools.js";
 
@@ -61,8 +61,10 @@ const LOOKING = 12_000, WAITING = 4_000; // the second look: how long it may tak
 
 /** Does it say that a limit is not passed? @param {Verdict | null | undefined} v */
 const calm = (v) => !!v && !v.over && v.word !== "unsure";
+/** Is it open only for words that code does not know? @param {Verdict | null | undefined} v */
+const held = (v) => !!v?.held && !v.disputed;
 /** The number that a second look is about. @param {Verdict} v */
-const about = (v) => [v.what, v.given?.amount, v.given?.unit].join(" ");
+const about = (v) => [v.what, v.given?.amount, v.given?.unit, ...(held(v) ? ["held"] : [])].join(" ");
 
 /** The state of one question. */
 class Run {
@@ -211,6 +213,7 @@ export class Session extends EventTarget {
 
     const done = sheet ? this.#onSheet(run, spoken, ear) : this.#onCard(run, spoken, text ? answerFromCopies(text, copies) : null);
     if (calm(done.verdict)) done.verdict = await this.#twice(run, /** @type {Verdict} */ (done.verdict));
+    else if (held(done.verdict)) done.verdict = await this.#words(run, /** @type {Verdict} */ (done.verdict));
     if (run.over) throw run.stop.signal.reason;
     // No second look came, so nobody has weighed what stands beside the number.
     if (sheet && done.verdict && !run.known.has(about(done.verdict))) done.counted = onlyCounted(text, sheet, done.verdict, { now: this.now(), before: run.said.length > 1 ? run.said[0] : null });
@@ -246,7 +249,7 @@ export class Session extends EventTarget {
     // Code listens too. What it hears for itself counts next to what the helper asked.
     // A call that was refused proves nothing, but the count that came with it may. When it is the very number that code compared, there was nothing else to read. On the other side of the limit it leaves the answer open, also when the helper asks again without it.
     const first = claimed?.over ? claimed : own?.over ? own : claimed ?? own, side = (/** @type {any} */ count) => (first ? sideOf(sheet, first.what, { ...first, passed: first.over }, count) : null);
-    const weighed = settle(claimed, own, { refused, missing: refused.size > 0 && missing(run), agreed: !!first && refused.size === 1 && side(refused.get(first.what)?.count) === "equal", disputed: !!first && first.word !== "unsure" && [...(run.counts.get(first.what) ?? []), ...(first.over ? [] : run.claims.get(first.what) ?? [])].some((count) => side(count) === "other"),
+    const weighed = settle(claimed, own, { refused, missing: refused.size > 0 && missing(run), agreed: !!first && refused.size === 1 && side(refused.get(first.what)?.count) === "equal", disputed: !!first && (first.word !== "unsure" || held(first)) && [...(run.counts.get(first.what) ?? []), ...(first.over ? [] : run.claims.get(first.what) ?? [])].some((count) => side(count) === "other"),
       // "The power went out at two. How much sodium may I have?" The helper had no number for the second, and the first is not in doubt for that.
       apart: !!own && [...refused].every(([what, { reason }]) => what !== own.what && reason.startsWith("need-")) });
     // "Not over" is not said of a glass of wine: the sheet has a line for how much, and none for what. Nor is it said to somebody who names a danger.
@@ -284,12 +287,12 @@ export class Session extends EventTarget {
   /** Start the second look at a number that seems to be on the safe side, once for each. It runs while the agents work. @param {Run} run @param {Verdict | null} verdict */
   #look(run, verdict) {
     const { sheet } = this.opened, { chat } = run;
-    if (!sheet || !verdict || !calm(verdict)) return undefined;
+    if (!sheet || !verdict || !(calm(verdict) || (held(verdict) && !dosesOrDrinks(run.said.join("\n"), sheet)))) return undefined;
     const key = about(verdict);
     if (run.known.has(key)) return Promise.resolve(run.known.get(key));
     if (!chat) return undefined;
     const read = (/** @type {string} */ piece) => hearSheet(piece, sheet, { now: this.now() })?.answer.verdict ?? null;
-    const found = run.looks.get(key) ?? secondLook(chat, run.said, verdict, read).catch(() => undefined);
+    const found = run.looks.get(key) ?? (held(verdict) ? cleared(chat, run.said, verdict).then((clear) => (clear ? null : "")) : secondLook(chat, run.said, verdict, read)).catch(() => undefined);
     if (!run.looks.has(key)) found.then((words) => { if (words !== undefined) run.known.set(key, words); });
     run.looks.set(key, found);
     return found;
@@ -307,6 +310,18 @@ export class Session extends EventTarget {
     this.#step(run, "ran", at, phrase("pointed", this.lang, { quote: open.because }));
     this.#verdict(run, open, at);
     return open;
+  }
+
+  /** Code stopped at words that it does not know. When the model has read them and finds that they change nothing, the number says what it says. @param {Run} run @param {Verdict} verdict @returns {Promise<Verdict>} */
+  async #words(run, verdict) {
+    const look = this.#look(run, verdict), at = { who: this.opened.name, depth: 0 }, sheet = /** @type {NonNullable<Opened["sheet"]>} */ (this.opened.sheet);
+    /** @type {any} */ let timer;
+    const found = look && await Promise.race([look, new Promise((done) => { timer = setTimeout(done, WAITING); })]).finally(() => clearTimeout(timer)), free = freed(verdict);
+    if (found !== null || run.over || takenBack(free, run.text, sheet, this.now(), run.said.length > 1 ? run.said[0] : null)) return verdict;
+    this.#step(run, "ran", at, phrase("twice", this.lang));
+    this.#verdict(run, free, at);
+    run.known.set(about(free), null);
+    return free;
   }
 
   /** A plain agent: no lines, and its words are its own. @param {Run} run @param {Spoken | null} spoken @param {Answer | null} code @returns {Answer} */

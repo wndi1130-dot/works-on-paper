@@ -22,7 +22,7 @@ import { settle as notTwice } from "./numbers.js";
 /** @typedef {import("./hear.js").Span} Span */
 /** @typedef {{ times: Time[], spans: Span[], periods: import("./hear.js").Period[] }} Said */
 /** @typedef {"not-said" | "no-limit" | "need-amount" | "need-unit" | "need-time"} Reason */
-/** @typedef {{ ok: true, line: number, passed: boolean, word: "over" | "reached" | "short" | "under" | "notShort" | "unsure", unsure: number[], why?: "span" | "number", because?: string, disputed?: true, clock?: true, also: number[], given: { amount: number, unit: string, days?: number | null }, limit: { amount: number, unit: string, span: { n: number, unit: string } | null }, then: string | null, call: number | null }
+/** @typedef {{ ok: true, line: number, passed: boolean, word: "over" | "reached" | "short" | "under" | "notShort" | "unsure", unsure: number[], why?: "span" | "number", because?: string, disputed?: true, clock?: true, held?: { word: "under" | "notShort", unsure: number[], then: string | null }, also: number[], given: { amount: number, unit: string, days?: number | null }, limit: { amount: number, unit: string, span: { n: number, unit: string } | null }, then: string | null, call: number | null }
  *   | { ok: false, reason: Reason, ask: string, lines: number[], call: number | null }} Result  ask: a key of ui(). why: the line is about a shorter time, or something could not be read or added for certain. because: the typed words that leave it open, when it is words and no number. disputed: the helper's own count lies on the other side, or it pointed at such words. clock: the length was taken up to now */
 
 const ASK = { "not-said": "needAmount", "no-limit": "notOnSheet", "need-amount": "needAmount", "need-unit": "needUnit", "need-time": "needTime" };
@@ -272,7 +272,9 @@ export function checkLimit(sheet, args, context) {
   if (result.ok && !result.passed && result.word !== "unsure") {
     const line = limitsOf(sheet).find((l) => l.n === result.line && l.what === args.what);
     const share = line ? (turn(result.given.amount, result.given.unit, line.unit) ?? line.amount) / (line.amount || 1) : 1, said = onlyAsked(context.said, args.what, share);
-    if (!line || !withinOriginal(said, line, result.given) || uncalmWord(said, line.what, share) || stillWord({ ...context, said }, line, result.given) || goneBefore(said, line, share)) return because({ ...result, word: "unsure", unsure: [...new Set([result.line, ...result.unsure])], why: "number", then: null }, line, { ...context, said }, share);
+    const sure = !!line && withinOriginal(said, line, result.given) && !stillWord({ ...context, said }, line, result.given) && !goneBefore(said, line, share), words = line ? uncalmPlaces(said, line.what, share).found : [];
+    // held: nothing speaks against the number but words that code does not know, or that may change it. Those can be read once more (look.js).
+    if (!line || !sure || words.length) return because({ ...result, ...(sure && !words.some(({ s, rank }) => rank === 2 || FIXED.has(s)) && { held: { word: /** @type {"under" | "notShort"} */ (result.word), unsure: result.unsure, then: result.then } }), word: "unsure", unsure: [...new Set([result.line, ...result.unsure])], why: "number", then: null }, line, { ...context, said }, share);
   }
   // An older rule left it open and quoted nothing.
   if (result.ok && result.word === "unsure" && result.why === "number") { const line = limitsOf(sheet).find((l) => l.n === result.line && l.what === args.what); return because(result, line, context, line ? (turn(result.given.amount, result.given.unit, line.unit) ?? line.amount) / (line.amount || 1) : 1); }
@@ -484,6 +486,8 @@ function withinOriginal(said, line, given, blame = []) {
   return restated(f, parts, shown, false) || no(parts.find((p) => !safe(p)));
 }
 
+/** "900 mg at breakfast and dinner", "two pounds a day": code can tell what is wrong with these, and nobody needs to read them again. Nor where a number stands that no count used. */
+const FIXED = new Set(["two meals", "a day"]);
 /** The last word before "not over": every word that no count used has to be one that changes nothing (calm.js). @param {string | string[]} said @param {string} what @param {number} [share] how much of the limit was counted @returns {string} the word that may change it, or "" */
 export const uncalmWord = (said, what, share = 0) => uncalmPlaces(said, what, share).found[0]?.s ?? "";
 /** The same with every such word, and where it stands. @param {string | string[]} said @param {string} what @param {number} share */
@@ -557,6 +561,7 @@ function counted(sheet, args, context, used) {
   if (result.passed && args.what === "weight" && scaleSaidBroken(plain(listen(context.said, "weight").last.typed))) return unsettled();
   if (result.passed && args.what === "insulin-warm" && keptCold(listen(context.said, "insulin-warm").last)) return unsettled();
   if (args.what === "weight" && result.word === "under" && wentUpBefore(listen(context.said, "weight").last, result.given, sheet)) return unsettled();
+  if (args.what === "weight" && result.word === "under" && dayByDay(listen(context.said, "weight").last)) return unsettled();
   if (args.what === "weight" && result.word === "under" && upToday(listen(context.said, "weight").last, sheet)) return unsettled();
   if (result.word === "under" && ["sodium", "drinks"].includes(args.what) && eveningsOwn(listen(context.said, args.what).last, args.what, result, limitsOf(sheet))) return unsettled();
   if (result.passed && ["sodium", "drinks"].includes(args.what) && ambiguousRest(plain(listen(context.said, args.what).last.typed).f, result.limit)) return unsettled();
@@ -661,6 +666,11 @@ function ambiguousRest(f, limit) {
 function wentUpBefore(heard, given, sheet) {
   const { f } = plain(heard.typed);
   return !heard.pair && WENT_DOWN.test(f) && heard.amounts.some((a) => a.at !== undefined && !a.aside && a.quoted !== true && !a.again && !a.advice && !a.rate && a.unit && measures(a.unit) === "mass" && (convert(a.value, a.unit, "kg") ?? 0) < 25 && Math.abs((convert(a.value, a.unit, given.unit) ?? 0) - given.amount) > 0.01 && WENT_UP.test(clauseOf(f, a.at, a.at + a.text.length)) && !WENT_DOWN.test(clauseOf(f, a.at, a.at + a.text.length)) && limitsOf(sheet).some((l) => l.what === "weight" && l.dir === "up" && meets(l, a.value, /** @type {string} */ (a.unit)) === "yes"));
+}
+/** "Monday up 0.6 kg, Tuesday 0.5, Wednesday 0.7, Thursday 0.6": a small one for each day, and nobody added them up. @param {ReturnType<typeof listen>["last"]} heard */
+function dayByDay(heard) {
+  const small = (/** @type {number} */ value, /** @type {string | null | undefined} */ unit) => (unit ? measures(unit) === "mass" && (convert(value, unit, "kg") ?? 0) < 25 : value < 10);
+  return heard.times.filter((t) => t.weekday !== null && t.weekday !== undefined).length >= 3 && heard.amounts.filter((a) => !a.aside && small(a.value, a.unit)).length + heard.loose.filter((l) => small(l.value, null)).length >= 3;
 }
 /** "Monday 184, Wednesday 181, yesterday 181, today I'm up 3": what came on in this one day has a line of its own, whatever the old weights come to. @param {ReturnType<typeof listen>["last"]} heard @param {Sheet} sheet */
 function upToday(heard, sheet) {

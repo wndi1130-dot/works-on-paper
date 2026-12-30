@@ -8,7 +8,7 @@ import puppeteer from "puppeteer-core";
 import { serve } from "../../tools/serve.mjs";
 import { press, pressSlip } from "../../site/ink/ink.js";
 import { makeKey, sealer } from "../../site/ink/seal.js";
-import { LOOK, WEIGH } from "../../site/reader/openings.js";
+import { SECOND } from "../../site/reader/openings.js";
 
 // Two files use this kit and may run side by side.
 export const PORT = process.argv[1]?.includes("partner") ? 8835 : 8831;
@@ -34,7 +34,7 @@ before(async () => {
   upstream = createServer(async (request, response) => {
     const chunks = [];
     for await (const chunk of request) chunks.push(chunk);
-    const body = JSON.parse(Buffer.concat(chunks)), look = [LOOK, WEIGH].some((opening) => body.messages[0].content.startsWith(opening)); // the second look runs beside the agents and is not in the script
+    const body = JSON.parse(Buffer.concat(chunks)), look = SECOND.some((opening) => body.messages[0].content.startsWith(opening)); // the second look runs beside the agents and is not in the script
     if (!look) asked.push(body);
     const delta = look ? words("OK") : script.shift() ?? words("(the script is over)");
     response.writeHead(200, { "content-type": "text/event-stream" });

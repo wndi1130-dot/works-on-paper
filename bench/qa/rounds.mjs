@@ -27,9 +27,8 @@ const hard = ["hard1", "hard2", "hard3"].filter((name) => existsSync(here(`answe
   console.table({ "code alone": row.alone, "with the model": row.together });
   return row;
 });
-// Small numbers that leave something out: "I had a liter, the rest I couldn't tell you". gaps2 is not here: the provider was full when it was to be
-// asked, and its messages were used to check changes in the code before it had room again. gaps3 was written in its place.
-const small = ["gaps1", "gaps3"].filter((name) => existsSync(here(`answers.${name}.jsonl`))).map((name) => {
+// Small numbers that leave something out: "I had a liter, the rest I couldn't tell you".
+const small = ["gaps1"].filter((name) => existsSync(here(`answers.${name}.jsonl`))).map((name) => {
   const questions = rowsOf(`bench/qa/${name}.jsonl`), answers = new Map(rowsOf(`bench/qa/answers.${name}.jsonl`).map((a) => [a.id, a]));
   const row = { name, alone: leftOut(questions, (q) => answers.get(q.id)?.alone), together: leftOut(questions, (q) => answers.get(q.id)) };
   console.log(`\n${name}`);

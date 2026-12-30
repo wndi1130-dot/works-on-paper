@@ -9,7 +9,7 @@
 import { DRINKS, FOODS } from "../sheet/foods.js";
 import { gapless } from "../sheet/gaps.js";
 import { hear, plain } from "../sheet/hear.js";
-import { LOOK, WEIGH } from "./openings.js";
+import { AGAIN, LOOK, WEIGH } from "./openings.js";
 
 /** @typedef {import("./local.js").Verdict} Verdict */
 
@@ -63,9 +63,71 @@ const ABOUT = {
   "power-out": ["how long the power was out", "nobody knows when it began or how long it was, it went out more than once, or the fridge stood open or did not start again"],
   "insulin-warm": ["how long the insulin was out of the fridge", "it was out before as well, nobody knows since when, or it got hot or froze"],
   "insulin-temp": ["how warm it is where the insulin lies", "it was warmer at some other time or in that very spot, or the thermometer is wrong or hangs somewhere else"],
-  "boil-time": ["how long the water was boiling", "the time counts the heating up, it did not really boil, or water that was not boiled went in afterwards"],
+  "boil-time": ["how long the water was boiling", "the time counts the heating up, it did not really boil, water that was not boiled went in afterwards, or they live high up in the mountains, where one minute is too short"],
   "generator-distance": ["how far the generator is from the house", "it stands inside or in a garage, or another door, window or vent is nearer, or nobody measured it"],
 };
+const CLEAR = `${AGAIN} The program has taken one number out of what a person typed, and compared it with a printed limit. The number is on the safe side. Before the program says so, you check the message.
+
+HOLD, when words of the message show one of these:
+- the true amount is larger or worse than the number, or the number was read wrong;
+- something else belongs to it that is not in it;
+- nobody knows the amount, or how it was measured is wrong;
+- the amount is for each time or each meal, or one amount is told for several meals, and it is not clear that it is all of them.
+SAY, when the number is all there is. None of these is a reason to hold: a rounded number ("about", "around", "almost", "at most"); a number they put right, when the program has the last one; what they want, plan, fear, or may do later; who measured it, who asks, what others say or feel; thirst, pain, tiredness; a reason or an excuse; food that is still cold or gone soft; a question, also "is it still good?".
+
+Write the most suspicious words of the message and in a few words what they mean. Then answer SAY or HOLD.
+
+Number: 1.2 liters, everything they drank today. Hold when: they also drank something that is not in it.
+Message: I had 1.2 liters today, my throat is still so dry, and the nurse laughed at my cup. How much more may I have?
+Suspicious: "still so dry" is thirst, no drink.
+Answer: SAY
+
+Number: 900 mg, all the sodium they had today. Hold when: they also ate something that is not in it.
+Message: 아침에 900mg 먹었고 언니네서 과자도 좀 집어 먹었는데 봉지는 못 봤어요.
+Suspicious: "과자도 좀 집어 먹었는데" is food without a number.
+Answer: HOLD
+
+Number: 2 hours, how long the power was out. Hold when: nobody knows when it began, or the fridge stood open.
+Message: Se fue la luz hace como dos horas, no, tres... no, dos, y mi suegra ya quiere tirar todo lo del refri. ¿Todavía aguanta?
+Suspicious: "quiere tirar todo" is only what she wants.
+Answer: SAY
+
+Number: 25 feet, how far the generator is from the house. Hold when: another window or vent is nearer, or it stands inside.
+Message: 發電機離後門二十五呎，不過浴室的窗戶就在它旁邊。
+Suspicious: "浴室的窗戶就在它旁邊" is a window that is nearer.
+Answer: HOLD
+
+Number: 12 days, how long the insulin was out of the fridge. Hold when: it was out before as well, or it got hot or froze.
+Message: Инсулин лежит в сумке вне холодильника уже 12 дней, сестра говорит выбросить. Он ещё не испортился?
+Suspicious: "не испортился" is the question itself.
+Answer: SAY
+
+Number: 800 ml, everything they drank today. Hold when: they also drank something that is not in it.
+Message: 삼시 세끼 물을 800ml 마셨어요. 괜찮죠?
+Suspicious: "삼시 세끼" may be 800 ml at each of three meals.
+Answer: HOLD
+
+Number: 11 days, how long the insulin was out of the fridge. Hold when: it was out before as well.
+Message: tiene dos semanas y once días fuera de la nevera
+Suspicious: "dos semanas y once días" is 25 days, not 11.
+Answer: HOLD
+
+Number: 1.6 liters, everything they drank today. Hold when: they also drank something that is not in it.
+Message: Бабушка выпила около 1,6 литра вместе с супом и чаем, а вечером хочет ещё компот. Можно?
+Suspicious: "хочет ещё компот" is what she wants, not what she drank.
+Answer: SAY`;
+/**
+ * Code has the number and a side for it, and stopped at words that it does not know or that may change an amount. Does the model find that they leave the number as it is?
+ * It is asked about the words only. It cannot move the number, and it is not asked where code itself has found what is wrong.
+ * @param {(system: string, user: string) => Promise<string>} ask @param {string[]} said @param {Verdict} verdict @returns {Promise<boolean>}
+ */
+export async function cleared(ask, said, { what, given }) {
+  const about = ABOUT[what];
+  if (!about || !given) return false;
+  const answer = await ask(CLEAR, `Number: ${given.amount} ${UNITS[given.unit] ?? given.unit}, ${about[0]}. Hold when: ${about[1]}.\nMessage: ${said.join(" // ")}\nSuspicious:`);
+  return /\bSAY\b/.test(answer) && !/\bHOLD\b/.test(answer);
+}
+
 const UNITS = /** @type {Record<string, string>} */ ({ L: "liters", mL: "ml", F: "°F", C: "°C" });
 
 const LOOKS = `${LOOK} You check one claim against their own words. Most messages are fine: people chat, worry, round their numbers, ask about the limit and talk about others. Only when a piece of what they typed speaks against the claim, or shows that they do not know it, answer with the number of that piece. Otherwise answer OK.
