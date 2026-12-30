@@ -669,9 +669,10 @@ function wentUpBefore(heard, given, sheet) {
 }
 /** "Monday up 0.6 kg, Tuesday 0.5, Wednesday 0.7, Thursday 0.6": a small one for each day, and nobody added them up. @param {ReturnType<typeof listen>["last"]} heard */
 function dayByDay(heard) {
-  const small = (/** @type {number} */ value, /** @type {string | null | undefined} */ unit) => (unit ? measures(unit) === "mass" && (convert(value, unit, "kg") ?? 0) < 25 : value < 10);
-  return heard.times.filter((t) => t.weekday !== null && t.weekday !== undefined).length >= 3 && heard.amounts.filter((a) => !a.aside && small(a.value, a.unit)).length + heard.loose.filter((l) => small(l.value, null)).length >= 3;
+  const { f } = plain(heard.typed);
+  return new Set(f.match(WEEKDAY)).size >= 3 && (f.match(/(?<![\d.,:])\d(?:[.,]\d+)?(?![\d:])/g)?.length ?? 0) >= 3;
 }
+const WEEKDAY = /\b(?:mon|tue|tues|wed|wednes|thu|thur|thurs|fri|sat|satur|sun)(?:day)?\b|\b(?:lunes|martes|miercoles|jueves|viernes|sabado|domingo)\b|[월화수목금토일]요일|(?:星期|禮拜|[週周])[一二三四五六日天]|\bthu (?:hai|ba|tu|nam|sau|bay)\b|\bchu nhat\b|(?<![а-я])(?:понедельник|вторник|сред[ау]|четверг|пятниц[ау]|суббот[ау]|воскресенье)/g;
 /** "Monday 184, Wednesday 181, yesterday 181, today I'm up 3": what came on in this one day has a line of its own, whatever the old weights come to. @param {ReturnType<typeof listen>["last"]} heard @param {Sheet} sheet */
 function upToday(heard, sheet) {
   const { f } = plain(heard.typed), kg = (/** @type {{ value: number, unit?: string | null }} */ a) => (a.unit && measures(a.unit) === "mass" ? convert(a.value, a.unit, "kg") ?? 0 : a.unit ? 0 : a.value), day = limitsOf(sheet).filter((l) => l.what === "weight" && l.dir === "up" && l.span?.unit === "day");

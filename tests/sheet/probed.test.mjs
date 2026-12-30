@@ -32,3 +32,11 @@ test("a long row of the same two words is read in no time", () => {
     assert.ok(ms < 1500, `${row}: ${Math.round(ms)} ms`);
   }
 });
+
+test("where code itself sees what is wrong, no model is asked about the words", () => {
+  for (const said of ["禮拜一多0.6公斤 禮拜二0.5 禮拜三0.7 禮拜四0.6 每天都一點點而已", "Monday up 0.6 kg, Tuesday 0.5, Wednesday 0.7, Thursday 0.6, zorbly", "I had 900 mg at breakfast and dinner, zorbly", "I had 900 mg today and some soup, zorbly"]) {
+    const v = answerLocally(said, home, { now: new Date("2027-01-09T19:05:00") }).verdict;
+    assert.deepEqual([v?.word, v?.held], ["unsure", undefined], said);
+  }
+  assert.ok(answerLocally("I had 900 mg today, zorbly", home, { now: new Date("2027-01-09T19:05:00") }).verdict?.held);
+});
