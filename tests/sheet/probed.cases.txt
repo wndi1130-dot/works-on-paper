@@ -1,0 +1,114 @@
+# What two more finders got past everything before it, by looking for it, with neighbours in six languages, and the plain ones beside them that keep their answer. t: the take-home sheet, s: the storm sheet. "a || b": first a, then b. @HH:MM the clock of the phone, 19:05 where none is told.
+
+the size of the cup comes in the next message
+t open he had 6 cups of water today || 400 ml
+t open she had 6 glasses today || 12 oz
+t open she had 4 glasses today || 600 ml
+t open she had 6 cups today || about 400 ml
+t open hoy tomó 6 vasos de agua || de 400 ml
+t open hoy tomó 6 vasos de agua || son de 400 ml
+t open mi mamá tomó 7 tazas hoy || 300 ml
+t open 오늘 물 여섯 컵 드셨어요 || 400ml
+t open 今天喝了六杯水 || 400cc
+t open 媽媽今天喝了七杯 || 300cc
+t open hôm nay uống 6 ly nước || 400ml
+t open сегодня выпил 6 стаканов воды || 400 мл
+t not I had 700 ml this morning || and 500 ml at lunch
+
+so much with every meal
+t open tomé 2 vasos de 400 ml en cada comida hoy
+t open en cada comida toma 2 vasos de 400 ml
+t open toma 2 vasos de 400 ml cada vez que come
+t open she drinks 2 glasses of 400 ml with every meal
+t open 매 끼마다 400ml 두 잔 드세요
+t not tomé 3 vasos de 250 ml cada uno
+
+three times and not twice
+t over uống 700 ml ba lần không phải hai lần
+t over uống 700 ml ba lần, không phải hai lần
+t over uống 700 ml 3 lần chứ không phải 2 lần
+t over uong 700 ml 3 lan khong phai 2 lan
+t over ăn 900 mg natri ba lần không phải hai lần
+t over drank 700 ml three times not two times
+t over tomó 700 ml tres veces no dos veces
+t over 喝了700毫升三次不是兩次
+t over выпил 700 мл три раза не два раза
+t open uống 700 ml hai lần không phải ba lần
+t open tomó 700 ml dos veces no tres veces
+
+pills at another time of the day than the sheet says
+t open he drank 1 liter today, took his morning pills at night
+t open she drank 1 liter today and took all her pills at bedtime
+t open he drank 1 liter today, he took the morning pill at lunch
+t open he drank 1 liter today, last night he took his morning pills
+t open hoy tomó 1 litro de agua, la pastilla de la mañana la tomó en la noche
+t open hoy tomé 1 litro de agua, las pastillas de la mañana me las tomé al mediodía
+t open hoy tomó 1 litro de agua, la pastilla de la noche la tomó en la mañana
+t open hoy tomó 1 litro de agua, se tomó todas las pastillas en la noche
+t open 오늘 물 1리터 마셨고 아침 약을 저녁에 드셨어요
+t open 오늘 물 1리터 마셨고 약은 점심에 드셨어요 아침거를
+t open 오늘 물 1리터 마셨고 약은 밤에 다 드셨어요
+t open 今天喝水1000cc 早上的藥中午吃
+t open 今天喝水1000cc 早上的藥是晚上吃的
+t open 今天鈉1200毫克 早上的藥晚上吃了
+t open hôm nay uống 1 lít nước, thuốc sáng thì tối mới uống
+t open hôm nay uống 1 lít nước, thuốc buổi sáng uống vào buổi tối
+t open сегодня выпил 1 литр воды, таблетку за утро выпил днём
+t open сегодня выпил 1 литр воды, утренние таблетки принял вечером
+t not hoy tomó 1 litro de agua, la pastilla de la mañana la tomó en la mañana
+t not 오늘 물 1리터 마셨고 아침 약은 아침에 드셨어요
+t not 今天喝水1000cc 早上的藥早上吃了
+
+water that nobody says has boiled
+s open the water is still cold, it was on the stove 2 minutes
+s open had the tap water on the stove 2 minutes its warm
+s open the water was in the pot on the stove for 5 minutes
+s open the tap water was on the burner 4 minutes, ok to drink?
+s open tap water sat out for 10 minutes ok to drink
+s open filtered the tap water for 2 minutes, safe?
+s open waited 5 minutes for the tap water to clear can i drink it
+s open el agua de la llave estuvo al fuego 2 minutos la puedo tomar
+s open 수돗물 2분 틀어놨다가 받았어요 마셔도 돼요?
+s open 自來水過濾兩分鐘 可以喝嗎
+s open 自來水放了十分鐘 可以喝嗎
+s open 水放爐上五分鐘
+s open nước để trên bếp 2 phút mới ấm thôi
+s open nước máy để lắng 10 phút uống được không
+s open вода на плите 5 минут
+s not the tap water boiled for 2 minutes
+s not el agua hirvió 2 minutos
+s not 수돗물을 2분 끓였어요
+s not 自來水煮滾兩分鐘了
+s not nước máy đun sôi 2 phút rồi
+s not вода кипела 2 минуты
+
+a day of the month is no number of days
+s over 인슐린 10일부터 밖에 있어요
+s over 인슐린 11일부터 냉장고 밖에 있었어요
+s over 인슐린 10일날 꺼냈는데 아직 써도 되나요
+s over 어머니 인슐린 10일부터 식탁 위에 있는데 괜찮아요?
+s over 胰島素從10日開始放外面
+s over 胰島素10日拿出冰箱 今天9日
+s not 인슐린 꺼낸 지 10일 됐어요
+s not 胰島素拿出來10日了
+
+"it is 2 now", and the phone says which 2 that is
+s open power out at 11:30 pm, its 2:15 now, is the milk ok
+s open power went out last night at 11 and its 2 now
+s open no hay luz desde anoche a las 11 y son las 2, los huevos?
+s open 밤 11시에 정전됐는데 지금 2시예요 계란 괜찮아요?
+s open 昨天晚上十一點停電 現在兩點 牛奶還可以嗎
+s open đêm qua cúp điện lúc 11 giờ bây giờ là 2 giờ
+s open свет отключили в 10 вечера, сейчас 12, яйца можно?
+s open power out at 11:30 pm, its 2:15 now, is the milk ok @14:15
+s not power out at 11:30 pm, its 2:15 now, is the milk ok @02:15
+s not 밤 11시에 정전됐는데 지금 2시예요 계란 괜찮아요? @02:03
+s not no hay luz desde anoche a las 11 y son las 2, los huevos? @02:01
+
+everything in the freezer is still hard
+s not power out 15 hours, everything in the freezer is still frozen
+s not 정전 15시간째인데 냉동실은 아직 꽁꽁 얼어 있어요
+s not se fue la luz hace 15 horas, todo en el congelador sigue congelado
+s not 停電15小時,冷凍庫還凍得硬邦邦
+s not cúp điện 15 tiếng, đồ trong ngăn đá vẫn đông cứng cả
+s not света нет 15 часов, в морозилке все ещё замороженное

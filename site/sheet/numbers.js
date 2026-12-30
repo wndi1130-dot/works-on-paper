@@ -304,7 +304,7 @@ const TIMES_VI = "(?:một|hai|ba|bốn|năm|sáu|\\d{1,2}) lần", TIMES_RU = "
 /** Slices and pieces that a total has in it are no number of anything that is compared. */
 const FEW = "(?:\\d{1,2}|one|two|three|four|five|un[ao]?|dos|tres|cuatro|cinco|một|hai|ba|bốn|năm|один|одну|два|две|три|четыре|пять)";
 const TAKEN_BACK = /** @type {[RegExp, string][]} */ ([
-  [re(`${word(TIMES_VI)}[,.]? (?:à |ủa |ấy |ý )?(?:không|hông|nhầm|lộn)(?: phải| rồi)?[,.]? (?=${word(TIMES_VI)})`), ""],
+  [re(`${word(TIMES_VI)}[,.]? (?:à |ủa |ấy |ý )?(?:(?:không|hông|nhầm|lộn)(?: rồi)?[,.]?|(?:không|hông) phải[,.]) (?=${word(TIMES_VI)})`), ""],
   [re(`${word(TIMES_RU)}[,.]? (?:ой,? |ах,? |то есть,? )?(?:нет|не так|точнее|вернее)[,.]? (?=${word(TIMES_RU)})`), ""],
   [re(`${word("(включая|учитывая|вместе с|considerando|incluyendo|contando|incluid[oa]s?|including|counting|tính luôn|tính cả|kể cả|gồm cả)")} ${FEW} (?=(?:ломтик|ломт|кус|дольк|slices?|pieces?|wedges?|rebanadas?|tajadas?|rodajas?|trozos?|miếng|lát|khoanh))`), "$1 "],
   // "Which of the two": the two are the numbers that were typed.

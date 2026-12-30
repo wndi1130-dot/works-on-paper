@@ -29,7 +29,7 @@ test("the second look and a question that is stopped need nothing newer either",
   const text = "Dad had 1.2 liters today, and his thermos went round the whole table.";
   scripted([call("limit_watch", { request: text }), call("website_check_limit", { what: "drinks", amounts: [{ amount: 1.2, unit: "L" }] }), words("[8]"), words("[8]")], undefined, () => "2");
   const session = await sit(), answer = await session.ask(text);
-  assert.deepEqual([answer.by, answer.verdict?.word, answer.verdict?.because], ["agents", "unsure", "his thermos went round the whole table"]);
+  assert.deepEqual([answer.by, answer.verdict?.word, answer.verdict?.because], ["agents", "unsure", "round the whole table"]);
   scripted([(/** @type {any} */ _, /** @type {any} */ init) => new Promise((_done, fail) => init.signal.addEventListener("abort", () => fail(init.signal.reason), { once: true }))]);
   const stopped = session.ask(text);
   setTimeout(() => session.stop(), 30);

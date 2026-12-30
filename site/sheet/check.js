@@ -438,6 +438,10 @@ function withinOriginal(said, line, given, blame = []) {
     && ((parts[0].unit === "feet" && parts[1].unit === "inches") || (parts[0].unit === "minutes" && parts[1].unit === "seconds"))
     && tidy(parts[0].size + parts[1].size) === shown && shown >= line.amount) return true;
   if (adds) {
+    if (what === "drinks" && Array.isArray(said) && said.length > 1 && !ONTOP.test(said[said.length - 1])) {
+      const own = original(said.slice(0, -1).join("; ")).f.length, sized = (/** @type {{ unit: string | null }} */ p) => !!p.unit && p.unit !== "cups" && p.unit !== "count", size = parts.filter((p) => p.at >= own && sized(p)), cups = amounts.find((a) => a.at < own && (a.unit === "cups" || a.unit === "count") && a.value >= 2);
+      if (cups && size.length === 1 && !parts.some((p) => p.at < own && sized(p)) && tidy(cups.value * size[0].size) > line.amount) return no(size[0]);
+    }
     if (tidy(parts.reduce((sum, p) => sum + p.size, 0)) <= line.amount) return true;
     const many = amounts.find((a) => a.unit === "count"); if (many) return no(many);
     // The first number that is one too many.

@@ -919,6 +919,32 @@ const namedIn = (piece) => new Set([...piece.matchAll(/\uE000+/gu)].map((m) => m
 const TWICE = /(?<!\p{L})(?:twice|(?:two|three|2|3) times|(?:dos|tres|2|3) veces|(?:hai|ba|2|3) lần|дважды|трижды|(?:два|три|2|3) раза)(?!\p{L})|(?:두|세|2|3) ?번(?!째)|[兩两二三23][次遍]/iu;
 const PER_DAY = /(?<!\p{L})(?:(?:a|per|each|every) day|daily|al d[ií]a|por d[ií]a|cada d[ií]a|diari\p{L}+|(?:một|mỗi|hằng|hàng) ngày|ngày (?:uống )?(?:hai|ba|2|3)|в день|в сутки|ежедневно|каждый день)(?!\p{L})|하루(?:에)? ?(?:두|세|2|3)|매일|[一每]天|每日/iu;
 const EARLY = /(?<!\p{L})(?:morning|breakfast|mañana|desayuno|sáng|утр\p{L}*|завтрак\p{L}*)(?!\p{L})|아침|오전|早[上晨餐]|今早|上午/iu, LATER = /(?<!\p{L})(?:night|tonight|evening|bedtime|bed|noche|anoche|acostar\p{L}*|tối|đêm|ngủ|вечер\p{L}*|ноч\p{L}*|сном)(?!\p{L})|저녁|밤|자기 ?전|취침|晚上|今晚|睡前/iu;
+/** Pills that carry a time of the day in their name: "the morning pills", 早上的藥, "таблетку за утро". */
+const NAMED_FOR = /** @type {[string, RegExp][]} */ (Object.entries({
+  morning: [r`(?:morning|breakfast)(?:'s)? (?:pills?|meds?|medications?|medicines?|tablets?|doses?)|(?:pastillas?|medicinas?|medicamentos?|p[ií]ldoras?|dosis) de(?: la)? mañana|(?:thuốc|thuoc|viên|liều)(?: của)?(?: buổi| cữ)? (?:sáng|sang)|(?:таблетк|лекарств|пилюл)\p{L}* (?:за|на) утро|утренн\p{L}+ (?:таблетк|лекарств|пилюл|доз)\p{L}*`, r`아침 ?(?:약|거|것|분)|早[上晨](?:的|該吃的|要吃的)?[藥药]`],
+  noon: [r`(?:noon|lunch|midday|afternoon) (?:pills?|meds?|tablets?|doses?)|(?:pastillas?|medicinas?|dosis) (?:de la tarde|del mediod[ií]a)|(?:thuốc|thuoc|liều)(?: buổi| cữ)? (?:trưa|trua|chiều|chieu)|дневн\p{L}+ (?:таблетк|лекарств|доз)\p{L}*`, r`점심 ?(?:약|거|것|분)|[中下]午(?:的|該吃的|要吃的)?[藥药]`],
+  bedtime: [r`(?:evening|night(?:time)?|bedtime)(?:'s)? (?:pills?|meds?|medications?|medicines?|tablets?|doses?)|(?:pastillas?|medicinas?|medicamentos?|p[ií]ldoras?|dosis) de(?: la)? noche|(?:thuốc|thuoc|viên|liều)(?: của)?(?: buổi| cữ)? (?:tối|toi|đêm|dem)|(?:таблетк|лекарств|пилюл)\p{L}* (?:за|на) (?:вечер|ночь)|(?:вечерн|ночн)\p{L}+ (?:таблетк|лекарств|пилюл|доз)\p{L}*`, r`(?:저녁|밤|자기 ?전) ?(?:약|거|것|분)|(?:晚上|睡前)(?:的|該吃的|要吃的)?[藥药]`],
+}).map(([slot, [spaced, close]]) => [slot, new RegExp(`(?<!\\p{L})(?:${spaced})(?!\\p{L})|${close}`, "giu")]));
+/** All of them in the evening, on a sheet that has some for the morning. */
+const ALL_AT_NIGHT = /(?<!\p{L})all (?:of )?(?:(?:his|her|my|the|their|your) )?(?:pills|meds|medicines?|medications?|tablets)(?!\p{L})[^.;,!?]{0,14}(?<!\p{L})(?:at (?:bedtime|night)|before bed)|todas (?:las |sus |mis )?(?:pastillas|medicinas)[^.;,!?]{0,12}(?:en|por) la noche|약[을은]? ?(?:밤|저녁)에 (?:다|모두|전부|한꺼번에)|[藥药](?:全部|一次|一起)?(?:都)?(?:在)?(?:晚上|睡前)(?:才)?(?:全部|一起|一次)|(?:晚上|睡前)(?:才)?(?:一次|一起|全部)(?:把)?[^,，。]{0,4}[吃服]|(?:hết|tất cả|toàn bộ)(?: các)? thuốc[^.;,!?]{0,12}(?:tối|đêm)|все (?:свои )?таблетки[^.;,!?]{0,16}(?:вечером|ночью|на ночь)/iu;
+/** "Took his morning pills at night": the words that say so. The sheet knows nothing of that. @param {string} text @param {Sheet} sheet */
+function movedDose(text, sheet) {
+  if (!ANY_PILL.test(text) || !TOOK_DOSE.test(text)) return null;
+  const all = sheet.lines.some((l) => l.type === "med" && l.doses.morning > 0) ? ALL_AT_NIGHT.exec(text) : null;
+  if (all) return all[0].trim();
+  const names = NAMED_FOR.flatMap(([slot, re]) => [...text.matchAll(re)].map((m) => ({ slot, at: m.index, end: m.index + m[0].length })));
+  for (const [from, to] of names.length ? parts(text, DOSE_ENDS) : []) {
+    const own = names.filter((n) => n.at >= from && n.end <= to), rest = own.reduce((s, n) => s.slice(0, n.at - from) + " ".repeat(n.end - n.at) + s.slice(n.end - from), text.slice(from, to));
+    if (!own.length || !TOOK_DOSE.test(rest)) continue;
+    for (const [slot, re] of DOSE_TIMES) for (const m of rest.matchAll(re)) for (const n of own) {
+      const at = from + m.index, end = at + m[0].length, gap = at >= n.end ? text.slice(n.end, at) : text.slice(end, n.at);
+      if (slot === n.slot || own.some((o) => o.slot === slot) || gap.length > 38 || OTHER_AMOUNT.test(gap)) continue;
+      return text.slice(Math.min(n.at, at), Math.max(n.end, end)).trim();
+    }
+  }
+  return null;
+}
+
 /** Once more, and then nothing or a time of day: "and again at 9", "а в 9 ещё раз". */
 const AGAIN = /(?<!\p{L})(?:again|once more|otra vez|de nuevo|lần nữa|(?:ещ[её] раз|снова|опять|повторно))(?=\s*(?:[.,;!?]|$| (?:at|around|an hour|later|two|a las|al|как|в|через|lúc|sau)(?!\p{L})))|(?<!\p{L})volv\p{L}+ a (?:tom|d)ar\p{L}*|또 ?(?:먹|드)|한 ?번 ?더|又[^，。]{0,4}[吃服餵]/iu;
 /** @param {string} text @param {string} typed with every medicine of the sheet masked @returns {string | null} */
@@ -1028,6 +1054,8 @@ export function changedIn(text, sheet) {
     if (/(?<![가-힣])안 ?(?:빼|까먹|깜빡|잊|걸[렀러]|거르|건너|놓[쳤치]|끊)|(?:빼먹|까먹|잊|거르|건너뛰|놓치|끊)지(?:는|도)? ?않/.test(words) && !asking) continue;
     return quote(words, [text]) ?? quote(words.split(/\s+/).slice(0, 4).join(" "), [text]) ?? [...words].slice(0, 60).join("");
   }
+  const moved = movedDose(text, sheet);
+  if (moved) return moved;
   const mixed = MIXED_UP.exec(typed);
   if (mixed && !NEVER.test(typed.slice(0, mixed.index))) return text.slice(mixed.index, mixed.index + mixed[0].length);
   return differentCount(text, sheet, pills) ?? problemNearPill(text, typed) ?? doseStory(text, typed) ?? tooMany(text, sheet);
