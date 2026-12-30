@@ -1,4 +1,4 @@
-# What two more finders got past everything before it, by looking for it, with neighbours in six languages, and the plain ones beside them that keep their answer. t: the take-home sheet, s: the storm sheet. "a || b": first a, then b. @HH:MM the clock of the phone, 19:05 where none is told.
+# What two more finders got past everything before it, by looking for it, with neighbours in six languages, and the plain ones beside them that keep their answer. t: the take-home sheet, s: the storm sheet, c: a sheet with limits that are passed on the way down. "a || b": first a, then b. @HH:MM the clock of the phone, 19:05 where none is told.
 
 the size of the cup comes in the next message
 t open he had 6 cups of water today || 400 ml
@@ -144,3 +144,36 @@ s not 냉장고 음식 먹어도 돼요? || 정전된 지 2시간 됐어요
 s open power out 2 hours, fridge door has been open the whole time
 s open 냉장고 문이 열려 있는데 음식 괜찮아요? || 정전된 지 2시간 됐어요
 s open ¿la puerta de la nevera está abierta, está bien la comida? || se fue la luz hace 2 horas
+
+it was higher before, and now it is under the line
+c over pulse is under 50
+c not pulse is over 60
+c not Her oxygen was 95%
+c over pulse was 60 earlier, now under 50
+c over his pulse was 60, now it is under 50
+c over blood sugar was 90, now under 70
+c over oxygen was 95, now under 92
+c over 맥박이 60이었는데 지금은 50 아래예요
+c over 혈당이 90이었는데 지금은 70 아래로 떨어졌어요
+c over el pulso era 60, ahora menos de 50
+c over el oxígeno era 95, ahora menos de 92
+c over 血糖本來90，現在不到70
+c over mạch lúc trước 60, giờ dưới 50
+c over сахар был 90, сейчас меньше 70
+
+a liter and some milliliters, at two meals
+t open I drank 1 L 200 mL at breakfast and dinner
+t open 아침이랑 저녁에 1리터 200밀리 마셨어요
+t open sáng và tối uống 1 lít 200 ml
+t not 점심에 1리터 200밀리 마셨어요
+t not 아침에 1리터 200밀리, 저녁에 500밀리 마셨어요
+t not I had 1 L 200 mL at breakfast and 500 mL at dinner
+t not 아침 저녁에 700ml, 500ml 마셨어요
+
+pills on top of a number of milligrams
+c open I took 2000 mg of Tylenol and 3 Tylenol
+c open 타이레놀 2000mg 먹고 타이레놀 두 알 더 먹었어요
+c open tomé 2000 mg de Tylenol y 3 pastillas más
+c open 吃了2000毫克泰諾，又吃了兩顆
+c open uống 2000 mg Tylenol và thêm 2 viên
+c open принял 2000 мг тайленола и ещё 2 таблетки

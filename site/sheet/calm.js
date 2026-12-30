@@ -10,7 +10,7 @@ const fold = (s) => s.replace(/[\u00c0-\u024f\u1e00-\u1effёЁ]/g, (c) => (c ===
 const SIMPLE = new Map(["吗嗎这這问問为為着著让讓给給听聽谁誰么麼里裡后後关關灯燈饼餅面麵汉漢别別护護师師妈媽爷爺们們报報记記录錄壶壺锅鍋盘盤码碼该該对對错錯担擔紧緊张張严嚴惯慣减減轻輕丢丟从從满滿净淨够夠虾蝦鸭鴨鹅鵝酱醬卤滷咸鹹黄黃红紅绿綠乌烏龙龍鲜鮮帮幫请請谢謝烦煩认認议議设設变變涨漲肿腫脏髒脑腦亲親爱愛妇婦摄攝饿餓馒饅卖賣烫燙冲沖滤濾杀殺细細浊濁风風阳陽库庫墙牆处處边邊响響声聲烟煙绳繩续續复復针針剂劑笔筆屉屜厅廳叶葉罗羅卜蔔虽雖进進较較险險带帶习習换換实實现現业業买買东東浓濃颗顆数數单單总總稳穩脚腳胆膽联聯系繫络絡终終结結乐樂团團参參场場级級贴貼页頁称稱负負费費达達边邊闷悶队隊验驗检檢查查传傳园園丽麗温溫汤湯苹蘋鸡雞鱼魚猪豬"].flatMap((s) => [...s].reduce((/** @type {[string, string][]} */ all, c, i, a) => (i % 2 ? [...all, [a[i - 1], c]] : all), [])));
 
 /** @typedef {{ at: number, end: number, value: number, unit: string | null }} Mark a number of the unchanged text */
-/** @typedef {{ text: string, at?: number, pack?: number, times?: number, whole?: number, total?: unknown, aside?: unknown, value?: number, n?: number, unit?: string | null }} Item what hear() made of one */
+/** @typedef {{ text: string, at?: number, pack?: number, times?: number, whole?: number, joined?: boolean, total?: unknown, aside?: unknown, value?: number, n?: number, unit?: string | null }} Item what hear() made of one */
 /** @typedef {{ calm: Set<string>, never: Set<string>, only: Set<string>, join: Set<string>, top: Set<string>, each: Set<string>, part: Set<string>, pill: Set<string>, now: Set<string>, lead: Set<string>, but: Set<string>, last: Set<string>, tend: Set<string>, food: Set<string>, meal: Map<string, number>, on: Record<string, Set<string>>, onStems: Record<string, Set<string>>, stems: Set<string>, bad: Set<string>, bare?: Map<string, string[][]>, long: Map<string, string[][]> }} Words */
 /** @typedef {"en" | "ko" | "es" | "zh" | "vi" | "ru"} Lang */
 
@@ -277,7 +277,7 @@ function tokens(raw, f, what, marks, heard, clocks, aside) {
   const eaten = ABOUT[what] === "eaten", /** @type {Token[]} */ taken = [];
   const packs = new Map(); for (const h of heard) if (h.pack !== undefined) packs.set(h.pack, (packs.get(h.pack) ?? 0) + 1);
   const copies = new Set([...packs.values(), ...heard.flatMap((h) => (h.times ? [h.times] : []))]), told = marks.filter((m) => m.unit && m.unit !== "count" && m.unit !== "bpm").length, total = heard.some((h) => h.total);
-  const put = (/** @type {number} */ at, /** @type {number} */ end, /** @type {Token["kind"]} */ kind, more = {}) => { const over = taken.find((t) => t.at < end && t.end > at); if (over) { if (over.kind !== "0") { over.end = Math.max(over.end, end); if (over.kind === "#" && kind === "#") over.at = Math.min(over.at, at); } return; } taken.push({ at, end, kind, s: kind, text: f.slice(at, end), ...more }); };
+  const put = (/** @type {number} */ at, /** @type {number} */ end, /** @type {Token["kind"]} */ kind, more = {}) => { const over = taken.find((t) => t.at < end && t.end > at); if (over) { if (over.kind !== "0") { over.end = Math.max(over.end, end); if (over.kind === "#" && kind === "#") { over.at = Math.min(over.at, at); for (let i = taken.length - 1; i >= 0; i--) { const t = taken[i]; if (t !== over && t.kind === "#" && t.at < over.end && t.end > over.at) { over.end = Math.max(over.end, t.end); taken.splice(i, 1); } } } } return; } taken.push({ at, end, kind, s: kind, text: f.slice(at, end), ...more }); };
   for (const m of marks) {
     const mine = heard.find((h) => (h.value === m.value || h.n === m.value || h.whole === m.value) && h.text && f.slice(m.at).startsWith(h.text)) ?? heard.find((h) => h.value === m.value || h.whole === m.value || h.n === m.value);
     // "Otra vez", "one more" is no number that was used up: the words stay, and stand on the list. So does "two times" where nothing is multiplied.
@@ -409,7 +409,9 @@ export function uncalmAll(raw, f, what, marks, heard, aside = [], share = 0, sho
   // "Up 2 pounds a day": so much every day, and nobody said for how many.
   if (about === "weight") for (let i = 1; i < all.length; i++) if (all[i - 1].kind === "#" && /^(?:an?|every|each|al|por|cada|mot|moi|每) /.test(all[i].text ?? "") && !/^(?:quá|qua|than|over|超過|過)$/.test(key[i - 2] ?? "")) stop(0, "a day", i);
   // "900 mg at breakfast and dinner" may be twice as much. A total, or a number for each of them, says that it is not.
-  if (adds && groups.size > 1 && groups.size > sizes && !heard.amounts.some((a) => a.total)) stop(0, "two meals", meals[0]);
+  // "1 liter 200 ml" is one amount in two pieces.
+  const pieces = Math.min(heard.amounts.filter((a) => a.joined).length, all.filter((t, i) => t.kind === "#" && all[i - 1]?.kind === "#").length);
+  if (adds && groups.size > 1 && groups.size > sizes - pieces && !heard.amounts.some((a) => a.total)) stop(0, "two meals", meals[0]);
   // One word that no list has: only a food or a drink that hear() knows, beside its own amount.
   const lone = unknown.length === 1 && !but && [FOODS, DRINKS, FOODS_VI, DRINKS_VI].some((re) => [...unknown[0].s.matchAll(re)].some((m) => m.index === 0 && (m[0].length === unknown[0].s.length || (lang === "ko" && ends(unknown[0].s.slice(m[0].length)))))) && named(unknown[0].at, unknown[0].end);
   if (!lone) for (const { at, end, s } of unknown) stop(1, s, at, end - at);

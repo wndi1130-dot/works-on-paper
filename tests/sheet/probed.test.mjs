@@ -6,11 +6,18 @@ import { test } from "node:test";
 import { answerLocally } from "../../site/reader/local.js";
 import { home, storm } from "./gate-cases.mjs";
 
+// Limits that no sample sheet has: the ones that are passed on the way down, and pills.
+const call = { do: "call", who: "Ward 5 West" }, below = (/** @type {number} */ n, /** @type {string} */ what, /** @type {number} */ amount, /** @type {string} */ unit, /** @type {string} */ name) => ({ n, type: "limit", group: "call-if", what, dir: "at-most", amount, unit, span: null, then: call, text: `${name} ${amount} or lower: call Ward 5 West.` });
+const care = /** @type {typeof home} */ (/** @type {unknown} */ ({ ...home, lines: [
+  { n: 1, type: "cap", group: "medicines", what: "acetaminophen", amount: 3000, unit: "mg", per: "day", text: "Acetaminophen (Tylenol): no more than 3,000 mg a day." },
+  below(2, "oxygen", 92, "%", "Oxygen"), below(3, "blood-sugar", 70, "mg/dL", "Blood sugar"), below(4, "pulse", 50, "bpm", "Pulse"),
+] }));
+
 const blocks = readFileSync(new URL("probed.cases.txt", import.meta.url), "utf8").replace(/\r/g, "").trim().split("\n\n").slice(1).map((b) => b.split("\n"));
 for (const [name, ...lines] of blocks) test(name, () => {
   const wrong = lines.flatMap((line) => {
-    const [, on, want, all, clock = "19:05"] = /** @type {RegExpExecArray} */ (/^([ts]) (not|over|open) (.+?)(?: @(\d\d:\d\d))?$/.exec(line)), turns = all.split(" || "), said = turns.pop() ?? "";
-    const v = answerLocally(said, on === "t" ? home : storm, { now: new Date(`2027-01-09T${clock}:00`), before: turns[0] ?? null }).verdict, got = !v || v.word === "unsure" ? "open" : v.over ? "over" : "not";
+    const [, on, want, all, clock = "19:05"] = /** @type {RegExpExecArray} */ (/^([tsc]) (not|over|open) (.+?)(?: @(\d\d:\d\d))?$/.exec(line)), turns = all.split(" || "), said = turns.pop() ?? "";
+    const v = answerLocally(said, { t: home, s: storm, c: care }[on] ?? home, { now: new Date(`2027-01-09T${clock}:00`), before: turns[0] ?? null }).verdict, got = !v || v.word === "unsure" ? "open" : v.over ? "over" : "not";
     // What is over may be left open too. Only "not over" would be wrong there.
     return got === want || (want === "over" && got === "open") ? [] : [`${got} instead of ${want}: ${line.slice(2)}`];
   });

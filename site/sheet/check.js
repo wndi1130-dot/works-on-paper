@@ -437,7 +437,8 @@ function withinOriginal(said, line, given, blame = []) {
     const size = turn(a.value, unit, line.unit);
     if (size === null || !Number.isFinite(size)) return no(a);
     if (size === line.amount && printed.test(f.slice(Math.max(0, a.at - 48), a.at))) continue;
-    if (size === line.amount && ((line.dir !== "less" && least) || (adds && allowedBy(f, a.at, a.end)))) continue;
+    // "His pulse was 60, now it is under 50": where the line is passed on the way down, under it is over it.
+    if (size === line.amount && ((line.dir !== "less" && line.dir !== "at-most" && least) || (adds && allowedBy(f, a.at, a.end)))) continue;
     if (what === "blood-pressure" && !a.unit && /\d{2,3}\s*(?:\/|over)\s*$/.test(f.slice(0, a.at))) continue;
     parts.push({ ...a, size });
   }
