@@ -549,6 +549,8 @@ export function weighed(s) {
     heavy = told.length ? told : big.every((a) => a.n > top * 0.9) ? big : [], light = rest.filter((a) => a.unit && a.n < 25), unit = light[0]?.unit ?? "";
   const listed = heavy.length > 2 && light.length > 0 && !(told.length && big.length > told.length && big.some((a) => !a.unit && a.n > top * 0.9)) && heavy.every((a) => !a.unit || a.unit === unit) && light.every((d) => d.unit === unit && heavy.some((a, i) => heavy.some((b, k) => k > i && Math.abs(Math.abs(b.n - a.n) - d.n) < 0.06)));
   // A reported gain since yesterday is not explained by equal arithmetic across older weeks.
+  // A reported gain since yesterday is not explained by equal arithmetic across older weeks.
+  if (listed && /(?:weeks? ago|last month)/.test(s) && /since yesterday/.test(s)) return s;
   // "Monday 184, Wednesday 181, yesterday 181, today up 3": what came on today is told by no two of the old ones. Nor by weights that go up and down.
   const clause = (/** @type {{ at: number, end: number }} */ { at, end }) => (/(?:[^\d,.;，。；、!?！？]|(?<=\d)[.,](?=\d)|\d)*$/.exec(s.slice(0, at))?.[0] ?? "") + s.slice(at, end) + (/^(?:[^\d,.;，。；、!?！？]|(?<=\d)[.,](?=\d))*/.exec(s.slice(end))?.[0] ?? "");
   if (listed && ((light.some((d) => TODAY.test(clause(d))) && !heavy.some((a) => TODAY.test(clause(a)))) || (heavy.some((a, i) => i && a.n > heavy[i - 1].n) && heavy.some((a, i) => i && a.n < heavy[i - 1].n)))) return s;

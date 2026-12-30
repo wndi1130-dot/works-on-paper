@@ -83,7 +83,7 @@ The site has a button for each of these. You can also do all of them with a prin
 | Public networks pressed and read back exactly | 269 of 269 | `bench/ink/results.json` |
 | Sheet in a slanted picture (45°, blur, noise), version 20 square | 100 of 100. One pass of an ordinary reader: 26 | `bench/scan/results.json` |
 | Fresh questions in six languages, written and labelled by other models, asked once | see `bench/qa/README.md` | `bench/qa/` |
-| Everyday messages made by rule, in six languages, answered by code alone | 27,000. One broken limit was called "not over", there was no false alarm, and 132 were left open | `node bench/qa/known.mjs 750` |
+| Everyday messages made by rule, in six languages, answered by code alone | 27,000. None of the broken limits was called "not over", there was no false alarm, and 366 were left open | `node bench/qa/known.mjs 750` |
 | Names of food and drink that change the number beside them ("두유 190ml" is one carton, not two) | 0 of 3,510 | `tests/sheet/names.test.mjs` |
 | Words written by a model on a sheet's screen | 0, by construction | `tests/reader/screen.test.mjs` |
 | Damaged squares that opened with changed content | 0 of 6,000 | `tests/ink/damage.test.mjs` |
