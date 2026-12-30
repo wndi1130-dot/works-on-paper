@@ -31,7 +31,7 @@ A name slip has three other rows: `slip`, the digest of its sheet, a name of 1 t
 
 Characters `0-9A-Z$*+-./:` count 0 to 42 in that order. Two bytes are the number `256 a + b`, written as three characters, lowest first; a last single byte is two. Then one `0`, which readers take off. A scanned address holds the text after its `#`.
 
-The QR code has two segments: the address with its `#` in byte mode, the text in alphanumeric mode. Its level is M in the smallest version that fits, up to 26, and L after that. M was measured against Q at the same printed width of 64 mm: of 416 pictures of a tilted, blurred, folded or partly covered page, one pass of an ordinary reader read version 16-M in 209 and 19-Q in 168; our own reader read 360 and 359 (`bench/scan/results.json`, `level_choice`). Q was better only where a thumb covered a fifth of the square.
+The QR code has two segments: the address with its `#` in byte mode, the text in alphanumeric mode. Its level is M in the smallest version that fits, up to 26, and L after that. M was measured against Q at the same printed width of 64 mm: of 416 pictures of a tilted, blurred, folded or partly covered page, one pass of an ordinary reader read level M (versions 16 and 17, one for each sheet) in 209 and level Q (versions 19 and 20) in 168; our own reader read 360 and 359 (`bench/scan/results.json`, `level_choice`). With our own reader, Q was better only where a thumb covered a fifth of the square. The ordinary reader did better with Q there too, and it read a few more with Q when a thumb covered 15% of the square (13 against 11) and when the page had a crease of 20 degrees (8 against 7).
 
 ## 4. The stream
 

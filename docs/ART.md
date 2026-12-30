@@ -32,12 +32,12 @@ One picture: **a white enamel fridge door on a bright morning, with real paper o
 
 Contrast: body text at least 7:1, large text at least 4.5:1, focus ring 3 px `--pen` with 2 px gap.
 
-Dim kitchen: when the system asks for dark, the door becomes a kitchen with the light off: enamel `#20282B`, paper stays paper at `#F3F1EA`. Nothing else changes.
+Dim kitchen: when the system asks for dark, the door becomes a kitchen with the light off: enamel `#20282B`, paper stays paper at `#F3F1EA`. The words on the door turn light, the shadows get darker, and the focus ring becomes `#9DB2FF` because the pen is too dark to see there. The colours on the paper stay the same.
 
 ## Type
 
 - **Atkinson Hyperlegible Next** (variable, OFL) for the sheet and the interface. It was drawn by the Braille Institute for low-vision readers, which is the reason to use it.
-- **Atkinson Hyperlegible Mono** for the receipt only.
+- **Atkinson Hyperlegible Mono** for the receipt, for code and for text that is pasted in.
 - Translations: subset files of Noto Sans KR, Noto Sans TC and Noto Sans (Vietnamese, Cyrillic), only the characters the phrase book needs, weights 400 and 700.
 - Sizes on the door: 15 / 17 / 21 / 28 / 44. Line length at most 62 characters.
 - Tabular figures wherever numbers line up.
@@ -51,15 +51,16 @@ Dim kitchen: when the system asks for dark, the door becomes a kitchen with the 
 - Lines are numbered in the margin with large tabular figures, because the number is how everyone refers to a line.
 - Medicines are rows with four columns, morning, noon, evening, bedtime. Pills are filled circles, one per pill. An empty slot is a small dash, never blank.
 - Groups are separated by space and one heavy rule, with a short heading. "Call 911" stands alone, reversed white on black.
-- The square: 64 mm, lower right, 4-module quiet zone, not across a fold at 1/3 or 2/3 height. Beside it: **This is not a link. The whole helper is printed in this square.** Then one line on how to use it.
+- The square: 64 mm, lower right, 4-module quiet zone, not across a fold at 1/3 or 2/3 height. Beside it: **Scan it and ask in your language.** Then: "The whole helper is printed in this square. It takes 377 bytes, and after the first time it needs no signal."
 - Four corner marks of different shape, 5 mm, for flattening the photograph.
-- Footer: issuer, sheet number, printed date, good until, bytes in the square, first 8 characters of the key.
+- Under the title: the printed date and the date until which the sheet is good.
+- Footer: issuer, sheet number, the first 8 characters of the SHA-256 of the key, and a line that says the example is made up.
 - The translated sheet uses the same grid and the same boxes, so the two register exactly.
 
 ## The door (first screen, desktop 1440 x 900)
 
 - Letters spell WORKS ON PAPER, top left, plastic fridge letters, slightly uneven, one or two can be nudged.
-- The discharge sheet hangs left of centre from two round magnets, about 46% of the width, cropped by the bottom of the screen. Its square is visible without scrolling.
+- The discharge sheet hangs left of centre from two round magnets, about 48% of the width, cropped by the bottom of the screen. Its square is visible without scrolling.
 - The phone lies over it at the right, about 300 px wide, a plain dark slab with a thin rim. It is held by nothing, and can be dragged.
 - One sentence and one instruction, printed on the enamel, right of the letters.
 - Right edge: the receipt hangs from one magnet and grows as agents work. Below it the pizza magnet and the storm sheet, half seen, each a button.
