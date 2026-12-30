@@ -209,3 +209,25 @@ test("what a second pair of eyes found: numbers that were lost, dates, about, qu
     assert.equal(verdict(got), want, `${name}: ${said} ${JSON.stringify(args)}`);
   }
 });
+
+test("a zero that a helper filled in changes nothing", () => {
+  for (const [said, args] of [
+    ["He gained 1.5 kg since yesterday.", { amounts: kg(1.5), over: "yesterday" }],
+    ["He gained 0.5 kg since yesterday.", { amounts: kg(0.5), over: "yesterday" }],
+    ["gained 2.9 lb since yesterday", { amounts: lb(2.9), over: "since yesterday" }],
+    ["gained 2 kg in three days", { amounts: kg(2), over: "three days" }],
+    ["gained 1.5 kg", { amounts: kg(1.5) }],
+    ["I weigh 71.5 kg today", { amounts: kg(71.5), over: "today" }],
+    ["I weighed 70 kg yesterday and 71.5 kg today", { amounts: kg(71.5), over: "yesterday" }],
+    ["He gained 1.5 kg since yesterday.", { amounts: kg(0.5), over: "yesterday" }], // not what was typed
+  ]) {
+    const { amount, unit } = args.amounts[0];
+    for (const more of [{ was: 0, is: amount }, { is: amount }]) assert.deepEqual(run(home, said, { what: "weight", ...args, ...more, unit, comes_to: { amount, unit } }), run(home, said, { what: "weight", ...args, comes_to: { amount, unit } }), said);
+  }
+  for (const [said, what, amount, unit] of [["1.2 liters of water today", "drinks", 1.2, "liters"], ["2.3 liters of water today", "drinks", 2.3, "liters"], ["1,200 mg of sodium today", "sodium", 1200, "mg"], ["1.2 liters of water today, and then some more", "drinks", 1.2, "liters"]]) {
+    assert.deepEqual(run(home, said, { what, amounts: [{ amount, unit }], was: 0, is: amount, unit }), run(home, said, { what, amounts: [{ amount, unit }] }), said);
+  }
+  // Two readings stay two readings, and a second number that is not the first is still refused.
+  assert.equal(verdict(run(home, "was 70 kg is 71.5 kg since yesterday", { what: "weight", was: 70, is: 71.5, unit: "kg", over: "since yesterday" })), "over 9");
+  assert.equal(verdict(run(home, "He gained 1.5 kg since yesterday.", { what: "weight", amounts: kg(1.5), was: 0, is: 2, unit: "kg", over: "yesterday" })), "need-amount");
+});

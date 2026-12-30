@@ -264,6 +264,9 @@ function reaches(line, { value, unit, item }) {
  * @returns {Result}
  */
 export function checkLimit(sheet, args, context) {
+  // Some helpers fill in every field: amounts 1.5, is 1.5, was 0 or nothing. That is one number said twice, and no second reading.
+  const alone = args.was && args.is ? 0 : args.was || args.is;
+  if (alone && args.amounts?.some((a) => a?.amount === alone)) { const { was: _, is: __, ...rest } = args; args = rest; }
   if (args.was === 0 || args.is === 0) { const { was, is, ...rest } = args; args = { ...rest, ...(was && { was }), ...(is && { is }) }; }
   // A helper that counted, and left out what it counted: then what was typed is compared, as it is without a helper.
   if ((args.comes_to || args.but_they_said) && !args.amounts?.length && args.was === undefined && args.is === undefined && !args.since && !args.over) args = { ...typedArgs(sheet, args.what, context), comes_to: args.comes_to };
