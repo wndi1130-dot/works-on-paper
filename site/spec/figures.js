@@ -101,7 +101,7 @@ const list = (/** @type {string[]} */ all) => (all.length > 1 ? `${all.slice(0, 
 /** Sets that were asked twice over: what code alone would have said, and what the screen said. @param {any[] | undefined} sets @param {string} caption @param {string[]} head @param {(r: any) => number[]} cells @param {(sets: any[]) => string[]} words */
 function both(sets, caption, head, cells, words) {
   if (!sets?.length) return [];
-  const rows = sets.flatMap(({ alone, together }, i) => [["code alone", alone], ["with the model’s objection", together]].map(([say, r]) => [`${sets.length > 1 ? `${COUNT[i]} set, ${say}` : `${String(say)[0].toUpperCase()}${String(say).slice(1)}`}`, ...cells(r).map(number)]));
+  const rows = sets.flatMap(({ alone, together }, i) => [["code alone", alone], ["with the model", together]].map(([say, r]) => [`${sets.length > 1 ? `${COUNT[i]} set, ${say}` : `${String(say)[0].toUpperCase()}${String(say).slice(1)}`}`, ...cells(r).map(number)]));
   return [...words(sets).map((text) => el("p", {}, text)), table(head, rows, { caption })];
 }
 
@@ -117,10 +117,11 @@ export function questions(qa) {
     el("p", {}, "Questions we had worked with would make any score look good. So one language model wrote new ones, two others answered them blind, and each set was put to the reader once. Only then did we look, and change a rule. The next score needed new questions."),
     table(head, rounds.map((/** @type {any} */ r, /** @type {number} */ i) => row(`${COUNT[i]} set`, r.all)), { caption: `Questions put once to ${qa.model}` }),
     el("p", {}, "Right means that it points at a line that answers and, where an amount was given, that the verdict is right. Missed is the one that could hurt somebody: a limit was passed, and the screen said that it was not. A verdict that is not right and in neither of the last columns was a question back, or \u201CI am not sure\u201D."),
+    ...(rounds.length > 5 ? [el("p", {}, "Since the fifth set code stops at every word that it does not know. Since the sixth the model may read such a word once more and say that it is harmless. That is why more questions stay open than before.")] : []),
     table(head, Object.entries(last.byLanguage).map(([lang, r]) => row(name.of(lang) ?? lang, r)), { caption: "The last set, by language" }),
     el("p", {}, `Where no line answers, someone to call must be shown: ${sum("noLineWithCall")} of ${sum("noLine")} times it was. Answers with words that a model wrote: ${sum("modelWords")}.`),
     ...both(qa.hard, "Hard sentences", ["", "Right", "Left open", "False alarm", "Missed"], (r) => [r.right, r.open, r.falseAlarm, r.saidNotOver], (sets) => [
-      `Then ${list(sets.map((s) => number(s.alone.asked)))} sentences made to trip it up, each set asked once as well: whole days told with other numbers in between, half of it, the neighbor’s amount, a number put right. Code compares, and the model may only object. That is what the objection is worth:`]),
+      `Then ${list(sets.map((s) => number(s.alone.asked)))} sentences made to trip it up, each set asked once as well: whole days told with other numbers in between, half of it, the neighbor’s amount, a number put right. Code compares. The model may object to a count and, since the fourth set, clear a word that code did not know. That is what the model is worth:`]),
     ...both(qa.small, "Small numbers that leave something out, and small numbers that do not", ["", "Caught", "Missed", "Answered", "Not answered"], (r) => [r.caught, r.missed, r.answered, r.open + r.falseAlarm], (sets) => [
       `A number can be small and still say nothing: \u201CI had a liter, the rest I couldn’t tell you.\u201D ${list(sets.map((s) => number(s.alone.gaps)))} new messages have such a number, and the screen must not call them \u201Cnot over\u201D. In ${list(sets.map((s) => number(s.alone.whole)))} others the number is all there is, and they deserve an answer.`,
       ...(sets.length > 1 ? ["After the first of these sets the model got one more question, just before the screen says \u201Cnot over\u201D: does a piece of what was typed speak against this number? The second set shows what that is worth."] : [])]),

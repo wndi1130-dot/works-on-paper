@@ -36,8 +36,10 @@ async function type(page, text) {
 const hidden = (/** @type {Page} */ page) => page.$eval("#rise", (r) => /** @type {HTMLElement} */ (r).hidden);
 const focused = (/** @type {Page} */ page) => page.evaluate(() => { const at = /** @type {HTMLElement} */ (document.activeElement); return at.id || at.className || at.tagName; });
 const pause = (/** @type {number} */ ms) => new Promise((done) => setTimeout(done, ms));
+/** Wait until something has stopped moving: the panel grows while the agents come in. @param {Page} page @param {string} what */
+const still = (page, what) => page.waitForFunction((/** @type {string} */ at) => { const it = /** @type {any} */ (document.querySelector(at)), y = it.getBoundingClientRect().y, same = it.wasAt === y; it.wasAt = y; return same; }, { polling: 150, timeout: 9000 }, what);
 
-for (const [how, putAway] of /** @type {[string, (page: Page) => Promise<any>][]} */ ([["Escape", (page) => page.keyboard.press("Escape")], ["the close button", (page) => page.click(".rise-close")]])) {
+for (const [how, putAway] of /** @type {[string, (page: Page) => Promise<any>][]} */ ([["Escape", (page) => page.keyboard.press("Escape")], ["the close button", async (page) => { await still(page, ".rise-close"); await page.click(".rise-close"); }]])) {
   test(`a question put away with ${how} does not come back with its answer`, async () => {
     server.play([says("[9]", 1500)]);
     const { page, problems, close } = await visit("going", "sheet");
@@ -220,6 +222,7 @@ test("a sheet that is closed before the engine was fetched for it leaves no erro
 test("the settings open after the network was gone for a moment", async () => {
   const { page, close } = await freshPage(browser, { size: "phone", lang: "en", at: EVENING });
   let gone = true;
+  await page.setBypassServiceWorker(true); // on a slow computer its offline copy is ready first, and then nothing is gone
   await page.setRequestInterception(true);
   page.on("request", (request) => (gone && request.url().endsWith("/reader/models.js") ? request.abort("internetdisconnected") : request.continue()));
   await page.goto(`${server.origin}/r/`);
