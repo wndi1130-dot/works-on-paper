@@ -109,7 +109,8 @@ try {
     await page.evaluate(() => { const row = [...document.querySelectorAll("#rows .row")].find((r) => /\(Tylenol\)/.test(r.textContent || "")); /** @type {HTMLElement | null | undefined} */ (row?.querySelector('[data-part="remove"]'))?.click(); });
     await wait(1200);
     await page.evaluate(() => { for (let i = 0; i < 6; i++) /** @type {HTMLElement | null} */ (document.querySelector(".tick input:not(:checked):not(:disabled)"))?.click(); });
-    await wait(1500); await page.evaluate(() => { /** @type {HTMLElement | null} */ (document.activeElement)?.blur(); scrollTo(0, 0); }); await wait(900);
+    await wait(1500); await page.waitForFunction(() => !/are answering/.test(document.body.innerText), { timeout: 90000 }).catch(() => console.log("the questions of tonight are not all answered"));
+    await page.evaluate(() => { /** @type {HTMLElement | null} */ (document.activeElement)?.blur(); scrollTo(0, 0); }); await wait(900);
     save("press", await page.screenshot());
   });
   if (want("any")) await on(FRAME, async (page) => {
