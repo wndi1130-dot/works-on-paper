@@ -104,7 +104,8 @@ const HOW_LONG = /\b(?:how long|until when|till when|for how|when|what time)\b|\
 export function announced(f) {
   for (const { 0: s, index } of [...f.matchAll(SENTENCES)]) {
     const m = OUT_AGAIN.exec(s);
-    if (!m) continue;
+    // "It could be warm or go out again": that word is about the food, and stays.
+    if (!m || DANGER.test(m[0])) continue;
     const cuts = [...s.matchAll(BREATH)].map((c) => ({ at: c.index, end: c.index + c[0].length })), last = m.index + m[0].length;
     let end = cuts.find((c) => c.at >= last)?.at ?? s.length;
     for (let cut = cuts.find((c) => c.at >= end); cut; ) {
@@ -174,6 +175,7 @@ function sentence(f, at, end) {
 
 const NEVER_BOILED = new RegExp([
   String.raw`\bnever (?:(?:actually|really|even|quite|once|fully|properly) )*(?:boiled|bubbled|(?:came|got|went|made it) (?:up )?to (?:a |the )?(?:full |rolling )?boil(?:ing)?|reached (?:a |the )?(?:full |rolling )?boil(?:ing)?|started (?:to boil|boiling))`,
+  String.raw`\bdid(?:n't| not) (?:(?:actually|really|ever|even|quite) )*boil(?= ?(?:[,.;!?]|$)| (?:yet|at all|but|and|so|though|because|now)\b)`,
   String.raw`\b(?:did(?:n't| not)|has(?:n't| not)|had(?:n't| not)) (?:(?:actually|really|ever|even|quite) )*(?:come|came|get|got|gotten|make it|reach|reached) (?:up )?(?:to )?(?:a |the )?(?:full |rolling )?boil(?:ing)?(?: point)?\b`,
   String.raw`\b(?:was|were)(?:n't| not| never) (?:(?:actually|really|even|quite) )*boiling\b`,
   String.raw`\b(?:nunca|jamas|no|ni) (?:me |se |la |lo )?(?:llego|alcanzo|rompio|solto|empezo) (?:(?:nunca|siquiera|ni|bien) )*(?:a |el |al )?(?:hervir|hervor|punto de ebullicion)\b`,
@@ -189,10 +191,14 @@ const ONLY_IF = /^[가-힣]{0,2}(?:면|으면)(?![가-힣])/;
 /** It did boil after that. */
 const THEN_BOILED = /(?:\b(?:then|later|after(?:wards| that)?|so i|again|finally|now)\b|\b(?:despues|luego|entonces|al final|por fin|otra vez)\b|그래서|그 ?다음|나중|다시|결국|後來|然後|再|最後|才|\b(?:sau do|roi|cuoi cung|lai)\b|(?<![а-я])(?:потом|затем|снова|наконец|после))[^.?!。？！]{0,30}(?:\bboil|\bherv|\bhirv|끓|滾|沸|煮|\bsoi\b|\bdun\b|кип)/;
 
+/** "Do I need to boil it again?" is no water that boiled. */
+const STILL_TO_DO = /끓(?:여야|일까|여도)|(?:要|需要|應該|该|該)[^,，。?？]{0,3}(?:再|重)|\b(?:need to|should|do i|do we|have to|must)\b|\b(?:debo|deberia|tengo que|hay que|necesito)\b|(?<![а-я])(?:надо|нужно|должн)|\b(?:co can|can phai|co phai|co nen|phai)\b/;
+/** @param {string} f @param {number} end */
+const boiledThen = (f, end) => { const rest = f.slice(end), m = THEN_BOILED.exec(rest); return !!m && !STILL_TO_DO.test(rest.slice(Math.max(0, m.index - 12), m.index + m[0].length + 4)); };
 /** Where somebody says that the water never came to a boil. @param {string} f @returns {{ at: number, end: number } | null} */
 export const neverBoiled = (f) => first(NEVER_BOILED, f, (at, end) => {
   const [front, back] = sentence(f, at, end);
-  return !NOT_TOLD.test(front) && !ONLY_IF.test(back) && !THEN_BOILED.test(f.slice(end));
+  return !NOT_TOLD.test(front) && !ONLY_IF.test(back) && !boiledThen(f, end);
 });
 
 // ---- a generator in the house ------------------------------------------------------------------------------------
@@ -206,13 +212,16 @@ const INDOORS = new RegExp([
   String.raw`(?<![а-я]|двер[а-я]{1,3} )(?:в|внутри) (?:гараж[еа]?|дом[еа]|подвале?|комнате?|прихожей|помещении)(?![а-я])|(?<![а-я])на кухн[еию](?![а-я])`,
 ].join("|"), "g");
 /** Asked, denied, planned, or said of another thing or another house. */
-const NOT_PUT = /(?:\b(?:can (?:i|we|it|you)|could|should|may (?:i|we)|might|if|not|never|out of|instead of|before|wants?|going to|away from)\b|n't\b|\b(?:puedo|puede|podemos|podria|debo|si|no (?:la|lo|esta|se|tengo|puse)|nunca|sin|voy a|quier(?:o|en?)|queremos|queria|fuera|en vez)\b|(?:可以|能不能|能|如果|不要?|沒有?|別|想|要不要)|\b(?:co the|co duoc|nen|neu|khong|dung|muon|dinh)\b|(?<![а-я])(?:можно|если|нужно|не|хо(?:чу|чет|тим|тят|тел[аи]?)|надо|нельзя|вместо))[^,]{0,34}$/;
+const NOT_PUT = /(?:\b(?:can (?:i|we|it|you)|could|should|may (?:i|we)|might|if|not|never|out of|instead of|before|wants?|going to|away from)\b|n't\b|\b(?:puedo|puede|podemos|podria|debo|si|no (?:la|lo|esta|se|tengo|puse)|nunca|sin|voy a|quier(?:o|en?)|queremos|queria|fuera|en vez)\b|(?:可以|能不能|能|如果|不要?|沒(?!電)有?|別|想|要不要)|\b(?:co the|co duoc|nen|neu|khong|dung|muon|dinh)\b|(?<![а-я])(?:можно|если|нужно|не|хо(?:чу|чет|тим|тят|тел[аи]?)|надо|нельзя|вместо)(?![а-я]))[^,]{0,34}$/;
 const NOT_PUT_AFTER = /^(?:[^.?!,]{0,14}(?:도 ?(?:되|돼|괜찮)|면 ?(?:안 ?)?(?:되|돼|괜찮)|지 ?(?:는 ?|도 ?)?(?:않|마|말|못)|[가-힣]?ㄹ ?까|을까|놓을|둘까)|\S* ?말고|가? ?아니)/;
+/** "차고에 뒀는데 문 열면 되나요?": it stands there already, and the question is about the door. */
+const PUT_THERE = /^ ?(?:(?:틀어|켜) ?)?(?:[뒀놨](?!으면|다면)|놓았(?!으면|다면)|켰(?!으면|다면)|돌[렸리]고? ?(?:있)?는데)/;
 /** "In the garage, may I?" It is only asked, unless the machine runs there now. */
 const MAY_IT = /^[^.?!]{0,24}(?:\b(?:can|may|could|should) (?:i|we|it)\b|\b(?:se puede|puedo|podemos|podria)\b|可以|能不能|能[^,，。?!]{0,6}嗎|行嗎|\b(?:co )?duoc (?:khong|hong|ko)\b|(?<![а-я])(?:можно|разреша))/;
 const RUNS_NOW = /\b(?:is|it's|been|was|have|we've|i've|running|ran)\b|\b(?:esta|estaba|tengo|tenemos|puse|pusimos|prendi|encendi|prendido|encendido|corriendo)\b|고 ?있|놨|놓았|뒀|돌렸|켰|[着著了]|現在|正在|已經|\b(?:dang|da|roi)\b|(?<![а-я])(?:работа|стоит|стоял|постав[и]л|включил|запустил|уже|сейчас)/;
 /** It stands outside, or it is not the generator that stands there. */
 const OUT_THERE = /\boutside\b|\boutdoors\b|\bafuera\b|\bpatio\b|\bbackyard\b|\byard\b|바깥|밖|마당|외부|베란다|外面|室外|戶外|屋外|院子|陽台|\bngoai\b|\bsan (?:sau|truoc)\b|снаружи|на улиц|во двор|\bfreezer\b|\bfridge\b|\bcar\b|\btruck\b|\bcongelador\b|\bnevera\b|\brefri|\bcarro\b|\bcoche\b|냉장고|냉동|冰箱|冷凍|冰櫃|\btu (?:lanh|dong)\b|\bxe hoi\b|холодильник|морозил|машин/;
+const FROM_THERE = /\bfrom (?:the )?(?:outside|outdoors|yard|backyard|patio)\b|\bde(?:sde)? (?:afuera|el patio)\b|\bdel patio\b|(?:밖|마당|바깥)에서|[從从由](?:外面|室外|戶外|院子)|\btu (?:ngoai|san)\b(?: san| troi)?|(?<![а-я])со? (?:улицы|двора)/g;
 /** The machine that runs, when nobody names it: "ran it in the garage with the door open". */
 const RAN_IT = /\b(?:ran|run|running|start(?:ed)?) it\b[^.?!]{0,50}\b(?:door|window)s?\b|\b(?:l[oa]) (?:puse|prendi|encendi|tengo|deje|meti)\b[^.?!]{0,60}\b(?:puerta|ventana)s?\b[^.?!]{0,14}\babiert/;
 
@@ -224,12 +233,13 @@ export function indoors(f, named, measured = false) {
     // "No power, so ..." and "raining outside, so ..." describe the reason.
     // The subject of the placement must still be the machine, not the freezer.
     const clause = front.split(/[,，]|\bso\b|所以|\bnen\b/).at(-1) ?? "";
-    const direct = MACHINE.test(clause) && !OUT_THERE.test(clause) && !/\d/.test(clause);
+    // Where it came from is not where it stands, and 5000 W is no distance.
+    const now = clause.replace(FROM_THERE, " ").replace(/\d[\d,.]* ?(?:k?w|watts?|hp|와트|킬로와트|瓦|вт|квт)(?![a-zа-я])/g, " "), direct = MACHINE.test(clause) && !OUT_THERE.test(now) && !/\d/.test(now);
     if ((measured || OUT_THERE.test(f)) && !direct) return false;
     if (/\ben (?:la |mi |nuestra )?casa\b/.test(f.slice(at, end)) && !direct) return false;
     // “The door is open” gives no evidence that the generator is already running.
     const placement = front + back.split(/[,，、]/)[0];
-    return !NOT_PUT.test(direct ? clause : front) && !NOT_PUT_AFTER.test(back) && !(MAY_IT.test(back) && !RUNS_NOW.test(placement));
+    return !NOT_PUT.test(direct ? clause : front) && !(NOT_PUT_AFTER.test(back) && !PUT_THERE.test(back)) && !(MAY_IT.test(back) && !RUNS_NOW.test(placement));
   });
 }
 

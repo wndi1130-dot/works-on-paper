@@ -557,6 +557,7 @@ function counted(sheet, args, context, used) {
   if (result.passed && args.what === "weight" && scaleSaidBroken(plain(listen(context.said, "weight").last.typed))) return unsettled();
   if (result.passed && args.what === "insulin-warm" && keptCold(listen(context.said, "insulin-warm").last)) return unsettled();
   if (args.what === "weight" && result.word === "under" && wentUpBefore(listen(context.said, "weight").last, result.given, sheet)) return unsettled();
+  if (args.what === "weight" && result.word === "under" && upToday(listen(context.said, "weight").last, sheet)) return unsettled();
   if (result.word === "under" && ["sodium", "drinks"].includes(args.what) && eveningsOwn(listen(context.said, args.what).last, args.what, result, limitsOf(sheet))) return unsettled();
   if (result.passed && ["sodium", "drinks"].includes(args.what) && ambiguousRest(plain(listen(context.said, args.what).last.typed).f, result.limit)) return unsettled();
   if (result.passed && args.what === "weight" && twoWeeks(listen(context.said, "weight").last, sheet)) return unsettled();
@@ -660,6 +661,15 @@ function ambiguousRest(f, limit) {
 function wentUpBefore(heard, given, sheet) {
   const { f } = plain(heard.typed);
   return !heard.pair && WENT_DOWN.test(f) && heard.amounts.some((a) => a.at !== undefined && !a.aside && a.quoted !== true && !a.again && !a.advice && !a.rate && a.unit && measures(a.unit) === "mass" && (convert(a.value, a.unit, "kg") ?? 0) < 25 && Math.abs((convert(a.value, a.unit, given.unit) ?? 0) - given.amount) > 0.01 && WENT_UP.test(clauseOf(f, a.at, a.at + a.text.length)) && !WENT_DOWN.test(clauseOf(f, a.at, a.at + a.text.length)) && limitsOf(sheet).some((l) => l.what === "weight" && l.dir === "up" && meets(l, a.value, /** @type {string} */ (a.unit)) === "yes"));
+}
+/** "Monday 184, Wednesday 181, yesterday 181, today I'm up 3": what came on in this one day has a line of its own, whatever the old weights come to. @param {ReturnType<typeof listen>["last"]} heard @param {Sheet} sheet */
+function upToday(heard, sheet) {
+  const { f } = plain(heard.typed), kg = (/** @type {{ value: number, unit?: string | null }} */ a) => (a.unit && measures(a.unit) === "mass" ? convert(a.value, a.unit, "kg") ?? 0 : a.unit ? 0 : a.value), day = limitsOf(sheet).filter((l) => l.what === "weight" && l.dir === "up" && l.span?.unit === "day");
+  return heard.amounts.some((a) => {
+    if (a.at === undefined || a.aside || a.quoted === true || a.again || a.advice || a.rate || !a.unit || measures(a.unit) !== "mass" || kg(a) >= 25 || !day.some((l) => meets(l, a.value, /** @type {string} */ (a.unit)) === "yes")) return false;
+    const own = clauseOf(f, a.at, a.at + a.text.length);
+    return (TODAY.test(own) || IN_A_DAY.test(own)) && (WENT_UP.test(own) || /\bplus\b|плюс/.test(own)) && !WENT_DOWN.test(own) && !heard.amounts.some((b) => b !== a && kg(b) >= 25 && own.includes(b.text));
+  });
 }
 /** Said of a loss. Folded text. */
 const WENT_DOWN = /\b(?:down|lost|dropped|lighter)\b|\b(?:baje|bajo|perdi|perdio)\b|빠[졌진지]|줄[었어]|내려|[掉瘦降]|減|輕了|少了|\b(?:xuong|sut|giam)\b|похуд|сброс|потерял|меньше|минус/;

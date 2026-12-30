@@ -13,7 +13,8 @@ const care = /** @type {typeof home} */ (/** @type {unknown} */ ({ ...home, line
   below(2, "oxygen", 92, "%", "Oxygen"), below(3, "blood-sugar", 70, "mg/dL", "Blood sugar"), below(4, "pulse", 50, "bpm", "Pulse"),
 ] }));
 
-const blocks = readFileSync(new URL("probed.cases.txt", import.meta.url), "utf8").replace(/\r/g, "").trim().split("\n\n").slice(1).map((b) => b.split("\n"));
+// Then a review read the code and named sentences. The ones that were right about it are in reviewed.cases.txt.
+const blocks = ["probed.cases.txt", "reviewed.cases.txt"].flatMap((file) => readFileSync(new URL(file, import.meta.url), "utf8").replace(/\r/g, "").trim().split("\n\n").slice(1).map((b) => b.split("\n")));
 for (const [name, ...lines] of blocks) test(name, () => {
   const wrong = lines.flatMap((line) => {
     const [, on, want, all, clock = "19:05"] = /** @type {RegExpExecArray} */ (/^([tsc]) (not|over|open) (.+?)(?: @(\d\d:\d\d))?$/.exec(line)), turns = all.split(" || "), said = turns.pop() ?? "";
@@ -25,7 +26,7 @@ for (const [name, ...lines] of blocks) test(name, () => {
 });
 
 test("a long row of the same two words is read in no time", () => {
-  for (const [said, row] of [["1 L of water, khong ", "bia ruou "], ["uống 1 lít nước, không ", "bia rượu "], ["I had 1 liter, no ", "beer wine "], ["tomé 1 litro, no ", "cerveza vino "], ["выпил 1 литр, не ", "пиво вино "], ["물 1리터, ", "맥주 소주 "], ["喝了1公升,沒喝", "啤酒紅酒"]]) {
+  for (const [said, row] of [["1 L of water, khong ", "bia ruou "], ["uống 1 lít nước, không ", "bia rượu "], ["I had 1 liter, no ", "beer wine "], ["tomé 1 litro, no ", "cerveza vino "], ["выпил 1 литр, не ", "пиво вино "], ["물 1리터, ", "맥주 소주 "], ["喝了1公升,沒喝", "啤酒紅酒"], ["2000 ml 반 병 ", "마셨"]]) {
     answerLocally(said + row, home, {}); // the patterns are made when they are first used
     const at = performance.now(); answerLocally(said + row.repeat(60) + "x", home, {}); const ms = performance.now() - at;
     assert.ok(ms < 1500, `${row}: ${Math.round(ms)} ms`);

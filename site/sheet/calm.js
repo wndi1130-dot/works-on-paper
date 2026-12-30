@@ -322,6 +322,8 @@ export function uncalmAll(raw, f, what, marks, heard, aside = [], share = 0, sho
   const first = all.findIndex((t) => t.kind === "#"), sizes = all.filter((t) => t.kind === "#").length;
   /** Does the number come within so many words, in the same clause? @param {number} i @param {number} step @param {number} most */
   const reach = (i, step, most) => { for (let j = i + step, n = 0; all[j] && n <= most; j += step, n++) { if (all[j].kind === "#") return all[j]; if (/^[.?]$/.test(all[j].kind)) return null; } return null; };
+  /** "One more pack of soy milk, 190 ml": the size comes right behind it, or behind a comma where nothing else is named with it. @param {number} i */
+  const sized = (i) => { for (let j = i, commas = 0; all[j] && j - i <= 6; j++) { if (all[j].kind === "#") return j === i || (all[j - 1].kind === "," && (!all[j + 1] || /^[.,?]$/.test(all[j + 1].kind))); if (/^[.?]$/.test(all[j].kind) || AND.has(key[j]) || (all[j].kind === "," && ++commas > 1)) return false; } return false; };
   /** @type {{ at: number, end: number, s: string }[]} */ const unknown = [];
   const groups = new Set();
   /** @type {Found[]} */ const found = [], /** @type {number[]} */ edges = [], /** @type {number[]} */ meals = [];
@@ -357,8 +359,8 @@ export function uncalmAll(raw, f, what, marks, heard, aside = [], share = 0, sho
     if (w.pill.has(s)) return what === "acetaminophen" ? "never" : "calm";
     if (w.tend.has(s) && adds && medicine(i)) return "calm";
     if (w.only.has(s) && (reach(end, 1, 6) || reach(i, -1, 0))) return "calm";
-    if (adds && w.join.has(s) && first >= 0 && first < i && reach(end, 1, /^(?:another|one_more)_/.test(s) ? 0 : 10)) return "calm";
-    if (adds && w.top.has(s) && first >= 0 && ((first < i && (all[end]?.kind === "#" || reach(end, 1, 0))) || (all[i - 1]?.kind === "#" && i - 1 > first) || (all[i - 2]?.kind === "#" && i - 2 > first && all[i - 1].kind === "@"))) return "calm";
+    if (adds && w.join.has(s) && first >= 0 && first < i && (/^(?:another|one_more)_/.test(s) ? reach(end, 1, 0) || sized(end) : reach(end, 1, 10))) return "calm";
+    if (adds && w.top.has(s) && first >= 0 && ((first < i && (all[end]?.kind === "#" || reach(end, 1, 0) || sized(end))) || (all[i - 1]?.kind === "#" && i - 1 > first) || (all[i - 2]?.kind === "#" && i - 2 > first && all[i - 1].kind === "@"))) return "calm";
     if (w.now.has(s)) return all.some((t) => t.kind === "@") ? "calm" : "never";
     if (w.lead.has(s) && (first < 0 || i < first)) return "calm";
     if (w.but.has(s) && (first < 0 || i < first)) return "calm";

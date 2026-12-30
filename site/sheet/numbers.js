@@ -74,7 +74,7 @@ function vietnamese(f, raw, at) {
 const DIGIT = new Map(pairs("영 0 공 0 일 1 이 2 삼 3 사 4 오 5 육 6 륙 6 칠 7 팔 8 구 9 零 0 〇 0 一 1 二 2 兩 2 两 2 三 3 四 4 五 5 六 6 七 7 八 8 九 9"));
 const PLACE = new Map(pairs("십 10 백 100 천 1000 만 10000 十 10 百 100 千 1000 萬 10000 万 10000"));
 const KO = "[\\d일이삼사오육륙칠팔구]";
-const SINO = new RegExp(`(?:${KO}{0,3}만 ?)?(?:${KO}?천 ?)?(?:${KO}?백 ?)?(?:${KO}?십 ?)?[일이삼사오육륙칠팔구]?`, "y");
+const SINO = new RegExp(`(?:${KO}{0,3}만 ?)?(?:(?:\\d+\\.\\d+|${KO})?천 ?)?(?:${KO}?백 ?)?(?:${KO}?십 ?)?[일이삼사오육륙칠팔구]?`, "y");
 const SINO_POINT = / ?점 ?([영공일이삼사오육륙칠팔구]+)/y;
 const TENS = new Map(pairs("열 10 스물 20 스무 20 서른 30 마흔 40 쉰 50 예순 60 일흔 70 여든 80 아흔 90"));
 const ONES = new Map(pairs("하나 1 한 1 둘 2 두 2 셋 3 세 3 석 3 넷 4 네 4 넉 4 다섯 5 여섯 6 일곱 7 여덟 8 아홉 9"));
@@ -89,7 +89,7 @@ function placed(s) {
     const p = PLACE.get(piece);
     if (p === 10000) { total = (total + (Number.isNaN(cur) ? 0 : cur) || 1) * p; cur = NaN; place = p; zero = false; }
     else if (p) { total += (Number.isNaN(cur) ? 1 : cur) * p; cur = NaN; place = p; zero = false; }
-    else { const d = DIGIT.get(piece) ?? Number(piece); if (d === 0) zero = true; else cur = Number.isNaN(cur) ? d : cur * 10 + d; }
+    else { const d = DIGIT.get(piece) ?? Number(piece); if (d === 0 && Number.isNaN(cur)) zero = true; else cur = Number.isNaN(cur) ? d : cur * 10 + d; }
   }
   if (!Number.isNaN(cur)) total += place >= 100 && !zero && /[一-龥]$/.test(whole) ? (cur * place) / 10 : cur;
   return total + (part ? Number(`0.${[...part.trim()].map((c) => DIGIT.get(c) ?? c).join("")}`) : 0);
@@ -174,6 +174,8 @@ function western(f, at) {
   for (let word; (word = /^[a-zа-я]+/.exec(f.slice(pos, pos + 20))?.[0]); ) {
     const v = WORDS.get(word) ?? SHY.get(word), join = end > 0 && /^(?:and|y|и)$/.test(word);
     if (join && WORDS.has(/^\S+ ([a-zа-я]+)/.exec(f.slice(pos, pos + 30))?.[1] ?? "") && (cur === 0 || cur >= 20)) { pos += word.length + 1; continue; }
+    // "Treinta y un días": before a noun the one is short.
+    if (join && word === "y" && cur >= 20 && cur < 100 && cur % 10 === 0 && /^y un[ao]?(?![a-z])/.test(f.slice(pos, pos + 8))) { pos += 2; continue; }
     if (v === undefined) break;
     if (v === 1000) { total += (cur || 1) * v; cur = 0; }
     else if (v === 100 && cur && cur < 100) cur *= 100;
@@ -346,7 +348,9 @@ const HOURS_SHORT = /** @type {[RegExp, string][]} */ ([
   [re(`(?<=${word("(?:hubo|sin|falt[oó]|se fue|no (?:hay|había|tuvimos|teníamos)) (?:la )?(?:luz|corriente|electricidad)")} )de ([1-9]|1[0-2]) a ([1-9]|1[0-2])${NO_UNIT}`), "desde las $1:00 hasta las $2:00"],
   // Hours or times of the day: up to three it comes to the same.
   [re(`(?<=${word("(?:was|were|been) (?:out|off|gone|down)|no (?:power|electricity|lights?)")} )between ([12]) and ([23])${NO_UNIT}`), "from $1:00 to $2:00"],
-  [re(`${word("(?:từ )?(\\d{1,2})h")} (?:đến|tới|den|toi) (?:khoảng )?${word("(\\d{1,2})h")}`), "từ $1:00 đến $2:00"],
+  [re(`${word("từ (\\d{1,2})h")} (?:đến|tới|den|toi) (?:khoảng )?${word("(\\d{1,2})h")}`), "từ $1:00 đến $2:00"],
+  // "Mất điện 5h đến 7h rồi": so many hours by now, and no two times of the day.
+  [re(`${word("(\\d{1,2})h")} (?:đến|tới|den|toi) (?:khoảng )?${word("(\\d{1,2})h")}(?! (?:rồi|roi|nay)(?!\\p{L}))`), "từ $1:00 đến $2:00"],
   [re(`${word("с часу(?: дня)?")} (?=до )`), "с 13:00 "],
   [re(`(?<=с 13:00 )до ${word("дв(?:ух|а)|тр[её]х|четыр[её]х|пяти|шести|семи|восьми|девяти|десяти|одиннадцати|двенадцати")}(?! (?:утра|ночи|часов утра|часов ночи))`), "до $&"],
 ]);
@@ -432,7 +436,7 @@ const THOUGHT = re(`${word("thought|creí|creía|pensé|pensaba|tưởng|дум�
 /** The size of the whole one is no result of a half: "half a bowl, a whole bowl is 600 mg". */
 const WHOLE_ONE = re(`${word("whole|entire|full|enter[oa]s?|complet[oa]s?|llen[oa]s?|cả|nguyên|đầy|вс[её]|вся|весь|цел\\p{L}+|полн\\p{L}+|one|un[ao]?|một|одн?\\p{L}*")}|한 ?(?:그릇|병|잔|컵|캔|통|봉)|전체|통째|[整全一][瓶杯罐碗份個个]|\\(`);
 /** All that may stand between the word for half and what it came to. */
-const HALF_IS = /^(?:[\s,:=]|(?:of|it|that|the|so|was|is|are|just|drank|had|de|es[eoa]|ella|era|eran|es|son|fue|fueron|o sea|tomé|bebí|bottle|botella|chai|là|nó|đó|của|uống|от|не[её]|него|этого|это|было|выпил\p{L}*|бутыл\p{L}+)(?!\p{L})|[병잔컵캔통만의은는이을를]|마셨[가-힣]*|[瓶杯罐的是喝了就]|[.。](?=\s*$))*$/u;
+const HALF_IS = /^(?:[\s,:=]|(?:of|it|that|the|so|was|is|are|just|drank|had|de|es[eoa]|ella|era|eran|es|son|fue|fueron|o sea|tomé|bebí|bottle|botella|chai|là|nó|đó|của|uống|от|не[её]|него|этого|это|было|выпил\p{L}*|бутыл\p{L}+)(?!\p{L})|[병잔컵캔통만의은는이을를]|마셨[가-힣]*(?![가-힣])|[瓶杯罐的是喝了就]|[.。](?=\s*$))*$/u;
 /** Whether the second number is the half of the first: "half of my 1.5-liter bottle was 750 ml", "2리터 생수 반 병, 1리터". @param {string} front @param {string} close between the two @param {string} back */
 const halved = (front, close, back) => {
   if (has(WHOLE_ONE, close) || has(OF_A_MEAL, close)) return false;
@@ -527,6 +531,7 @@ const BODY = re(`(?<![\\d.:/])([+-]?\\d+(?:\\.\\d+)?)(?: ?(${POUNDS}|${KILOS})(?
 const NO_WEIGHT = /^(?: ?(?:years?|yrs?|años|tuổi|歲|岁|세|살|лет|元|원|đồng|руб|dollars|%)|-\d)/;
 const IS_THE_SAME = re(`(?:${word("that'?s|is|or|about|son|es|o sea|unas|tính ra|tức(?: là)?|là|hay|khoảng|это|то есть|или|примерно")}|=|即|也就是|等於|就是|이면|면|즉|이니까|니까|약)`);
 
+const TODAY = /\b(?:today|now|this morning|since yesterday|hoy|ahora|esta mañana|desde ayer)\b|오늘|지금|어제보다|어제부터|今天|今日|今早|現在|现在|比昨天|從昨天|hôm nay|sáng nay|bây giờ|(?:từ|so với|hơn) hôm qua|сегодня|сейчас|со вчера|за сутки/;
 /**
  * Three weights or more, and beside them how far they are apart: "180, 182, 184, up 2 each day, 4 in two days". The differences say nothing that the weights do not.
  * And one gain told in kilos and in pounds is one gain.
@@ -544,7 +549,9 @@ export function weighed(s) {
     heavy = told.length ? told : big.every((a) => a.n > top * 0.9) ? big : [], light = rest.filter((a) => a.unit && a.n < 25), unit = light[0]?.unit ?? "";
   const listed = heavy.length > 2 && light.length > 0 && !(told.length && big.length > told.length && big.some((a) => !a.unit && a.n > top * 0.9)) && heavy.every((a) => !a.unit || a.unit === unit) && light.every((d) => d.unit === unit && heavy.some((a, i) => heavy.some((b, k) => k > i && Math.abs(Math.abs(b.n - a.n) - d.n) < 0.06)));
   // A reported gain since yesterday is not explained by equal arithmetic across older weeks.
-  if (listed && /(?:weeks? ago|last month)/.test(s) && /since yesterday/.test(s)) return s;
+  // "Monday 184, Wednesday 181, yesterday 181, today up 3": what came on today is told by no two of the old ones. Nor by weights that go up and down.
+  const clause = (/** @type {{ at: number, end: number }} */ { at, end }) => (/(?:[^\d,.;，。；、!?！？]|(?<=\d)[.,](?=\d)|\d)*$/.exec(s.slice(0, at))?.[0] ?? "") + s.slice(at, end) + (/^(?:[^\d,.;，。；、!?！？]|(?<=\d)[.,](?=\d))*/.exec(s.slice(end))?.[0] ?? "");
+  if (listed && ((light.some((d) => TODAY.test(clause(d))) && !heavy.some((a) => TODAY.test(clause(a)))) || (heavy.some((a, i) => i && a.n > heavy[i - 1].n) && heavy.some((a, i) => i && a.n < heavy[i - 1].n)))) return s;
   if (listed) out = [...out, ...light];
   if (!out.length) return s;
   let done = "", at = 0;

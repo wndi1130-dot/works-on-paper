@@ -1,0 +1,101 @@
+# What the last code review found by reading, asked for real, with neighbours. Written like probed.cases.txt.
+
+a Chinese number read out one figure at a time
+t over 喝了二五零零毫升
+t over 鈉二〇五〇毫克
+s over 胰島素放了三零天
+s over 停電二零小時
+t not 喝了一五零零毫升
+t not 喝了一百零五毫升
+t not 喝了一千零五十毫升
+t not 鈉一千二百零五毫克
+t over 鈉二千零五十毫克
+
+today's gain is as much as two old weights are apart
+t over Monday 184 lbs, Wednesday 181 lbs, yesterday 181 lbs, today I'm up 3 lbs
+t over 178 lbs three weeks ago, 181 lbs two weeks ago, 181 lbs yesterday, today up 3 lbs
+t over Hace dos semanas pesaba 80 kg, el mes pasado 78 kg, ayer 80 kg, y desde ayer subí 2 kg
+t over 월요일 84kg, 수요일 82kg, 어제 82kg, 오늘 2kg 늘었어요
+t over 週一84公斤，週三82公斤，昨天82公斤，今天多了2公斤
+t over thứ hai 84 kg, thứ tư 82 kg, hôm qua 82 kg, hôm nay tăng 2 kg
+t over в понедельник 84 кг, в среду 82 кг, вчера 82 кг, сегодня плюс 2 кг
+
+the food may be warm, said together with the next outage
+s open Power was out 3 hours, could be warm or go out again
+s open Power was out 3 hours, they warned the food got warm and could go out again
+
+a half that stands alone
+t over I drank 1.8 L and ½ L
+t over I drank ¾ gallon
+t over tomé 1,8 L y ½ L
+t over 물 1.8리터랑 ½리터 마셨어요
+t over 喝了1.8公升和½公升
+t not I drank ½ L
+t not I drank 1½ L
+t over I drank 2½ L
+t over I drank 1 ½ L and ¾ L
+
+a thousand, and then a word that begins with l
+t over I had 1,200 mg of sodium for breakfast and 1,000 later
+t over Tomé 1,200 ml en la mañana y 1,000 luego
+t over My sodium is 2,500 last I checked
+t over Natri hôm nay 2,500 là cao không
+t over Натрий сегодня 2,500 лимит 2000
+t not uống 1,500 lít nước
+t not I drank 1,500 L
+t not tomé 1,500 litros
+t not выпил 1,500 литра
+
+more than, less than, as a sign, wherever it stands
+t over Sodium today: >2000 mg
+t over Fluid (>2 L)
+t over Tomé >2 L
+t over natri hôm nay: >2000 mg
+s over >4 hours without power
+s over Boiled water: <1 minute
+s over Generator: <20 feet from the house
+
+the water did not boil
+s over I heated the water for 2 minutes on the stove, it didn't boil
+s over Water was on the stove for 3 minutes, it did not boil
+s over Water was on the stove for 2 minutes, it never boiled, now do I need to boil it?
+s over 물을 2분 데웠는데 안 끓었어요, 다시 끓여야 하나요?
+s over 水煮了2分鐘沒滾，要再煮嗎？
+s over Грела воду 2 минуты, не закипела, надо снова кипятить?
+s open I heated the tap water and it didn't boil over, 2 minutes
+s over I boiled the water and stopped the stopwatch at 0:45
+s over 물 끓이다가 스톱워치 0:45에 멈췄어요
+s over 煮水碼錶在0:45停了
+
+it stands in the garage
+s over We moved the generator from outside into the garage
+s over Our 5000W generator is running in the garage to power the fridge
+s over Генератор недавно поставили в гараж
+s over Нет света и генератор работает в гараже
+s over 沒電把發電機放車庫
+s over 家裡沒電了發電機放在車庫裡
+s over 발전기를 차고에 뒀는데 문 열면 되나요?
+s over 발전기를 차고에 켰는데 창문 열어도 괜찮나요?
+s open 발전기를 차고에 두면 되나요?
+s open Можно поставить генератор в гараж?
+s open 可以把發電機放車庫嗎
+s open We moved the generator from the garage to outside
+
+a word behind a number that is no degree, and other ways to write one
+t over My sodium is 2400 do I need to call?
+t over My sodium is 2400 do not know if that's over
+t over My sodium app says 2,150.5 mg
+t over my sodium today 2.500,5 mg
+t over 나트륨 2.5천 밀리그램
+s over Mi insulina lleva treinta y un días afuera
+s not Mi insulina lleva veinte y un días afuera
+s over Nhà tôi mất điện khoảng 5h đến 7h rồi
+s over Mất điện 5h đến 6h rồi
+
+one more, and its size behind a comma
+t not I drank 500 ml of water and one more pack of soy milk, 190 ml
+t not I drank 500 ml of water and another bottle of juice, 300 ml
+t not tomé 500 ml de agua y otra botella de jugo, 300 ml
+t open I drank 1.5 L of water, another bottle of water, 200 ml of tea
+t open I drank 1.5 L of water, another bottle of water, juice, 200 ml
+t open tomé 1,5 litros de agua, otra botella de agua, 200 ml de té

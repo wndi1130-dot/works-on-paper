@@ -29,7 +29,7 @@ import { convert, measures, tidy as round, wordsBefore } from "./units.js";
 /** Is a quotation still open at this place? A mark right behind a figure is one for inches, unless something was opened before it. @param {string} all @param {number} at */
 const inQuotes = (all, at) => { let open = false; for (const m of all.slice(0, at).matchAll(/["“”]/g)) open = open ? false : !/\d ?$/.test(all.slice(0, m.index)); return open; };
 /** 7:30 beside a stopwatch: a time of day where a word says so, or where nothing boiled. @param {string} all @param {number} at @param {string} typed @param {number} minutes */
-const onAClock = (all, at, typed, minutes) => !(minutes > 0 && minutes < 10 && /boil|herv|hirv|끓|煮|滾|滚|沸|đun|sôi|nấu|кип|\b(?:dun|soi|nau)\b/iu.test(all) && !/\b[ap]\.?m\b|오전|오후|아침|저녁|점심|새벽|[上下]午|早上|晚上|中午|凌晨|\bde la (?:ma[ñn]ana|tarde|noche)\b|утра|вечера|(?:sáng|trưa|chiều|tối|đêm)/iu.test(all) && !/\d+ ?(?:min|sec|seg|phút|phut|giây|giay|분|초|分鐘|分钟|秒|мин|сек)/iu.test(all) && (all.match(/\d{1,2}:\d\d/g)?.length ?? 0) < 2) && (/(?:(?<!\p{L})(?:at|from|since|until|till|by|around|a las?|desde las?|hasta las?|de las?|lúc|từ|đến|tới|khoảng|в|с|до|от|к|около)|오전|오후|아침|저녁|밤|낮|새벽|점심|上午|下午|早上|晚上|中午|凌晨|從|从|到|在) ?$/iu.test(wordsBefore(all, at, 14)) || /^ ?(?:에|부터|까지|쯤|경|時|时|開始|开始|停電|停电|來電|来电)/.test(all.slice(at + typed.length)) || (minutes > 0 && !/boil|herv|hirv|끓|煮|滾|滚|沸|đun|sôi|nấu|кип|\b(?:dun|soi|nau)\b/iu.test(all)));
+const onAClock = (all, at, typed, minutes) => !(minutes < 10 && /boil|herv|hirv|끓|煮|滾|滚|沸|đun|sôi|nấu|кип|\b(?:dun|soi|nau)\b/iu.test(all) && !/\b[ap]\.?m\b|오전|오후|아침|저녁|점심|새벽|[上下]午|早上|晚上|中午|凌晨|\bde la (?:ma[ñn]ana|tarde|noche)\b|утра|вечера|(?:sáng|trưa|chiều|tối|đêm)/iu.test(all) && !/\d+ ?(?:min|sec|seg|phút|phut|giây|giay|분|초|分鐘|分钟|秒|мин|сек)/iu.test(all) && (all.match(/\d{1,2}:\d\d/g)?.length ?? 0) < 2) && (/(?:(?<!\p{L})(?:at|from|since|until|till|by|around|a las?|desde las?|hasta las?|de las?|lúc|từ|đến|tới|khoảng|в|с|до|от|к|около)|오전|오후|아침|저녁|밤|낮|새벽|점심|上午|下午|早上|晚上|中午|凌晨|從|从|到|在) ?$/iu.test(wordsBefore(all, at, 14)) || /^ ?(?:에|부터|까지|쯤|경|時|时|開始|开始|停電|停电|來電|来电)/.test(all.slice(at + typed.length)) || (minutes > 0 && !/boil|herv|hirv|끓|煮|滾|滚|沸|đun|sôi|nấu|кип|\b(?:dun|soi|nau)\b/iu.test(all)));
 /** @param {string} s same length, no accents: đ is d, é is e, ё is е */
 const fold = (s) => s.replace(/[\u00c0-\u024f\u1e00-\u1effёЁ]/g, (c) => (c === "đ" ? "d" : c === "ё" ? "е" : c.normalize("NFD")[0])).replace(/[一-龥]/g, (c) => TRADITIONAL.get(c) ?? c).replace(CAREFULLY, (run) => [...run].map((c) => CAREFUL.get(c) ?? c).join(""));
 /** 壹仟壹佰伍拾 is 一千一百五十, written so that nobody can add a stroke. One such sign alone is often a word (大陸, 參加, 收拾), so it takes two of them, or a figure before it, or a unit behind it. */
@@ -169,7 +169,7 @@ function tidy(text) {
 }
 /** @param {string} text */
 function shaped(text) {
-  return evened(String(text).slice(0, 2000).replace(/，(?=\d)|(?<=\p{L}),(?=\d)/gu, ", ").replace(/(\d)? ?([½¼¾])/g, (_, n = "0", f) => String(+n + { "½": 0.5, "¼": 0.25, "¾": 0.75 }[/** @type {"½"} */ (f)]))
+  return evened(String(text).slice(0, 2000).replace(/，(?=\d)|(?<=\p{L}),(?=\d)/gu, ", ").replace(/(?:(\d) ?)?([½¼¾])/g, (_, n = "0", f) => String(+n + { "½": 0.5, "¼": 0.25, "¾": 0.75 }[/** @type {"½"} */ (f)]))
     .normalize("NFKC").toLowerCase().replace(/[’‘`´]/g, "'").replace(/(\d)[–—−](?=\d)/g, "$1-").replace(/ ?— ?/g, " - ").replace(/[–−]/g, "-").replace(/ ?\.{2,}/g, ",").replace(/ ?[\r\n]+ ?/g, "; ").replace(/\s+/g, " ")
     .replace(/(\d) (\d{3})(?= ?(?:мг|мл))/g, "$1$2"))
     .replace(/\b(three|two|one)-(quarters?|thirds?)\b/g, "$1 $2")
@@ -199,7 +199,7 @@ function shaped(text) {
     .replace(/廿/g, "二十").replace(/卅/g, "三十")
     // Dictation writes "2 point 5". 下午3點5公升 is a time and an amount.
     .replace(/(\d) ?(?:point|punto|coma|phẩy|chấm|точка|запятая|점) ?(?=\d)/g, "$1.").replace(/(?<![\d.])0[點点](?=\d)/g, "0.").replace(/(?<![\d.午上晨夜晚早從从到至在]|[早晚]上 ?)(\d{1,2})[點点](\d)(?= ?(?:公升|公斤|毫升|磅|l(?![a-z])|kg|小時|小时|分[鐘钟]))/g, "$1.$2")
-    .replace(/ ?(?:<=|≤) ?/g, " no more than ").replace(/ ?(?:>=|≥) ?/g, " at least ").replace(/(?<=[\da-zа-я가-힣一-龥]) ?< ?(?=\d)/g, " less than ").replace(/(?<=[\da-zа-я가-힣一-龥]) ?(?<![-=])> ?(?=\d)/g, " more than ")
+    .replace(/ ?(?:<=|≤) ?/g, " no more than ").replace(/ ?(?:>=|≥) ?/g, " at least ").replace(/(?<![-=<]) ?(?<![-=<])< ?(?=\d)/g, " less than ").replace(/(?<![-=>–—] ?)(?<![-=>–—])> ?(?=\d)/g, " more than ")
     .replace(/(?<!\p{L})(?:half (?:a )?dozen|media docena(?: de)?|полдюжины)(?!\p{L})/gu, "6").replace(/(?<!\p{L})(?:(?:a |one |una )?(?:dozen|docena(?: de)?)|дюжин[ауы])(?!\p{L})/gu, "12")
     .replace(/([一兩两二三1-3])[個个]?刻[鐘钟]/g, (_, n) => `${{ 一: 15, 1: 15, 兩: 30, 两: 30, 二: 30, 2: 30 }[/** @type {"一"} */ (n)] ?? 45}分鐘`)
     .replace(/([이삼사234]) ?분의 ?([일이삼123])|([二三四])分之([一二兩三])|(một|hai|ba) phần (ba|tư|bốn)/g, (_, ...m) => { const n = m.map((w) => (w === undefined ? 0 : +w || { 일: 1, 이: 2, 삼: 3, 사: 4, 一: 1, 二: 2, 兩: 2, 三: 3, 四: 4, một: 1, hai: 2, ba: 3, tư: 4, bốn: 4 }[/** @type {"일"} */ (w)] || 0)); return n[0] ? `${n[1]}/${n[0]}` : n[2] ? `${n[3]}/${n[2]}` : `${n[4]}/${n[5]}`; })
@@ -209,12 +209,12 @@ function shaped(text) {
     .replace(/(?<![a-z])(a|de)(las?)(?= \d| (?:tarde|noche|ma[nñ]ana|madrugada))/g, "$1 $2")
     // "2.000 mg" and "1,500 ml" are thousands, "1,500 L" is one and a half. In grams it could be either, so the unit is dropped and someone asks.
     .replace(/(?<![\d.,])([1-9]\d{0,2})[.,](\d{3})(?= ?(?:(?:g|г|gr|gramos?|grams?|грамм\S*)(?![a-zа-я])|그램|克|公克)) ?/g, "$1$2 ? ")
-    .replace(/(?<![\d.,])([1-9]\d{0,2})[.,](\d{3})(?= ?(?:l|л|kg|кг|kilo|кило|lit|литр|lb|pound|libra|фунт|킬로|키로|리터|파운드|公斤|公升|磅))/g, "$1.$2")
+    .replace(/(?<![\d.,])([1-9]\d{0,2})[.,](\d{3})(?= ?(?:(?:l|л|kg|кг|lb|lbs|lts?)(?![\p{L}])|kilo|кило|l[ií]t(?:ers?|res?|ros?)?(?![\p{L}])|литр|pound|libra|фунт|킬로|키로|리터|파운드|公斤|公升|磅))/gu, "$1.$2")
     .replace(/(?<![\d.,])([1-9]\d{0,2})\.(\d{3})(?= ?(?:mg|мг|ml|мл|mili|мил|밀리|毫|ph(?:ú|u)t|minut|мин|분|分鐘|分钟))/g, "$1$2")
     // A stopwatch says 00:45.00, and that is no time of the day.
     .replace(/^(?=[^]*(?:stopwatch|timer|cron[oó]metro|스톱워치|타이머|초시계|[碼碼码][錶表表]|計時器|计时器|秒[錶表]|секундомер|таймер|bấm giờ|bam gio))[^]*$/, (all) => all.replace(/(?<![\d:.])(\d{1,2}):(\d\d)(?:[.:,]\d\d)?(?![\d:]| ?(?:am|pm|a\.m|p\.m|오전|오후))/g, (typed, m, s, /** @type {number} */ at) => onAClock(all, at, typed, +m) ? typed : `${+m ? `${+m} minutes ` : ""}${+s || !+m ? `${+s} seconds` : ""}`))
     .replace(/(?<![\d.,])([1-9]\d{0,2})\.(\d{3})(?= ?(?:$|[.,;?!)]|(?:de |of )?sodi|natri|натри|나트륨))/g, "$1$2")
-    .replace(/(?<![\d.,])([1-9])\.(\d00)(?![\d.]| ?(?:kg|l|g|lb|lit|kilo|cân|ký)(?!\p{L}))(?=[^]*[ăâđêôơưạ-ỹ]|(?<=[ăâđêôơưạ-ỹ][^]*))/gu, "$1$2")
+    .replace(/(?<![\d.,])([1-9])\.(\d00)(?![\d.]| ?(?:kg|l|g|lb|l[ií]t|kilo|cân|ký)(?!\p{L}))(?=[^]*[ăâđêôơưạ-ỹ]|(?<=[ăâđêôơưạ-ỹ][^]*))/gu, "$1$2")
     .replace(/(?<![\d.,])(\d{1,3})((?:,\d{3})+)(?!\d|,\d)/g, (_, a, b) => a + b.replace(/,/g, ""))
     .replace(/(\d),(\d{1,2})(?!\d)/g, "$1.$2")
     .replace(/(\d|một|mốt|hai|ba|bốn|tư|năm|lăm|sáu|bảy|tám|chín|mười|mươi|nửa|mấy) cân(?![a-zà-ỹ])/g, "$1 kg");
@@ -241,7 +241,7 @@ const UNITS = [
   ["seconds", "(?<=(?<!\\b(?:the|in|los|mid|high|low|upper|lower|hit|reached|past)[ -]?|[6-9]0s ?(?:to|and|or|-) ?)\\b\\d\\d?)s(?! ?(?:to|and|or|-) ?[6-9]0s)|secs?|seconds?|segs?|segundos?|giay", "초|秒[鐘钟]?|сек(?:унд[а-я]*)?(?![а-я])"], ["minutes", "mins?|minutes?|minutos?|phut", "분(?!의)|分[鐘钟]?(?!之)|мин(?:ут[а-я]*)?"], ["hours", "h|hrs?|hours?|horas?|gio(?! \\d(?!\\d? phut))|tieng(?: dong ho)?", "시간|[個个]?小[時时]|[個个]?[鐘钟][頭头]|[個个][鐘钟]|час(?:а|ов|ам|ами|ах|ик|ика|иков)?(?![а-я])|ч(?![а-я])"],
   ["days", "d|days?|nights?|dias?|noches?|ngay|dem(?! (?:qua|nay|hom))|hom(?! (?:qua|kia))", "[個个](?:晚上|夜晚)|晚(?!上|飯|餐)|夜|ноч(?:ь|и|ей)(?![а-я])|(?<=반)나절|일(?!요|주)|날(?!씨|짜)|天|日|день|дня|дней|дн(?![а-я])|сут(?:ки|ок)"], ["weeks", "wks?|weeks?|semanas?|tuan", "주(?!전자|스)일?|個?星期|个?星期|個?禮拜|週|周|недел[яюиь]"],
   ["months", "months?|mes(?:es)?|thang", "개월|달(?!러)|個月|个月|месяц[а-я]*"], ["years", "years?|yrs?|anos?|tuoi|nam(?! (?:nay|ngoai))", "살|세|년|年|歲|岁|лет|год[а-я]*"],
-  ["F", "(?:(?:°|degrees?|degs?|grados?|do) ?)?(?:f|fah?ren[a-z]*)", "화씨|[도度] ?(?:f|화씨|華氏)(?![a-z])|(?:градус[а-я]* )?(?:по )?фаренгейт[а-я]*"], ["C", "(?:(?:°|degrees?|degs?|grados?|do) ?)?(?:c|celsius|centigrad[a-z]*)", "섭씨|[도度] ?(?:c|섭씨|攝氏)(?![a-z])|° ?с(?![а-я])|(?:градус[а-я]* )?(?:по )?цельси[а-я]*"], ["deg", "°|degrees?|degs?|grados?|do", "도|度|градус[а-я]*"],
+  ["F", "(?:(?:°|degrees?|degs?|grados?|do) ?)?(?:f|fah?ren[a-z]*)", "화씨|[도度] ?(?:f|화씨|華氏)(?![a-z])|(?:градус[а-я]* )?(?:по )?фаренгейт[а-я]*"], ["C", "(?:(?:°|degrees?|degs?|grados?|do) ?)?(?:c|celsius|centigrad[a-z]*)", "섭씨|[도度] ?(?:c|섭씨|攝氏)(?![a-z])|° ?с(?![а-я])|(?:градус[а-я]* )?(?:по )?цельси[а-я]*"], ["deg", "°|degrees?|degs?|grados?|do(?! (?:i|we|you|they|not|doctors?|nurses?|people)(?![a-z]))", "도|度|градус[а-я]*"],
   ["bpm", "bpm|beats?", "회|下(?!午|去|來|来|班|雨)"], ["count", "bottles?|cans?|mugs?|bowls?|jugs?|pitchers?|times?|botell(?:a|ita)s?|lat(?:a|ita)s?|jarr(?:a|ita)s?|plat(?:o|ito)s?|veces|vez|packets?|packs?|servings?|portions?|sobres?|paquetes?|porcion(?:es)?|goi|phan|chai|lon|lan|bat|to(?= (?:pho|bun|canh|mi|chao|com)\b)|chen|binh|x", "병|캔|枝(?!筆)|그릇|공기|봉지|봉|인분|팩|사발|주전자|整?碗|整?壺|壶|整?罐|번(?![째호])|整?瓶|整?包(?!包)|份|次|пач(?:ка|ки|ку|ек)|порци[а-я]*|пакет[а-я]*|бутыл[а-я]*|банк[а-я]*|круж[а-я]*|тарел[а-я]*|мис[а-я]*|раза?(?![а-я])"],
   ["gallons", "gal(?:lons?)?|galon(?:es)?|ga-?long", "갤런|加侖|加仑|галлон[а-я]*"], ["quarts", "qts?|quarts?|cuartos? de galon", "쿼트|夸脫|кварт(?!ир|ал)[а-я]*"], ["pints", "pints?|pintas?", "파인트|品脫|пинт[а-я]*"], ["pills", "pills?|tablets?|tabs?|pastillas?|tabletas?|vien", "알|정(?!도)|粒|顆|таблет[а-я]*"],
 ];
@@ -270,7 +270,7 @@ export function unitAt(f, at) {
  * letter, a name, or what sounds like a correction cannot make a digit disappear.
  * @param {string} text */
 export function original(text) {
-  const raw = text.replace(/(\d+)? ?([½¼¾])/g, (_, n = "0", fraction) => String(+n + (fraction === "½" ? 0.5 : fraction === "¼" ? 0.25 : 0.75))).normalize("NFKC").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ");
+  const raw = text.replace(/(?:(\d+) ?)?([½¼¾])/g, (_, n = "0", fraction) => String(+n + (fraction === "½" ? 0.5 : fraction === "¼" ? 0.25 : 0.75))).normalize("NFKC").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ");
   const f = fold(raw);
   /** @type {{ at: number, end: number, value: number, unit: string | null }[]} */
   const amounts = [];
@@ -292,7 +292,8 @@ export function original(text) {
     if (!n && written) {
       // 1.200 mg and 1,200 mL are thousands. A litre or a kilo is often written to three places.
       const thousands = /^[1-9]\d{0,2}(?:[.,]\d{3})+$/.test(written) && !["L", "kg", "lb"].includes(unit ?? "");
-      value = Number(thousands ? written.replace(/[.,]/g, "") : written.replace(/ /g, "").replace(",", "."));
+      const both = /^([1-9]\d{0,2}(?:([.,])\d{3})+)(?!\2)[.,](\d+)$/.exec(written);
+      value = Number(both ? `${both[1].replace(/[.,]/g, "")}.${both[3]}` : thousands ? written.replace(/[.,]/g, "") : written.replace(/ /g, "").replace(",", "."));
     }
     if (!unit) for (const [re, factor, name] of OLD) {
       re.lastIndex = stop;
@@ -323,7 +324,7 @@ export function whence(text) {
   /** @type {number[]} */ const from = [];
   /** @type {number[]} */ const to = [];
   // A letter goes together with its marks, the parts of a Korean syllable with each other, and a ½ with the number before it.
-  for (const { 0: piece, 1: n = "0", 2: part, index } of text.matchAll(/(?:(\d+) ?|(?<!\d) ?)([½¼¾])|[\u1100-\u115f][\u1160-\u11a7][\u11a8-\u11ff]?\p{M}*|\P{M}\p{M}*|\p{M}+/gsu)) {
+  for (const { 0: piece, 1: n = "0", 2: part, index } of text.matchAll(/(?:(\d+) ?)?([½¼¾])|[\u1100-\u115f][\u1160-\u11a7][\u11a8-\u11ff]?\p{M}*|\P{M}\p{M}*|\p{M}+/gsu)) {
     let same = part ? String(+n + (part === "½" ? 0.5 : part === "¼" ? 0.25 : 0.75)) : piece.normalize("NFKC").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ");
     if (same.startsWith(" ") && out.endsWith(" ")) same = same.slice(1);
     out += same;
