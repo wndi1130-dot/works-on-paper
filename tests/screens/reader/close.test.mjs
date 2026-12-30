@@ -55,6 +55,23 @@ for (const [how, putAway] of /** @type {[string, (page: Page) => Promise<any>][]
   });
 }
 
+test("the close button works when the answer comes while a finger is on it", async () => {
+  server.play([says("[9]", 1200)]);
+  const { page, problems, close } = await visit("going", "sheet");
+  await type(page, "Can she have soup?");
+  await page.waitForSelector("#rise:not([hidden]) .working", { timeout: 24000 });
+  await still(page, ".rise-close");
+  const { x, y } = await page.$eval(".rise-close", (b) => { const r = b.getBoundingClientRect(); /** @type {any} */ (globalThis).pressed = b; return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; });
+  await page.mouse.move(x, y); await page.mouse.down();
+  await answered(page, 12000);
+  assert.equal(await page.evaluate(() => document.querySelector(".rise-close") === /** @type {any} */ (globalThis).pressed), true, "it is the same button");
+  const now = await page.$eval(".rise-close", (b) => { const r = b.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; });
+  await page.mouse.move(now.x, now.y); await page.mouse.up(); // a finger covers the few pixels that the panel grew
+  assert.equal(await hidden(page), true);
+  assert.deepEqual(problems, []);
+  await close();
+});
+
 test("a line opened with the keyboard leads to its call button, and back", async () => {
   const { page, close } = await visit("going", "sheet", { size: "desk" });
   const line = "9"; // weight up: call Ward 5 West

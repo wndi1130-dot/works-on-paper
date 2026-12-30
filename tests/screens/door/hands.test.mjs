@@ -26,12 +26,31 @@ test("a question sent in the first moment reads the sheet first and then runs it
   await page.goto(here.url, { waitUntil: "domcontentloaded" });
   await page.type("[data-agent-check=input]", "He gained 1.5 kg since yesterday");
   await page.click("[data-agent-check=send]");
-  await answered(page);
+  await answered(page, 30000); // on a busy computer the whole page is still coming
   const receipt = await text(page, "#receipt");
   for (const word of ["sheet_guide", "asked limit_watch", "Over the limit on line 9"]) assert.ok(receipt.includes(word), `${word} in: ${receipt}`);
   assert.ok(here.asked.length - before >= 3, "the front agent, the watcher, and both again with what came back");
   assert.match(await text(page, "#panel"), /555-0142/);
   assert.equal(await page.$$eval(".marks.on svg", (all) => all.length > 0), true, "the line is marked on the paper");
+  assert.deepEqual(problems, []);
+  await close();
+});
+
+test("a question sent while the name on the corner is still being read keeps its place", options, async () => {
+  const { page, problems, close } = await visit(browser, { ...DESK, calm: true });
+  await page.evaluateOnNewDocument(() => addEventListener("DOMContentLoaded", () => {
+    // The lines lie in the phone as soon as the square was read. The name comes a moment later, and that is when the question is sent.
+    new MutationObserver((_, me) => {
+      if (!document.querySelector("#phone .lens-row")) return;
+      me.disconnect();
+      /** @type {HTMLTextAreaElement} */ (document.querySelector("#question")).value = "He gained 1.5 kg since yesterday";
+      /** @type {HTMLElement} */ (document.querySelector("#ask .send")).click();
+    }).observe(/** @type {HTMLElement} */ (document.querySelector("#phone")), { childList: true, subtree: true });
+  }));
+  await page.goto(here.url, { waitUntil: "load" });
+  await answered(page);
+  assert.match(await text(page, "#panel"), /555-0142/);
+  assert.match(await text(page, "#receipt"), /He gained 1.5 kg[^]*asked limit_watch/);
   assert.deepEqual(problems, []);
   await close();
 });

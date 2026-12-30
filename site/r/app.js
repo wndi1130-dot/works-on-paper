@@ -311,10 +311,13 @@ function bringUp(n) {
 /** @param {string} label @param {Node} body */
 function rise(label, body) {
   const panel = $("rise");
-  const close = el("button", { type: "button", class: "rise-close", "aria-label": t("close", now.lang), on: { click: closePanel } });
+  // The same button stays while the panel is open. An answer often comes while a finger is on it, and a new button would not get that press.
+  const kept = /** @type {HTMLElement | null} */ (panel.querySelector(":scope > .rise-close")), close = kept ?? el("button", { type: "button", class: "rise-close", on: { click: closePanel } });
+  close.setAttribute("aria-label", t("close", now.lang));
   const fresh = Boolean(panel.hidden), within = panel !== document.activeElement && panel.contains(document.activeElement);
   panel.setAttribute("aria-label", label);
-  panel.replaceChildren(close, body);
+  for (const old of [...panel.childNodes]) if (old !== close) old.remove();
+  panel.append(...(kept ? [] : [close]), body);
   panel.hidden = false;
   panel.scrollTop = 0;
   panel.classList.toggle("up", fresh);

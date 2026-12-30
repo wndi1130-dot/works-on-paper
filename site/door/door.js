@@ -160,7 +160,7 @@ export class Door {
     await Promise.all([scan, warmInk(), image]);
   }
 
-  /** Go to the square and read it. @param {boolean} [passing] what is found shows for a moment only @returns {Promise<boolean>} */
+  /** Go to the square and read it. @param {boolean} [passing] what is found shows for a moment only @returns {Promise<number>} as look() */
   async read(passing = false) {
     const turn = ++this.turn, paper = this.front;
     this.#closePanel();
@@ -170,7 +170,7 @@ export class Door {
     this.say(DOOR.reading);
     this.#bracket(null);
     await Promise.all([this.glass.glide(this.narrow.matches ? this.#overStrip(paper.code) : overCode(paper.code, this.glass.slab, this.laid(paper), this.rest)), paper.image.decode().catch(() => {})]);
-    if (turn !== this.turn) return false;
+    if (turn !== this.turn) return 0;
     return this.look(passing);
   }
 
@@ -185,7 +185,7 @@ export class Door {
     });
   }
 
-  /** Give what is under the glass to the reader. @param {boolean} [passing] @returns {Promise<boolean>} true when an agent came out of it */
+  /** Give what is under the glass to the reader. @param {boolean} [passing] @returns {Promise<number>} the turn in which an agent came out of it, or 0 */
   async look(passing = false) {
     const turn = ++this.turn, paper = this.front, { x, y, unit } = this.laid(paper);
     const view = this.glass.window();
@@ -193,18 +193,19 @@ export class Door {
     const { canvas, scale } = lookAt(view, { image: paper.image, box, folded: paper.folded }, this.#covers(), getComputedStyle(this.root).getPropertyValue("--enamel"));
     this.#show("camera");
     const seen = await readPicture(canvas);
-    if (turn !== this.turn) return false;
-    if (seen.kind === "nothing") { this.#nothing(paper, view, seen); return false; }
+    if (turn !== this.turn) return 0;
+    if (seen.kind === "nothing") { this.#nothing(paper, view, seen); return 0; }
     await this.#bracket(seen.corners.map((c) => ({ x: c.x / scale, y: c.y / scale })));
-    if (turn !== this.turn) return false;
-    if (seen.kind === "refused") { this.#refuse(paper, troubleOf(seen.error), seen); return false; }
-    if (seen.kind === "slip") { await this.#named(paper, seen); return Boolean(paper.opened); }
+    if (turn !== this.turn) return 0;
+    if (seen.kind === "refused") { this.#refuse(paper, troubleOf(seen.error), seen); return 0; }
+    if (seen.kind === "slip") { await this.#named(paper, seen); return paper.opened ? turn : 0; }
     const held = seen.opened.sheet ? gate(seen.opened, dayOf(new Date())) : "agent";
-    if (held === "past" || held === "unsigned") { this.#refuse(paper, held, seen); return false; }
+    if (held === "past" || held === "unsigned") { this.#refuse(paper, held, seen); return 0; }
     this.#take(paper, seen);
     for (const other of seen.others) if (other.kind === "slip") await this.#named(paper, other, { quiet: true });
+    if (turn !== this.turn) return 0; // somebody has asked already, and that goes first
     this.#facts(paper, seen, passing);
-    return true;
+    return turn;
   }
 
   /** @param {Paper} paper @param {Extract<Seen, { kind: "opened" }>} seen */
@@ -461,7 +462,13 @@ export class Door {
   #fillPanel() {
     if (!this.inPanel) return;
     this.panel.lang = htmlLang(this.lang);
-    this.panel.replaceChildren(...(this.passing ? [] : [el("button", { type: "button", class: "text-button panel-close", on: { click: () => this.dismiss() } }, t("close", this.lang))]), .../** @type {Node[]} */ (this.inPanel().filter(Boolean)));
+    // The same button stays while the panel is open, so that a press is not lost when an answer comes in the middle of it.
+    const kept = this.passing ? null : /** @type {HTMLElement | null} */ (this.panel.querySelector(":scope > .panel-close"));
+    const close = this.passing ? null : kept ?? el("button", { type: "button", class: "text-button panel-close", on: { click: () => this.dismiss() } });
+    if (close) close.textContent = t("close", this.lang);
+    const inside = /** @type {Node[]} */ (this.inPanel().filter(Boolean));
+    for (const old of [...this.panel.childNodes]) if (old !== kept) old.remove();
+    this.panel.append(...(close && !kept ? [close] : []), ...inside);
     this.panel.scrollTop = 0;
   }
 
@@ -738,11 +745,13 @@ export class Door {
   }
 
   /** Read, and go on to the lines when something was read. */
-  async readOn() { if (await this.read(true)) await this.#afterFacts(); }
+  async readOn() {
+    const turn = await this.read(true);
+    if (turn) await this.#afterFacts(turn);
+  }
 
-  /** Leave the facts on the phone for a moment, then go on, unless somebody took over. */
-  async #afterFacts() {
-    const { turn } = this;
+  /** Leave the facts on the phone for a moment, then go on, unless somebody took over since they were read. @param {number} turn */
+  async #afterFacts(turn) {
     await wait(calm() ? 0 : FACTS_MS);
     if (turn === this.turn) await this.toLens();
   }
