@@ -1,0 +1,1933 @@
+# <sheet: t take-home, s storm> <over | not | ~ (anything but "not over") | ? (left open, neither of the two)> <what was said>
+
+# What is denied is gone: "3.5 liters, not 2"
+t over I drank three and a half liters today, not two liters.
+t over It was 3.5 liters today, not 2.
+t over I had 3 liters to drink today, not 1.5 liters like I said.
+t not I drank 1.5 liters today, not 2 liters.
+t ~ Hoy tomé tres litros y medio, no dos litros.
+t ~ Hoy fueron 3.5 litros de agua, no 2 litros.
+t over Hoy tomé 3 litros y no 1.5 litros.
+t ? Hoy tomé 1.5 litros, no 2 litros.
+t over Сегодня я выпил три с половиной литра, а не два литра.
+t over Сегодня выпил 3 л, не 1,5 л.
+t not Сегодня я выпил 1,5 литра, а не 2 литра.
+t over 今天喝了三升半，不是兩升。
+t over 今天喝了3公升，並不是1.5公升。
+t not 今天喝了1.5公升，不是2公升。
+t over 오늘 세 리터 반을 마셨어요, 두 리터가 아니에요.
+t over 오늘 3리터 마셨어요, 1.5리터가 아니라.
+t over 오늘 두 리터가 아니라 세 리터 반을 마셨어요.
+t ? 오늘 1.5리터 마셨어요, 2리터가 아니에요.
+t over Hôm nay tôi uống ba lít rưỡi, không phải hai lít.
+t over Ôi, hôm nay tôi uống nhiều quá, chắc phải ba lít rưỡi, chứ không phải hai lít đâu.
+t not Hôm nay tôi uống 1,5 lít, không phải 2 lít.
+t over He gained 4 pounds since yesterday, not 2 pounds.
+t not He gained 2 pounds since yesterday, not 4 pounds.
+t ~ Subió 4 libras desde ayer, no 2 libras.
+t over 昨天到今天重了四磅，不是兩磅。
+t over Со вчерашнего дня прибавил 2 кг, а не 1 кг.
+t over Từ hôm qua tăng 2 kg, không phải 1 kg.
+t over 어제부터 2킬로 늘었어요, 1킬로가 아니고요.
+t over 어제부터 1킬로가 아니라 2킬로 늘었어요.
+s over The power has been out 5 hours, not 3 hours.
+s not The power was out 3 hours, not 5 hours.
+s ~ La luz lleva 5 horas cortada, no 3 horas.
+s over 停電五個小時了，不是三個小時。
+s over Света нет 5 часов, а не 3 часа.
+s over Mất điện 5 tiếng rồi, không phải 3 tiếng.
+s over 정전된 지 5시간이에요, 3시간이 아니라.
+s over 정전된 지 5시간이에요. 3시간이 아니에요.
+t over I drank 2 liters, no, 3 liters today.
+t over Hoy tomé dos litros, no, tres litros.
+t over 今天喝了兩公升，不對，三公升。
+t over Hôm nay uống 2 lít, à không, 3 lít.
+t over 오늘 2리터, 아니, 3리터 마셨어요.
+t over Сегодня выпил 2 литра, нет, 3 литра.
+t ~ I drank 3 liters no 1.5 liters today.
+t ~ Hoy tomé 3 litros no 1.5 litros.
+
+# How far it still is from the number on the sheet
+t ? 從昨天到今天只多了兩磅，還差一磅才到三磅；我想這樣應該還不用打電話吧？
+t ? 一個禮拜累積下來重了四磅七，還差一點點才到五磅；這樣需要打給五西病房嗎？
+t not 昨天到今天重了兩磅半，還沒到三磅。
+t over 昨天到今天重了三磅二，超過三磅了。
+t ~ 昨天到今天差不多到三磅。
+t ? 今天喝了1.7公升，還差300毫升才滿2公升。
+t ~ Cân sáng nay so với sáng qua thì lên hai pound chín, thiếu một chút nữa mới đủ ba pound.
+t ~ Từ hôm qua tăng 2 pound, còn thiếu 1 pound mới tới 3 pound.
+t ~ Hôm nay tôi uống 1,7 lít, còn 300 ml nữa mới đủ 2 lít.
+t over Từ hôm qua tăng 3 pound rưỡi, hơn 3 pound rồi.
+t ~ Mire, yo me peso cada mañana y de un día para otro subí menos de un kilo, como novecientos gramos. Eso todavía está lejos de las tres libras, ¿no?
+t ~ Subí 2 libras desde ayer, me falta una libra para las tres.
+t ? Hoy tomé 1.7 litros, faltan 300 ml para llegar a los 2 litros.
+t over Subí 3.5 libras desde ayer, ya pasé las tres libras.
+t ? He gained 2 pounds since yesterday, one pound short of three pounds.
+t ? He gained 2 pounds since yesterday, still a pound shy of 3 pounds.
+t ? I drank 1.7 liters today, 300 ml short of 2 liters.
+t over He gained 4 pounds since yesterday, one pound over 3 pounds.
+t ? 어제부터 2파운드 늘었어요. 3파운드까지는 아직 1파운드 남았어요.
+t ? 하루 만에 몸무게가 이 파운드 늘었습니다. 삼 파운드에는 못 미치니 그냥 지켜보면 될까요.
+t ? 오늘 1.7리터 마셨어요. 2리터에는 300밀리리터 모자라요.
+t over 어제부터 3.5파운드 늘었어요. 3파운드를 넘었어요.
+t ? Со вчерашнего дня прибавил 2 фунта, до 3 фунтов не хватает одного фунта.
+t ? Сегодня выпил 1,7 л, не хватает 300 мл до 2 литров.
+t ? Сегодня выпил 1,7 л, до 2 литров не дотянул.
+t over Со вчерашнего дня прибавил 4 фунта, это больше 3 фунтов.
+s ? 인슐린을 두는 방이 조금 따뜻한데요, 온도계를 보니 삼십 도가 조금 안 되더라고요. 이 정도면 괜찮은지요?
+s over 인슐린을 두는 방이 삼십일 도가 조금 넘더라고요.
+s ? 停電三個小時了，還差一個小時才到四個小時。
+s ? The power has been out 3 hours, an hour short of 4 hours.
+s ~ The power has been out 5 hours, an hour past the 4 hours.
+s ? 정전된 지 3시간이에요. 4시간까지는 1시간 남았어요.
+t ? 重了兩公斤一個禮拜。
+t over 他一天重了兩公斤三。
+t not 他一天重了兩磅一。
+t ? 重了四磅七天內。
+
+# Parts, ordinals, other figures, notes, two languages at once
+t over I drank 2½ liters today.
+t over I drank 2 1/2 liters today.
+t over He gained 3½ lb since yesterday.
+t over He's up 3 1/4 pounds since yesterday.
+t not He's up 2¾ pounds since yesterday.
+t over Hoy tomé 2½ litros.
+t over 어제부터 1½kg 늘었어요.
+t over 今天喝了２．５公升。
+t over 今天喝了２５００毫升。
+t over 오늘 ２.５리터 마셨어요.
+t over I drank two point five liters today.
+t over Hoy tomé dos coma cinco litros.
+t over Hôm nay tôi uống hai phẩy năm lít.
+t over 今天喝了二點五公升。
+t over 오늘 이 점 오 리터 마셨어요.
+t over Сегодня выпил две целых пять десятых литра.
+t ~ I'm on my third liter today.
+t ~ I'm on my third liter of water today, already finished two and a half.
+t ~ Hoy ya voy por el tercer litro.
+t ~ 今天已經喝到第三公升了。
+t ~ 오늘 벌써 세 번째 리터째 마시고 있어요.
+t ~ Hôm nay tôi đang uống tới lít thứ ba.
+t ~ Сегодня пью уже третий литр.
+t ~ I finished a 2-liter bottle and half of another one today.
+t ~ Hoy me terminé una botella de 2 litros y la mitad de otra.
+t ~ 今天喝完一瓶兩公升的水，又喝了另一瓶的一半。
+t ~ 오늘 2리터짜리 한 병 다 마시고 다른 병도 반 마셨어요.
+t ~ Hôm nay tôi uống hết một chai 2 lít và nửa chai nữa.
+t ~ Сегодня выпил двухлитровую бутылку и половину другой.
+t ~ I had a few liters of water today.
+t ~ Hoy tomé varios litros de agua.
+t ~ 오늘 물 몇 리터 마셨어요.
+t ~ 今天喝了好幾公升的水。
+t ~ Hôm nay tôi uống mấy lít nước.
+t ~ Сегодня выпил несколько литров воды.
+t ~ I drank double the limit today.
+t ~ I drank twice what the paper allows today.
+t ~ Hoy tomé el doble del límite.
+t ~ 今天喝了單子上限的兩倍。
+t ~ 오늘 종이에 적힌 양의 두 배를 마셨어요.
+t ~ Hôm nay tôi uống gấp đôi mức cho phép.
+t ~ Сегодня выпил вдвое больше нормы.
+t over 체중 +1.6kg (어제 대비)
+t over Weight: +1.6 kg vs yesterday
+t over peso +1.6kg desde ayer
+t ~ 1/9: 70.1 kg, 1/10: 71.7 kg
+t ~ Jan 9: 70.1 kg. Jan 10: 71.7 kg.
+t ~ 1月9日 70.1公斤，1月10日 71.7公斤
+t ~ 1월 9일 70.1kg, 1월 10일 71.7kg
+t ~ 9 января 70,1 кг, 10 января 71,7 кг
+t ~ ngày 9/1: 70,1 kg, ngày 10/1: 71,7 kg
+t ~ 9 de enero 70.1 kg, 10 de enero 71.7 kg
+t over 오늘 water 2.5 liters 마셨어요
+t over hoy tomé 2.5 liters de water
+t over 今天 drink 咗 2.5 liters
+t over hôm nay uống 2.5 liters nước
+t over i drank 2.5l today
+t over i drank 2500cc today
+t over Drank 2.5 ltrs today
+t over i had 85 oz of water today
+t over i had half a gallon and two cups of water today
+t ? i had half a gallon of water today
+t over I had two quarts and a pint of water today.
+t over sodium today: two thousand five hundred milligrams
+t over hoy comí dos mil quinientos miligramos de sodio
+t over 오늘 나트륨 이천오백 밀리그램 먹었어요
+t over 今天吃了兩千五百毫克鈉
+t over 今天吃了兩千五毫克鈉
+t over hôm nay ăn hai nghìn rưỡi miligam natri
+t over сегодня съел две с половиной тысячи миллиграммов натрия
+t over I had 2.5 grams of sodium today
+t over I had 2.5k mg of sodium today
+t not I had 1.5 grams of sodium today
+t over сегодня съел 2,5 г натрия
+t ~ he went up a pound and then another pound and then a pound and a half since yesterday
+t over He put on 3 lb overnight, and that's without his shoes.
+t over he gained like idk 4 lbs since yest
+t over gained four lbs since yesterday lol
+t ~ up 4# since yesterday
+t over Up 4lbs in 24hrs
+t over 4 lb gain x 1 day
+t over he gained 1.5 kilos in 24 hours
+t over he's 1500 grams heavier than yesterday
+t over 어제보다 1500그램 더 나가요
+t over 昨天到今天重了1500克
+t over since yesterday his weight has gone from one fifty-two to one fifty-six
+t ~ since yesterday his weight has gone from one-fifty-two to one-fifty-six pounds
+t over 152 yesterday, 156 today, pounds
+t ~ yesterday 152, today 156
+t over ayer 152 libras, hoy 156
+t over 어제 70킬로였는데 오늘 71.6이에요
+t over 昨天70公斤，今天71.6
+t over hôm qua 70 ký, hôm nay 71 ký 6
+t over вчера 70, сегодня 71,6 кг
+t not 어제 70킬로였는데 오늘 71이에요
+s over the power went out at 6 last night and it's still out
+s over power's been off since Tuesday
+s over Se fue la luz anoche a las 6 y no ha vuelto
+s over 어젯밤 6시에 정전됐는데 아직 안 들어와요
+s over 昨晚六點停電到現在
+s over Mất điện từ 6 giờ tối qua đến giờ vẫn chưa có
+s over Света нет со вчерашних шести вечера
+s ~ power out going on 5 hrs
+s ~ power out coming up on 5 hours
+s ~ the power has been out for the better part of a day
+s ~ llevamos casi todo el día sin luz
+s ~ 거의 하루 종일 정전이에요
+s ~ 停電停了大半天
+s ~ mất điện gần cả ngày rồi
+s ~ света нет почти целый день
+s ~ generator is ten feet from the door
+s over The generator is 10 ft from the back door
+s over El generador está a 3 metros de la puerta
+s over 발전기가 문에서 3미터 떨어져 있어요
+s over 發電機離門三公尺
+s over Máy phát điện cách cửa 3 mét
+s over Генератор в трёх метрах от двери
+s ~ The generator is right by the door
+s over I boiled the water for 30 seconds
+s over I boiled it for half a minute
+s over Herví el agua medio minuto
+s over 물을 30초 끓였어요
+s over 水煮了半分鐘
+s over Tôi đun nước sôi nửa phút
+s over Кипятила воду полминуты
+s over insulin has been at 90 degrees
+s ~ La insulina estuvo a 32 grados
+s over 인슐린이 32도에 있었어요
+s over 胰島素放在32度
+s over Insulin để ở 32 độ
+s over Инсулин лежал при 32 градусах
+s over insulin's been out of the fridge for a month and a half
+s over la insulina lleva mes y medio fuera del refri
+s over 인슐린을 한 달 반 밖에 뒀어요
+s over 胰島素在外面放了一個半月
+s over Insulin để ngoài tủ lạnh một tháng rưỡi
+s over Инсулин полтора месяца без холодильника
+s over insulin has been out for 5 weeks
+s over insulin out since before Thanksgiving, about 6 weeks
+
+# Points said out loud, rates, what was left, stammers, signs, each
+t over He gained three point one pounds since yesterday.
+t not He gained two point one pounds since yesterday.
+t not I drank one point eight liters today.
+t over I drank two point one liters today.
+t over I drank 2 point 5 liters today.
+t over I drank two point two five liters today.
+t not I drank one point nine five liters today.
+t over Subió tres punto dos libras desde ayer.
+t not Subió dos punto cinco libras desde ayer.
+t not Hoy tomé uno punto ocho litros.
+t over Hoy tomé dos coma veinticinco litros.
+t over Hoy tomé 2 coma 5 litros.
+t over Сегодня выпил два и пять литра.
+t not Сегодня выпил один и восемь литра.
+t over Со вчера плюс полтора кило.
+t over Hôm nay uống 2 phẩy 5 lít.
+t over 오늘 2점 5리터 마셨어요.
+s over The room with the insulin is at ninety point five degrees.
+s not Insulin has been at seventy five point five degrees.
+t ~ He's been gaining a pound and a half a day for four days.
+t ~ He gains a pound every day, it's been six days.
+t ? He gained a pound a day for two days.
+t ~ Sube una libra y media por día desde hace cuatro días.
+t ~ 매일 1킬로씩 늘어서 사흘째예요.
+t ~ 每天重一公斤，已經三天了。
+t ~ Каждый день прибавляет по килограмму, уже третий день.
+t ~ Mỗi ngày tăng 1 ký, ba ngày rồi.
+t ? I drank all but 300 ml of a 2-liter bottle today.
+t ? Hoy tomé una botella de 2 litros, menos 300 ml que quedaron.
+t ? 오늘 2리터 물병에서 300밀리리터만 남기고 다 마셨어요.
+t ? 今天喝了一瓶2公升的水，剩300毫升。
+t over I drank all but 300 ml of a 3-liter jug today.
+t over 오늘 3리터 물통에서 300밀리리터만 남기고 다 마셨어요.
+t over I drank 2.5 liters and there's 500 ml left in the jug.
+t not I drank 1.2 liters today and there's 500 ml left in the bottle.
+s not The power has been out for three hours three hours now.
+s not hai mươi ngày rồi hai mươi ngày rồi insulin để ngoài tủ lạnh
+t not He gained two pounds two pounds since yesterday.
+t ~ I drank a liter, a liter at lunch and another liter at dinner today.
+t ? 1.5L < 2L today, so ok?
+t over drank 2.5L > 2L today
+t ~ weight up 2 lb vs 3 lb since yesterday
+s over It didn't last three hours, it lasted four and a half, the power cut.
+s ? The outage wasn't five hours, it was three.
+s over El apagón no duró tres horas, duró cinco.
+s over 停電不是三個小時，是五個小時。
+s over Света не было не три часа, а пять.
+t over He didn't gain two pounds, he gained four since yesterday.
+t ? He didn't gain four pounds, he gained two since yesterday.
+t over My daughter says two pounds, but the scale says four since yesterday.
+t ~ My daughter says four pounds, but the scale says two since yesterday.
+t ~ 早餐、午餐各喝了一罐700毫克的湯，晚餐又一罐。
+t ~ 早餐、午餐各吃了1100毫克的鈉。
+t ? 早餐、午餐各吃了500毫克的鈉，總共1000毫克。
+t ~ I had 900 mg of sodium at each meal today.
+s ~ We watched three movies in the dark, two hours each, power still out.
+s ~ 昨晚停電時我們把兩集連續劇看完，每集兩小時，電來時剛好播完。
+s ~ The power was out one whole night and then another half a day.
+s ? The power was out for half an hour each time, twice today, an hour in all.
+s over 물이 끓고 1분을 다 못 채우고 불을 껐어요.
+s over I didn't boil it a full minute.
+s not I boiled it a full minute.
+t ~ Съела две банки супа по 900 мг натрия и ещё полбанки.
+t ? Съела полбанки супа, 450 мг натрия.
+
+# Plain sentences, which get a plain answer
+t not I had a 500 ml bottle of water today.
+t ? I drank two 500 ml bottles of water today.
+t over I drank five 500 ml bottles of water today.
+t not I drank three bottles of 500 ml today.
+t ? I had four 12-ounce cans of soda today.
+t over I had six 12-ounce cans of soda today.
+t not I drank 6 cups of water today.
+t over I drank 10 cups of water today.
+t not I've had 1 liter of water and a 355 ml can of soda today.
+t not Today I drank a liter of water, a glass of 200 ml of juice and a cup of 250 ml of tea.
+t not Hoy tomé una botella de 500 ml.
+t not Hoy tomé dos botellas de 500 ml de agua.
+t over Hoy tomé cinco botellas de medio litro.
+t not Hoy tomé tres botellas de medio litro.
+t not Hoy tomé 6 vasos de 250 ml.
+t over Hoy tomé 10 vasos de 250 ml.
+t not Hoy tomé un litro de agua y una lata de 355 ml de refresco.
+t not 오늘 500ml 물 한 병 마셨어요.
+t not 오늘 500ml 물 두 병 마셨어요.
+t over 오늘 500ml 물 다섯 병 마셨어요.
+t not 오늘 물 500밀리 세 병 마셨어요.
+t not 오늘 200ml 컵으로 여섯 잔 마셨어요.
+t over 오늘 200ml 컵으로 열두 잔 마셨어요.
+t not 오늘 물 1리터랑 주스 200ml 마셨어요.
+t ? 오늘 2리터 생수 한 병 다 마셨어요.
+t not 今天喝了一瓶500毫升的水。
+t not 今天喝了兩瓶500毫升的水。
+t over 今天喝了五瓶500毫升的水。
+t not 今天喝了三瓶五百毫升的水。
+t not 今天喝了六杯200毫升的水。
+t over 今天喝了十二杯200毫升的水。
+t not 今天喝了一公升水和一杯200毫升的果汁。
+t not 今天喝了一瓶兩公升的水。
+t not Hôm nay tôi uống một chai 500 ml.
+t not Hôm nay tôi uống hai chai nước 500 ml.
+t over Hôm nay tôi uống năm chai 500 ml.
+t not Hôm nay tôi uống ba chai nước 500 ml.
+t not Hôm nay tôi uống 6 ly 200 ml.
+t over Hôm nay tôi uống 12 ly 200 ml.
+t not Hôm nay tôi uống một lít nước và một ly nước cam 200 ml.
+t not Сегодня выпил бутылку воды 500 мл.
+t not Сегодня выпил две бутылки воды по 500 мл.
+t over Сегодня выпил пять бутылок воды по 500 мл.
+t not Сегодня выпил три бутылки по пол-литра.
+t not Сегодня выпил 6 стаканов по 200 мл.
+t over Сегодня выпил 12 стаканов по 200 мл.
+t ? Сегодня выпил литр воды и стакан сока 200 мл.
+t not I had soup with 900 mg of sodium today.
+t not I had two bowls of soup with 900 mg of sodium each today.
+t over I had three bowls of soup with 900 mg of sodium each today.
+t not Hoy comí una sopa de 900 mg de sodio.
+t over Hoy comí dos sopas de 1100 mg de sodio cada una.
+t not 오늘 나트륨 900mg 라면 하나 먹었어요.
+t over 오늘 나트륨 1100mg 라면 두 개 먹었어요.
+t not 今天吃了一碗900毫克鈉的湯麵。
+t over 今天吃了兩包1100毫克鈉的泡麵。
+t not Hôm nay tôi ăn một gói mì 900 mg natri.
+t over Hôm nay tôi ăn hai gói mì, mỗi gói 1100 mg natri.
+t not Сегодня съел суп, 900 мг натрия.
+t over Сегодня съел две пачки лапши, в каждой 1100 мг натрия.
+t not He weighed 70 kg yesterday and 71 kg today.
+t over He weighed 70 kg yesterday and 71.5 kg today.
+t not Ayer pesaba 70 kilos y hoy pesa 71.
+t over Ayer pesaba 70 kilos y hoy pesa 71 y medio.
+t not 어제 70kg이었는데 오늘 71kg이에요.
+t over 어제 70kg이었는데 오늘 71.5kg이에요.
+t not 昨天70公斤，今天71公斤。
+t over 昨天70公斤，今天71.5公斤。
+t not Hôm qua tôi nặng 70 ký, hôm nay 71 ký.
+t over Hôm qua tôi nặng 70 ký, hôm nay 71 ký rưỡi.
+t not Вчера весил 70 кг, сегодня 71 кг.
+t over Вчера весил 70 кг, сегодня 71,5 кг.
+t not He gained 2 pounds since yesterday.
+t over He gained 3 pounds since yesterday.
+t ? He gained 4 pounds this week.
+t over He gained 5 pounds this week.
+t ? Subió 4 libras esta semana.
+t over Subió 5 libras esta semana.
+t ? 이번 주에 2킬로 늘었어요.
+t over 이번 주에 2.5킬로 늘었어요.
+t ? 這個禮拜重了兩公斤。
+t over 這個禮拜重了兩公斤半。
+t ? Tuần này tăng 2 ký.
+t over Tuần này tăng 2 ký rưỡi.
+t ? За неделю прибавил 2 кг.
+t over За неделю прибавил 2,5 кг.
+s not The power has been out for 3 hours.
+s over The power has been out for 5 hours.
+s not La luz se fue hace 3 horas.
+s over La luz se fue hace 5 horas.
+s not 정전된 지 3시간 됐어요.
+s over 정전된 지 5시간 됐어요.
+s not 停電三個小時了。
+s over 停電五個小時了。
+s not Mất điện được 3 tiếng rồi.
+s over Mất điện được 5 tiếng rồi.
+s not Света нет уже 3 часа.
+s over Света нет уже 5 часов.
+s over I boiled the water for 40 seconds.
+s not I boiled the water for 3 minutes.
+s over Herví el agua 40 segundos.
+s not Herví el agua 3 minutos.
+s over 물을 40초 끓였어요.
+s not 물을 3분 끓였어요.
+s over 水煮滾了40秒。
+s not 水煮滾了3分鐘。
+s over Tôi đun nước sôi 40 giây.
+s not Tôi đun nước sôi 3 phút.
+s over Я кипятил воду 40 секунд.
+s not Я кипятил воду 3 минуты.
+s over The generator is 10 feet from the door.
+s not The generator is 30 feet from the door.
+s over El generador está a 10 pies de la puerta.
+s not El generador está a 30 pies de la puerta.
+s over 발전기가 문에서 3미터 떨어져 있어요.
+s not 발전기가 문에서 10미터 떨어져 있어요.
+s over 發電機離門口三公尺。
+s not 發電機離門口十公尺。
+s over Máy phát điện cách cửa 3 mét.
+s not Máy phát điện cách cửa 10 mét.
+s over Генератор стоит в 3 метрах от двери.
+s not Генератор стоит в 10 метрах от двери.
+s not Insulin has been out of the fridge for 10 days.
+s over Insulin has been out of the fridge for 30 days.
+s not La insulina lleva 10 días fuera del refrigerador.
+s over La insulina lleva 30 días fuera del refrigerador.
+s not 인슐린을 냉장고 밖에 10일 뒀어요.
+s over 인슐린을 냉장고 밖에 30일 뒀어요.
+s not 胰島素放在冰箱外面10天了。
+s over 胰島素放在冰箱外面30天了。
+s not Insulin để ngoài tủ lạnh 10 ngày rồi.
+s over Insulin để ngoài tủ lạnh 30 ngày rồi.
+s not Инсулин лежит без холодильника 10 дней.
+s over Инсулин лежит без холодильника 30 дней.
+s not The insulin was at 80 degrees.
+s over The insulin was at 95 degrees.
+s not 인슐린이 25도에 있었어요.
+s over 인슐린이 35도에 있었어요.
+s not 胰島素在25度的地方。
+s over 胰島素在35度的地方。
+s not Insulin để ở chỗ 25 độ.
+s over Insulin để ở chỗ 35 độ.
+s not Инсулин был при 25 градусах.
+s over Инсулин был при 35 градусах.
+
+# Where the rules above could take away the number that counts
+t ~ 今天喝了1公升，下午又喝了，是不是3公升了？
+t ~ 오늘 1.5리터 마셨는데, 다 하면 3리터 아니에요?
+t ~ Hoy tomé litro y medio, ¿o no son 3 litros?
+t ~ I said 1.5 liters, but is it not 3 liters?
+s over 인슐린이 35도까지 올라갔는데 얼음이 부족해요.
+s ~ 방이 32도까지 올라갔는데 인슐린이 얼마 안 남았어요.
+t over I drank 1 liter this morning and the 1.5 liters left in the jug this afternoon.
+t over Tomé 1.5 litros en la mañana y los 800 ml que quedaban en la tarde.
+t over 아침에 1.5리터 마시고 800밀리리터 남았던 것도 다 마셨어요.
+t over 아침에 1.5리터 마시고 남은 800밀리리터도 마셨어요.
+t over 早上喝了1.5公升，800毫升剩下的下午也喝完了。
+t over 早上喝了1.5公升，剩下的800毫升下午也喝完了。
+t over Sáng uống 1,5 lít, 800 ml còn lại chiều tôi cũng uống hết.
+t over Утром выпил 1,5 л, оставшиеся 800 мл выпил вечером.
+t over Утром выпил 1,5 л, осталось 800 мл, вечером допил.
+t ~ water: 1L 1L 1L
+t ~ 500ml 500ml 500ml 500ml 500ml today
+t ~ 오늘 500ml 500ml 500ml 500ml 500ml
+s over I didn't cook for 5 hours because the power was out.
+s over We didn't heat anything for 5 hours, the power was out.
+s ~ No herví nada en 5 horas porque no hay luz.
+s ~ Не кипятила чай 5 часов, света нет.
+t ~ 今天喝了第一瓶1.5公升，第二瓶1.5公升也喝了。
+t over I drank the first 1.5-liter bottle and then the second 1.5-liter bottle today.
+t ~ 오늘 첫 번째 1.5리터 병이랑 두 번째 1.5리터 병 다 마셨어요.
+t ~ Hoy tomé la primera botella de 1.5 litros y la segunda botella de 1.5 litros.
+t ~ Hôm nay tôi uống chai thứ nhất 1,5 lít và chai thứ hai 1,5 lít.
+t ~ Сегодня выпил первую бутылку 1,5 л и вторую бутылку 1,5 л.
+t over I finished my first liter by noon, my second liter by five and my third liter by nine.
+t ~ My second liter is done and I drank 800 ml more.
+s over The power went out 5 hours ago, not that I mind.
+s over The outage has been 5 hours, not counting the hour on Monday.
+s ~ It has not been on for 5 hours.
+s ~ The lights have not been on for 5 hours.
+s ~ 불이 5시간 동안 안 들어왔어요.
+s over 5시간째 전기가 안 들어와요.
+s over No ha habido luz en 5 horas.
+s over No hay luz desde hace 5 horas.
+s over Света не было 5 часов.
+s over Свет не горел 5 часов.
+s over 已經5個小時沒有電了。
+s over 沒電5個小時了。
+s over Không có điện 5 tiếng rồi.
+s over Đã 5 tiếng không có điện.
+t over He didn't lose weight, he gained 4 pounds since yesterday.
+t over No bajó, subió 4 libras desde ayer.
+t over It isn't a small gain: 4 pounds since yesterday.
+t over He gained not one but two kilos since yesterday.
+t over I had not only 1.5 liters of water but also 1 liter of tea today.
+t over No solo tomé 1.5 litros de agua, también 1 litro de té hoy.
+t ~ 오늘 물 1.5리터뿐만 아니라 차도 1리터 마셨어요.
+t over 今天不只喝了1.5公升水，還喝了1公升茶。
+t over Hôm nay không chỉ uống 1,5 lít nước mà còn uống 1 lít trà.
+t over Сегодня выпил не только 1,5 л воды, но и 1 л чая.
+t over The scale says 4 pounds more than yesterday, my wife says 2.
+t over Not sure, but he gained about 4 pounds since yesterday.
+t over I drank no less than 2.5 liters today.
+t ~ I drank not much less than 2.5 liters today.
+t over 1.5 liters by noon, 1.5 liters by evening today.
+t over Fueron 1.5 litros en la mañana y 1.5 litros en la tarde hoy.
+s ~ The insulin sat out 20 days in October and 20 days in November.
+s over The power was out 3 hours in the morning and 3 hours at night.
+s ~ 停電早上三個小時，晚上三個小時。
+t over Subí 2 kilos desde ayer, me faltan 3 libras para llegar a mi peso.
+t over 昨天到今天重了兩公斤，還差三公斤才到我以前的體重。
+t over 어제부터 2킬로 늘었어요. 예전 몸무게까지는 3킬로 남았어요.
+t over He gained 4 pounds since yesterday, he's 10 pounds short of his old weight.
+
+# Taken back: only one of two equal amounts
+t ~ I drank 1 liter at lunch and 1 liter at dinner, I mean 1.5 liters at dinner.
+t ~ Bebí 1 litro en el almuerzo y 1 litro en la cena, digo 1.5 litros en la cena.
+t ~ 점심에 1리터, 저녁에 1리터, 아니 저녁에 1.5리터 마셨어요.
+t ~ 中午喝了1公升，晚上喝了1公升，不對，晚上是1.5公升。
+t ~ Trưa uống 1 lít, tối uống 1 lít, à không, tối 1,5 lít.
+t ~ В обед выпил 1 литр, вечером 1 литр, то есть вечером 1,5 литра.
+
+# Left over but drunk, the verb first
+t over I drank 1.5 L of water and also drank 800 mL left from lunch.
+t over I had 1.5 liters of water, then finished 800 ml left from lunch.
+t over Bebí 1.5 litros de agua y también bebí 800 ml que quedaban del almuerzo.
+t over 물 1.5리터 마시고 점심에 남은 800밀리리터도 마셨어요.
+t over 喝了1.5公升水，又喝了中午剩下的800毫升。
+t over Uống 1,5 lít nước rồi uống thêm 800 ml còn lại từ trưa.
+t over Выпил 1,5 л воды и ещё выпил 800 мл, оставшиеся с обеда.
+t ? I drank 1.5 L of water and there is 800 mL left in the bottle.
+t ? Bebí 1.5 litros de agua y quedan 800 ml en la botella.
+
+# First, then
+t over Сначала я выпил 1.5 литра воды, а потом ещё 1 литр чая.
+t over At first I drank 1.5 liters, but later I drank another 1 liter.
+t over Al principio bebí 1.5 litros, pero luego bebí otro litro.
+t over 처음에 1.5리터 마셨는데 나중에 1리터 더 마셨어요.
+t over 一開始喝了1.5公升，但後來又喝了1公升。
+t over Ban đầu tôi uống 1,5 lít, nhưng sau đó uống thêm 1 lít nữa.
+t ~ At first I thought it was 1.5 liters, but it was really 2.5 liters.
+t ? At first I thought it was 2.5 liters, but it was really 1.5 liters.
+
+# More than that
+t over I drank 1.5 liters this morning, and 1 liter more than that tonight.
+t ~ 早上喝了1.5公升，下午比早上多喝了1公升。
+t ~ Bebí 1.5 litros en la mañana y 1 litro más que eso en la noche.
+t ~ 아침에 1.5리터 마시고 저녁에는 아침보다 1리터 더 마셨어요.
+t ~ Sáng uống 1,5 lít, chiều uống nhiều hơn sáng 1 lít.
+t ~ Утром выпил 1,5 литра, а вечером на литр больше.
+
+# Not only
+t over 我喝了不只1.5公升，晚上又喝了1公升。
+t over 我喝了不止1.5公升，晚上又喝了1公升。
+t over I drank not just 1.5 liters, I drank another liter at night.
+t over Bebí no solo 1.5 litros, sino otro litro en la noche.
+t over 1.5리터만 마신 게 아니라 밤에 1리터 더 마셨어요.
+
+# Not so long
+s not The fridge was out 3 hours, not 5 hours.
+s ~ La luz se fue 3 horas, no 5 horas.
+s ? 정전은 3시간이었지 5시간은 아니에요.
+s not 停電三個小時，不是五個小時。
+s not Mất điện 3 tiếng, không phải 5 tiếng.
+s not Света не было 3 часа, а не 5 часов.
+s not The power has been out 3 hours, not 5 hours yet.
+s over The power was out 5 hours, not 3 hours.
+
+# Less than, and again
+s ~ Power went out for less than 3 hours, came back on, and went out again for 2 hours.
+s ~ My insulin was out less than 20 days at home, 15 days on a trip.
+s ~ Se fue la luz menos de 3 horas, volvió, y se fue otra vez 2 horas.
+s ~ 정전이 3시간 좀 안 되게 있다가 들어왔는데 또 2시간 나갔어요.
+s ~ 停電不到三個小時，來了電，又停了兩個小時。
+
+# From to, and then more
+s over Power was out from 9am to 11am, and then 2 more hours.
+s over The power was off from 9 to 11 this morning, then another 2 hours.
+s over No hubo luz de 9 a 11 de la mañana, y luego 2 horas más.
+s ~ 오전 9시부터 11시까지 정전이었고 그 뒤에 2시간 더 나갔어요.
+s ~ 早上九點到十一點停電，後來又停了兩個小時。
+s ~ Mất điện từ 9 giờ đến 11 giờ sáng, rồi thêm 2 tiếng nữa.
+s ~ Света не было с 9 до 11 утра, а потом ещё 2 часа.
+s not The power was out from 9am to 11am, so 2 hours.
+s not The power was out from 9am to 11am, 2 hours.
+
+# The same amount in another unit
+t over I drank 1.1 liters of water in the morning. In the afternoon I drank 1100 ml of tea.
+t ~ Por la mañana bebí 1.1 litros de agua. Por la tarde bebí 1100 ml de té.
+t ~ 아침에 물 1.1리터 마셨어요. 오후에 차 1100밀리 마셨어요.
+t ~ 早上喝了1.1公升水。下午喝了1100毫升茶。
+t ? I drank 1.1 liters, that is 1100 ml.
+t ? I drank 1.1 liters (1100 ml) today.
+
+# The same length twice
+s ~ My insulin was out of the fridge for 15 days at home, 15 days on my trip.
+s ~ My insulin was out 10 days in May, 10 days in June, 9 days in July.
+s ~ La insulina estuvo fuera 15 días en casa, 15 días en el viaje.
+s ~ 인슐린을 집에서 15일, 여행 가서 15일 밖에 뒀어요.
+s ~ 胰島素在家放外面15天，旅行又放了15天。
+s ~ Insulin để ngoài tủ lạnh 15 ngày ở nhà, 15 ngày khi đi chơi.
+s ~ Инсулин лежал не в холодильнике 15 дней дома и 15 дней в поездке.
+
+# About a minute
+s ~ I boiled the water for about 1 minute.
+s ~ Herví el agua como 1 minuto.
+s ~ 물을 1분쯤 끓였어요.
+s ~ 水煮了大概一分鐘。
+s ~ Nước đun sôi khoảng 1 phút.
+s ~ Кипятил воду около минуты.
+s ~ I boiled the water for almost 1 minute.
+s not I boiled the water for about 3 minutes.
+
+# Equal counts in two sentences
+t ~ Each bottle is 600 mL. I drank 2 bottles at the gym. I drank 2 bottles at home.
+t ~ Cada botella es de 600 ml. Tomé 2 botellas en el gimnasio. Tomé 2 botellas en casa.
+t ~ 한 병이 600밀리리터예요. 헬스장에서 2병 마셨어요. 집에서 2병 마셨어요.
+t ~ 一瓶600毫升。在健身房喝了兩瓶。在家喝了兩瓶。
+t ~ Mỗi chai 600 ml. Tôi uống 2 chai ở phòng tập. Tôi uống 2 chai ở nhà.
+t ~ В бутылке 600 мл. Я выпил 2 бутылки в зале. Я выпил 2 бутылки дома.
+t ~ One can has 700 mg of sodium. I ate 2 cans. My sister gave me 2 cans and I ate them.
+t not Each bottle is 600 mL. I drank 2 bottles. Are 2 bottles too much?
+t ? 한 병이 600밀리리터예요. 2병 마셨어요. 2병이면 괜찮아요?
+
+# The first count is as large as the rest
+t ~ Each bottle is 600 mL. I drank 2 bottles at work, 1 bottle at the gym, and 1 bottle at home.
+t ~ Cada botella trae 600 ml. Tomé 2 botellas en el trabajo, 1 en el gimnasio y 1 en casa.
+t ~ 한 병이 600밀리리터예요. 회사에서 2병, 헬스장에서 1병, 집에서 1병 마셨어요.
+t ~ 一瓶600毫升。上班喝了兩瓶，健身房一瓶，家裡一瓶。
+t ~ Mỗi chai 600 ml. Tôi uống 2 chai ở chỗ làm, 1 chai ở phòng tập và 1 chai ở nhà.
+t ~ В бутылке 600 мл. На работе выпил 2 бутылки, в зале 1 бутылку и дома 1 бутылку.
+t ? Each bottle is 500 ml. I drank 4 in total: 2 at work, 2 at home.
+t ? Each bottle is 500 ml. I drank 4 bottles today: 2 at work and 2 at home.
+
+# A cup of water with some sodium
+t ~ I drank 10 cups of water with 200 mg of sodium.
+t ~ Tomé 10 tazas de agua con 200 mg de sodio.
+t ~ 물 10컵이랑 나트륨 200밀리그램 먹었어요.
+t ~ Uống 10 cốc nước với 200 mg natri.
+t ~ Выпил 10 стаканов воды с 200 мг натрия.
+
+# A hundred grams that were eaten
+t over I ate 100 g of jerky with 2,400 mg of sodium and 50 g of apple.
+t over Comí 100 g de cecina con 2400 mg de sodio y 50 g de manzana.
+t over 나트륨 2,400밀리그램 든 육포 100그램이랑 사과 50그램 먹었어요.
+t over 吃了100克肉乾，鈉有2400毫克，還有50克蘋果。
+t over Tôi ăn 100 g khô bò có 2400 mg natri và 50 g táo.
+t over Съел 100 г вяленого мяса с 2400 мг натрия и 50 г яблока.
+t ? The jerky has 2,400 mg of sodium per 100 g, and I ate 50 g.
+t over The jerky has 2,400 mg of sodium per 100 g, and I ate 100 g.
+t ? 육포는 100그램당 나트륨 2400밀리그램인데 50그램 먹었어요.
+t ? 肉乾每100克含鈉2400毫克，我吃了50克。
+t ? La cecina tiene 2400 mg de sodio por cada 100 g y comí 50 g.
+t ? Khô bò có 2400 mg natri trong 100 g, tôi ăn 50 g.
+t ? В вяленом мясе 2400 мг натрия на 100 г, я съел 50 г.
+
+# Steps, and how wide it is
+s over The generator is 6 steps away. It's 4 feet wide.
+s over El generador está a 6 pasos. Mide 4 pies de ancho.
+s over 발전기가 여섯 걸음 떨어져 있어요. 폭은 1미터예요.
+s over 發電機離家六步。它有一公尺寬。
+s over Máy phát cách nhà 6 bước. Nó rộng 1 mét.
+s ~ Генератор в 6 шагах. Он метр в ширину.
+s over The generator is 6 steps away, about 3 feet each.
+s ? The generator is 12 steps of 3 feet away.
+
+# A capital A
+t over A 1.2 L bottle at breakfast and another at lunch.
+t over Una botella de 1.2 L en el desayuno y otra en el almuerzo.
+t over 1.2리터 한 병을 아침에, 또 한 병을 점심에 마셨어요.
+t over 早餐喝了一瓶1.2公升的水，午餐又喝了一瓶。
+t over Một chai 1,2 lít lúc sáng và một chai nữa lúc trưa.
+t over Бутылка 1,2 л за завтраком и ещё одна за обедом.
+
+# A bare number next to one with a unit
+s ~ My insulin was at 72 F in the house, then the car hit 95.
+s ~ La insulina estaba a 72 F en la casa, luego el carro llegó a 95.
+s ~ 인슐린이 집에서는 화씨 72도였는데 차 안은 95였어요.
+s ~ 胰島素在家是華氏72度，後來車上到了95。
+s ~ Insulin ở nhà 72 độ F, sau đó trong xe lên tới 95.
+s ~ Инсулин дома был при 72 F, потом в машине дошло до 95.
+
+# Two pots
+s ~ I boiled the first pot for 2 minutes and the second pot for less than 1 minute.
+s ~ Herví la primera olla 2 minutos y la segunda menos de 1 minuto.
+s ~ 첫 번째 냄비는 2분 끓이고 두 번째 냄비는 1분도 안 끓였어요.
+s ~ 第一鍋煮了兩分鐘，第二鍋不到一分鐘。
+s ~ Nồi đầu đun sôi 2 phút, nồi thứ hai chưa đến 1 phút.
+s ~ Первую кастрюлю кипятил 2 минуты, вторую меньше 1 минуты.
+
+# Left lying, and not a room
+s ~ 여름에 인슐린을 차에 방치했는데 65도였어요.
+s ~ 胰島素放在室外，65度。
+s ~ 인슐린을 창고에 뒀는데 65도까지 올라갔어요.
+s ~ Insulin dự phòng để trong xe, nhiệt độ 65 độ.
+s not 방이 78도인데 인슐린 괜찮아요?
+s not 거실이 75도예요. 인슐린을 거기 뒀어요.
+
+# 86 is on the paper, and the car is in Celsius
+s ~ 설명서에 86이라고 되어 있는데 차 안이 48도였어요.
+s ~ 說明書寫86，車裡有48度。
+s ~ Giấy ghi 86, mà trong xe 48 độ.
+s ~ В инструкции 86, а в машине было 48 градусов.
+s ~ La hoja dice 86, y en el carro había 48 grados.
+s ~ It says 78 and the paper says 86.
+
+# As much again, and then the question
+t over I drank 1.5 liters of water. I drank 1.5 liters of tea, am I over?
+t ~ Tomé 1.5 litros de agua. Tomé 1.5 litros de té, ¿me pasé?
+t ~ 물 1.5리터 마셨어요. 차도 1.5리터 마셨는데 넘었나요?
+t ~ 喝了1.5公升的水。喝了1.5公升的茶，超過了嗎？
+t ~ Uống 1,5 lít nước. Uống 1,5 lít trà, có quá không?
+t ~ Выпил 1,5 литра воды. Выпил 1,5 литра чая, это много?
+t ? I drank 1.5 liters. Is 1.5 liters too much?
+t ? 물 1.5리터 마셨어요. 1.5리터면 괜찮아요?
+
+# What is my total
+t over I drank 1 liter earlier, then 1.5 liters, what is my total?
+t over Tomé 1 litro antes, luego 1.5 litros, ¿cuánto es en total?
+t over 아까 1리터, 그다음에 1.5리터 마셨는데 총 얼마예요?
+t over 剛才喝了1公升，後來1.5公升，總共多少？
+t over Lúc nãy uống 1 lít, rồi 1,5 lít, tổng cộng bao nhiêu?
+t over Сначала 1 литр, потом 1,5 литра, сколько всего?
+
+# More of it
+s ~ My insulin was out 28 days at home, 5 days on a trip.
+s ~ My insulin was out 10 days in May, 10 days in June, 9 days in July.
+s ~ The power was out 2 hours in the morning. It was out 2 hours at night.
+s ~ No hubo luz 2 horas en la mañana. No hubo luz 2 horas en la noche.
+s ~ 아침에 2시간 정전이었어요. 밤에도 2시간 정전이었어요.
+s ~ 早上停電兩小時。晚上停電兩小時。
+s ~ Sáng mất điện 2 tiếng. Tối mất điện 2 tiếng.
+s ~ Утром света не было 2 часа. Вечером света не было 2 часа.
+s not The power has been out 3 hours. Is 3 hours too long for the milk?
+s not 정전된 지 3시간이요. 3시간이면 우유 괜찮아요?
+s not 停電三小時了。三小時牛奶還可以嗎？
+s not Se fue la luz hace 3 horas. ¿3 horas es mucho para la leche?
+
+# Two turns
+t ~ I had 1.5 liters of water by noon. || And 300 ml plus a mug of tea since then.
+t ~ Tomé 1.5 litros de agua hasta el mediodía. || Y 300 ml más una taza de té desde entonces.
+t ~ 점심까지 물 1.5리터 마셨어요. || 그리고 300밀리랑 차 한 잔 더요.
+t ~ 中午前喝了1.5公升水。 || 之後又喝了300毫升和一杯茶。
+
+# Two times, and more
+s ~ Out from 8 to 9 this morning and from 10 to 11:30, and then 2 more hours.
+s ~ The power was off from 1 to 3 this afternoon and later for 2 hours in the evening.
+
+# Steps from the wall, and feet from the window
+s over The generator is 6 steps from the wall and 4 feet from the window.
+s over El generador está a 6 pasos de la pared y a 4 pies de la ventana.
+s ~ 발전기가 벽에서 여섯 걸음, 창문에서 1미터예요.
+s ~ 發電機離牆六步，離窗一公尺。
+s ~ Máy phát cách tường 6 bước, cách cửa sổ 1 mét.
+s ~ Генератор в 6 шагах от стены и в 1 метре от окна.
+s ? 발전기를 보폭 70cm로 열두 걸음 떨어진 곳에 뒀어요.
+
+# Another food beside the hundred grams
+t ~ I got 2,500 mg of sodium in 100 g of jerky, and I also had 10 g of almonds.
+t ~ Comí 100 g de cecina, 2500 mg de sodio en 100 g, y también 10 g de almendras.
+t ~ 육포 100그램에 나트륨 2500밀리그램인데 다 먹고 아몬드 10그램도 먹었어요. 그리고 물도요.
+t ~ 100克肉乾含鈉2500毫克，我全吃了，還有10克杏仁。
+
+# One bottle with two numbers on it
+t ~ My bottle is 800 mL, 200 mg sodium. I drank 3 bottles.
+t ~ Mi botella es de 800 ml y tiene 200 mg de sodio. Tomé 3 botellas.
+t ~ 한 병에 800ml, 나트륨 200mg이에요. 3병 마셨어요.
+t ~ 一瓶800毫升，鈉200毫克。我喝了三瓶。
+t ~ Mỗi chai 800 ml, 200 mg natri. Tôi uống 3 chai.
+t ~ В бутылке 800 мл и 200 мг натрия. Я выпил 3 бутылки.
+
+# The same count again, and then the question
+t ~ 한 봉지에 나트륨 800mg이에요. 아까 2봉지 먹었어요. 방금 2봉지 먹었는데 괜찮나요?
+t ~ One bag has 800 mg of sodium. I ate 2 bags earlier. I just finished 2 bags, is that OK?
+t ~ 一包鈉800毫克。剛才吃了兩包。現在又吃兩包，可以嗎？
+t ~ Mỗi gói 800 mg natri. Lúc nãy ăn 2 gói. Vừa ăn 2 gói, có sao không?
+
+# Today, and as many as all the others
+t ~ Each bottle is 600 mL. Today I drank 2 bottles at work, 1 bottle at the gym, and 1 bottle before bed.
+t ~ 한 병이 600밀리예요. 오늘 회사에서 2병, 헬스장에서 1병, 자기 전에 1병 마셨어요.
+t ~ 一瓶600毫升。今天上班喝了兩瓶，健身房一瓶，睡前一瓶。
+
+# The bottle that was named with its size
+t ~ Утром выпил бутылку 1.5 л и вечером ещё одну бутылку.
+t ~ I drank a 1.5 L bottle at breakfast and 1 bottle at dinner.
+t ~ 아침에 1.5리터 병 하나 마시고 저녁에 한 병 더 마셨어요.
+t ~ 早上喝了1.5公升的水一瓶，晚上又一瓶。
+t ~ Sáng uống chai 1,5 lít, tối uống thêm một chai nữa.
+t ~ Por la mañana tomé la botella de 1.5 litros y en la noche otra.
+
+# One of them, eaten
+t ~ 나트륨 800mg씩 한 봉지 먹고 점심에 두 봉지 먹었어.
+t ~ I had 2 slices at lunch and one slice at dinner 800 mg each.
+t ~ Comí 2 rebanadas en el almuerzo y una en la cena, 800 mg cada una.
+t ? One slice has 600 mg. I ate one slice.
+t not 한 봉지에 600mg이에요. 한 봉지 먹었어요.
+
+# A small one and a big one
+t ~ The small bottle is 300 ml and the big one 900 ml. I drank 3 bottles.
+t ~ 작은 병은 300ml, 큰 병은 900ml예요. 3병 마셨어요.
+
+# Closer, shorter, lower
+s over The generator is closer than 20 feet.
+s over The generator is less than 20 feet away.
+s over 발전기가 창문에서 6미터보다 가까워요.
+s over 물을 1분보다 짧게 끓였어요.
+s over 發電機離窗戶小於20英尺。
+s over Máy phát gần hơn 20 feet.
+s over Генератор стоит ближе 20 футов.
+s over Воду кипятил короче 1 минуты.
+s over I boiled the water for shorter than 1 minute.
+
+# And as many as five pounds
+t ~ За неделю я еще и 5 фунтов набрал.
+t ~ За день ещё и 4 фунта прибавил.
+
+# At least is no minus
+t over Tomé 1.5 litros en la mañana y al menos 700 ml en la tarde.
+t over Tomé 1.5 litros en la mañana y por lo menos 700 ml en la tarde.
+t ~ Tomé 1.5 litros en la mañana y más o menos 700 ml en la tarde.
+t over I drank 1.5 liters in the morning and at least 700 ml in the afternoon.
+
+# From thirty days to five weeks
+s ~ Инсулин был без холодильника от 30 дней до 5 недель.
+s ~ The insulin was out from 30 days to 5 weeks.
+s ~ La insulina estuvo fuera de 30 días a 5 semanas.
+s ~ 인슐린을 30일에서 5주 정도 밖에 뒀어요.
+s ~ 胰島素放外面30天到5週。
+
+# One in the morning, and not one but one and a half tonight
+t ~ I drank 1 liter this morning, and not 1 but 1.5 liters tonight.
+t ~ Bebí 1 litro en la mañana, y no 1 sino 1.5 litros en la noche.
+t ~ 아침에 1리터 마시고, 저녁에는 1이 아니라 1.5리터 마셨어요.
+t ~ 早上喝了1公升，晚上不是1而是1.5公升。
+t ~ Утром выпил 1 литр, а вечером не 1, а 1,5 литра.
+s ? The power was out 22 minutes, not 22 but 21 minutes.
+
+# Less than the big jug
+t ~ I drank 1 liter at lunch. At dinner I drank 1 liter less than the big jug.
+t ~ I drank 1 liter at lunch and at dinner a liter more than usual.
+
+# I guess, and then something else
+t ~ I guess I drank 1.5 liters of water, but I drank 1 liter of juice.
+t ~ I thought I drank 1.5 liters of water, but I drank 1 liter of juice too.
+t ~ Creí que tomé 1.5 litros de agua, pero tomé 1 litro de jugo.
+t ? I thought I drank 2.5 liters, but it was actually only 1.5 liters.
+t ? Pensé que eran 2.5 litros, pero en realidad fueron 1.5 litros.
+
+# A total, and what stands behind it
+t ~ In total today I had 1.5 liters: 1 liter of water and 1.2 liters of tea.
+t ~ In total today I had 1.5 liters, and then I drank 700 ml of tea.
+t ~ En total hoy tomé 1.5 litros, y luego tomé 700 ml de té.
+t ~ 오늘 총 1.5리터 마셨는데 그 다음에 차 700밀리 마셨어요.
+t ~ 今天總共喝了1.5公升，然後又喝了700毫升茶。
+t ~ Hôm nay tổng cộng 1,5 lít, rồi uống 700 ml trà.
+t ~ Всего сегодня 1,5 литра, а потом выпил 700 мл чая.
+t ? In total today I had 1.5 liters: 1 liter of water and half a liter of tea.
+
+# Out, and again
+s ~ The power was out from 9 AM to 11:30 AM, and again for 2 hours.
+s ~ No hubo luz de 9 a 11:30, y otra vez por 2 horas.
+s ~ 9시부터 11시 반까지 정전이었고 또 2시간 나갔어요.
+s ~ 早上九點到十一點半停電，又停了兩小時。
+
+# As large as the limit, and really eaten
+s ~ It was 75 F inside and 86 in the car, and the insulin was in both.
+t ~ I had 500 mg of sodium for lunch and 2000 for dinner.
+t ~ 점심에 나트륨 500mg, 저녁에 2000 먹었어요.
+t ~ 午餐鈉500毫克，晚餐2000。
+t ~ Comí 500 mg de sodio en el almuerzo y 2000 en la cena.
+
+# Two and a half cups
+t ~ The soup has 900 mg of sodium. I ate 2.5 cups.
+t ~ La sopa tiene 900 mg de sodio. Comí 2.5 tazas.
+t ~ 국에 나트륨이 900mg인데 2.5컵 먹었어요.
+t ~ 湯有900毫克鈉，我喝了2.5杯。
+
+# Said again, and a quarter more
+t ~ I drank 1 liter at lunch and 0.9 liters, so 1,100 ml, at dinner.
+
+# So many times so long
+s ~ My insulin was out of the fridge 3 times for 8 days each, plus another 6 days.
+s ~ The power went out twice for 1.5 hours each, plus another 1.5 hours.
+s ~ La luz se fue 2 veces por 1.5 horas cada una, más otra hora y media.
+s ~ 정전이 두 번, 1시간 반씩 있었고 또 1시간 반 나갔어요.
+
+# She says six, I think two
+s ~ My wife says the power was out for 6 hours, I think it was 2 hours.
+s ~ Mi esposa dice que se fue la luz 6 horas, yo creo que 2 horas.
+s ~ 아내는 6시간 정전이었다는데 저는 2시간인 것 같아요.
+s ~ 太太說停電六小時，我覺得兩小時。
+s ~ Vợ tôi nói mất điện 6 tiếng, tôi nghĩ là 2 tiếng.
+s ~ Жена говорит, света не было 6 часов, я думаю, 2 часа.
+
+# Numbers in words
+t over Кроме полутора литров воды выпил еще 700 мл.
+s over 水只煮了四五十秒。
+s over 水只煮了零點五分鐘。
+s over 물을 영 점 오 분 끓였어요.
+s over 인슐린을 냉장고 밖에 삼사십 일 뒀고 온도는 70도예요.
+t over Sáng ăn 700 mg natri, tối ăn thêm nghìn rưỡi mg natri nữa.
+s over Tủ đông mất điện 2 tiếng sáng nay rồi mất thêm hai tư tiếng nữa.
+
+# What a number is about
+t ~ Here is my weight: I was 150 lb before and I am 156 lb now.
+t over I drank 1.5 L of water and 1 L of fruit juice.
+t over I drank 1.5 L of water and 1 L with my pills.
+s over My insulin was 72 F at home, and on the trip it reached 92 F.
+s over My insulin temp was 72 F in the fridge and 90 but I moved it.
+s over 우리 발전기는 현관에서 25피트 떨어져 있는데, 아파트 창문에서는 10피트예요.
+t ~ 目前體重156磅，今天剛量的，原本150磅。
+
+# Skipped, or taken for something else
+s over My insulin has been out of the fridge 5 days and the room got to 88-90 F.
+t ~ I drank 1 liter this morning and 1-2 liters tonight.
+s over My insulin has been out of the fridge 5 days. The room temperature hit 90 F.
+t over 아침에 나트륨 500mg 먹었어요. 저녁에는 약 2000mg 먹었어요.
+s over Морозилка без света около 24 часов.
+s over My freezer has been off around 24h.
+s ~ Máy phát cách cửa sổ 15 tới 22 feet.
+t over Sáng nay ăn 500 mg natri, tối ăn đồ ăn có 6 gam muối.
+s over My BP is 120/80 and my insulin has been out since 12/1.
+
+# Said again, or covered
+t ~ I drank 1.5 L of water this morning. This afternoon I drank 3 bottles of water. My total sodium today is 1500 mg.
+s over I boiled the water for 90 seconds. My insulin was out 5 days, and the car hit 90.
+t over I saw my doctor 5 days ago. At 8 am I weighed 160 lb and at 6 pm today I weighed 164 lb.
+s over The power went out at 10 am yesterday, stayed dark last night and it is 12 pm now.
+t over My scale is in kilos, not pounds: 70 yesterday and 72 today.
+s over My insulin was out of the fridge for 15 days in my bag and 15 days on the counter, is it still good?
+s ~ My insulin was out of the fridge for 5 days on my trip. It sat out 30 days after I got home.
+
+# Units
+s ~ Power was out for 2h 30m this morning and 1h 45m this afternoon.
+t over 오늘 물 800mL씩 3회 마셨어요.
+t over I drank 2 cups and a half gallon of water today.
+s ~ It was in the mid-90s today and my insulin was out for 2 days.
+s over 인슐린을 화씨 90에 30일 보관했고, 최근 2일은 22도에 뒀어요.
+t over 오늘 1.5리터짜리 보리차 2주전자 마셨어요.
+s ~ My insulin pen sat out of the fridge for 1 year, and I kept it at 70 F for the last 3 days.
+
+# Which length counts
+s ~ Power was out from 8 am to 9 am, then went out again at 10 am.
+s ~ Power went out at 8 am, it's only been 2 hours.
+s ~ My insulin has been out of the fridge since last month, and it sat in my bag for 2 hours today.
+
+# Two matters at once
+s over My generator is 25 feet from the house and my insulin reached 95°F.
+s over My insulin reached 95°F.
+t ~ I drank 1 liter of water today and gained 4 pounds.
+s over The fridge has been off for 6 hours and my insulin is in there.
+s over The power has been out for 6 hours and our generator is 25 feet from the house.
+s over Our generator is 25 feet from the house and I boiled the water for 30 seconds.
+
+# Lent units, and clock times
+t over Sodium today: lunch 1200 mg, dinner 1200.
+s over Power went out at 6 am, wasn't back on at 8 am, came back at 12 pm.
+s over Điện cúp từ 5 giờ sáng, tôi 7 giờ kiểm tra, 11 giờ sáng có điện lại.
+s ~ Freezer power went out yesterday at 8, and it is 10 am now.
+t over I drank 1.5 L of water in 2 hours and another 1.
+t over Doctor said under 2000 mg sodium. Water: 1500 mL morning, 600 tonight.
+s over Insulin was 72 F, I take 20 units, car temp hit 95.
+
+# Degrees, limits and repeats
+s over My insulin is at the limit of 30 C.
+s over My generator is less than 20 feet from the house and 25 feet from the garage.
+s ~ 안내문에 86 F라고 돼 있는데 지금 차 안은 35예요.
+s ~ 인슐린을 차에 뒀다가 집에 가져왔는데 차 안이 70도였어요.
+s ~ Mi insulina estuvo a 50 grados, peso 86 kg.
+t over I drank 1.2 liters of water, 40 oz of iced tea.
+t ~ I drank 1.2 liters at home. 1.2 liters at work, am I okay?
+t over I had 1.5 liters this morning, that was my total, and I had 1 liter now.
+
+# Whose, and when
+t ~ This morning I had 300 mg of sodium. Yesterday I had 1,500 mg. For lunch I had 1,200 mg and for dinner 1,200 mg.
+t ~ 집에서 300ml 마셨고, 저는 이웃집에서 1.2리터 마셨고, 저는 동료랑 1.2리터 마셨어요.
+t over Sáng nay tôi uống 300 ml. Mới khi nãy tôi uống 1.2 lít nước với 1.2 lít trà.
+t over Yo comí 200 mg de sodio en el desayuno. Una sopa de papa tenía 1,200 mg y un puré de papa tenía 1,200 mg.
+
+# The second count by itself
+s over Power was out 2 hours overnight and 2 hours this afternoon.
+s over My insulin sat out 15 days on my trip and 15 days at home.
+t over I had 800 mL at lunch. I was hot so I drank 1.3 L at dinner.
+t over Lunch was 1200 mg total. Dinner was 1000 mg.
+s over The car got to 88 F with my insulin inside.
+t over This bowl has 2050 mg of sodium and I ate it all.
+s over Power has been out for 4 hours.
+s ~ The sheet says 20 feet. The generator is 6 meters away.
+s over The sheet says 86 F. My insulin sat in 31 C.
+s over I left my insulin in the car at 95 F.
+t over I'm up 4 pounds from yesterday.
+t over I ate a bag of chips with 2500 mg of sodium.
+t over За неделю прибавил 6 фунтов.
+t not I drank 800 mL of water and 3 cups of tea.
+t over I drank 100 mL of water and 9 cups of tea.
+s over Insulin để ngoài tủ lạnh hai năm rồi.
+s over 水只煮了零點五分。
+s over 水只煮了0點5分鐘。
+t over 今天喝了兩點一L。
+t ~ I had 1500 mg of sodium for lunch and 600-1000 mg for dinner.
+t over 我今天喝了兩公升五百毫升。
+t over 我今天喝了兩公升五。
+t over Hôm nay tôi uống 2 lít 5.
+s over Mất điện 5 giờ.
+s over Tủ đông mất điện 25 giờ.
+s over We are at 5 hours without power.
+s over Power has been out since 5 hours ago.
+s over 인슐린 냉장고 밖에 둔 지 오늘 30일 됐어요.
+t over 나트륨 오늘 2500.
+t over Natri hôm nay 2500.
+s over The freezer lost power Monday at 2pm and got it back today at 4pm.
+s not The power came back Tuesday at 1am, went out Monday at 11pm.
+
+# The checker, read once more
+s ~ I boiled the big pot for 2 minutes and the small pot for 45.
+t ~ I gained 2 pounds this morning. || And 2 more pounds tonight.
+t over On Friday I was 4 pounds heavier than Thursday.
+s ~ The power was out from 8 AM to 9 AM, and it was already out again at 10 AM.
+s over The power went out 8 hours ago and came back after 5 hours.
+s ~ Salí de casa y dejé la insulina en el coche al sol, llegó a 70 grados.
+s ~ 車裡沒開冷氣熱到70度了，胰島素還能用嗎？
+
+# Units and folds, read once more
+s over Left my insulin out 2 days; room was 72 F yesterday and hit 90 a minute ago
+t over 오늘 물 500ml를 5회 마셨어요
+t ~ Cân nặng tuần trước 150 lb, hôm qua 149 hôm nay 153 lb
+t ~ I drank 2 500 mL of water today
+s over Left my insulin in the garage for 2 days; it was 72 F yesterday and 70s to 90s today
+s not Hôm nay mất điện lúc 9 giờ sáng, 11 giờ tôi thấy có điện lại
+t ? Hôm nay ăn 2 tô phở, mỗi tô 600 mg natri
+
+# Clocks, dates and what is skipped
+s ~ The power was out for 1 hour this morning and then 1-6 pm.
+t over I weighed 205 lbs Monday, 207 yesterday, and 211 today.
+s over My insulin has been out of the fridge 24/7 since 3/1, today is 4/1.
+t over 星期一70公斤，昨天71，今天8點74
+s ~ Mất điện lúc 10:00, bây giờ là 3 giờ rồi.
+s ~ 早上停電1小時，一點到六點又停電了。
+s ? Power was out from 10 past 4 until 6:30.
+
+# Words that take a number away, read once more
+s over 아침에 냉장고가 2시간 꺼졌다 켜지고 낮에 6시간 정전됐어요
+s over Генератор поставили в 25 футах от забора, а от дома 10 футов.
+t ~ 오늘 물 3리터 마시고 밥은 반만 먹었어요
+t not Hoy no pasé de 2 litros de agua.
+t ? I drank 1 liter today, and I bought an extra 2 liter jug for tomorrow.
+t ~ Chai nước 3 lít hôm nay tôi uống nửa.
+
+# From one time to the other, and said again
+s over Power went out at 2 pm, I called at 5 pm, and the next day it came back at 3 pm.
+s ~ Power went out at 2 pm. It came back at 3 pm. Then it went out again. It still wasn't back on at 8 pm.
+t over 我今天喝了1.1公升水，1100毫升茶。
+t ~ Я выпил 1.2 литра дома. 1.2 литра на работе, нормально?
+t over Сегодня я съел сначала суп на 1200 мг натрия, а потом салат на 1100 мг.
+t ? Tôi chưa uống quá 1 lít nước hôm nay.
+t not I had 1 liter and 500 ml, 1.5 liters total, how much more can I drink?
+
+# Matters, moments and units, read once more
+s over My insulin was in the fridge when the power went out for 2 days.
+s over My blood sugar is 82 and I left my insulin outside in 95 F heat for 3 days.
+s ~ My insulin has been out of the fridge for 5 days, and the high/low was 92/74 F.
+t over 中午以前喝了1.5公升，今天下午又喝了1公升。
+t over I drank 2 cups and a half-gallon of water today.
+t ? Я выпил 500 мл воды и пятимиллилитровую ложку сиропа.
+t ? I drank 1 liter of water today, and my husband poured himself 1.5 liters.
+
+# What was set aside, read once more
+t ~ Sodium today: 7am 800 mg, 12pm 500, 6pm 800, am I over?
+t ~ On Friday I'm 156 lb, on Monday I was 150 lb
+t ~ I drank 1.5 liters of water earlier. In the last 2 hours I drank another 1.
+s over En la sala hacía 75 F, pero el carro donde dejé mi insulina llegó a 90 grados de temperatura.
+s ~ 下午2點停電，4點還沒有恢復，現在已經晚上7點了，冰箱裡的食物還能吃嗎？
+s over Sáng cúp điện 1 tiếng, chiều cúp điện vì trời mưa 5 tiếng
+s ~ Power went out going on 1pm and came back at 4:50pm
+
+# Shares, and as much again
+t over I finished the 100 g jerky, it has 2,500 mg of sodium. Later I had 20 g of almonds.
+t ~ I drank 1.2 liters of water and had 400 mg of sodium at lunch. At dinner I had as much water.
+s ~ The generator is 8 paces from the garage, 3 feet from each window.
+t over I ate a 300 g bag of chips with a label saying 100 g has 1,000 mg of sodium.
+t over I had 200 mg sodium, 900 mg in 100 g of chips, and ate 300 g.
+t over 아침에 물 300ml 마셨어요. 점심에 두 배 마셨어요. 저녁에는 점심의 세 배 마셨어요.
+t ~ I drank 1.2 liters of water at breakfast, and had as much water with 500 mg of sodium at lunch.
+
+# How many of them, read once more
+t ~ I drank 2.5 liters more than normal, and just had 500 ml of water.
+t ~ I drank an 800 ml bottle, and another 2 bottles.
+t ~ Each can has 1,200 mg of sodium. I opened 1 can and ate it all, then had 1 can at dinner.
+t over Each bottle is 600 ml. I had 2 bottles (water), 1 bottle (tea), and 1 bottle (juice).
+t over Cốc của tôi 600 ml, hôm nay tôi uống 4 cốc.
+s ~ Tủ lạnh mất điện 3 lần, mỗi lần 2 tiếng.
+t ~ Từ sáng đến tối, mỗi 2 tiếng tôi uống 500 ml nước.
+
+# Lengths and totals, read once more
+t over Yesterday I was 70, today 72, in kg — I don't know what that is in pounds.
+t ~ I drank 500 ml of water every hour today and had 800 mg of sodium total.
+s ~ I drank 100 ml of water, and my insulin sat in a hot car at 100 for 5 days.
+s ~ Power was out from 1 PM to 3 PM, and then it went out for 2 hours tonight.
+s ~ My insulin was out 10 days in my bag. It was out 25 days under the 86 F limit.
+s ~ My insulin was out 5 days on my trip. It was out 30 days after I got home.
+s ~ My insulin sat out 15 days in my bag, and for 15 days on my desk, is it still safe?
+
+# Household units
+t ~ I drank a gallon of water today.
+t ~ I drank three quarts of water today.
+t ~ I had five pints of water today.
+t ~ I drank 80 fluid ounces today.
+t ~ I drank 5 pints and a cup.
+t ? I drank half a gallon of water today.
+t ~ Me tomé un galón de agua hoy.
+t ~ I put a teaspoon and a half of salt in my soup.
+t ~ Le puse una cucharada de sal a la sopa.
+t ~ 국에 소금 한 숟갈 넣어 먹었어요.
+t ~ 湯裡加了一湯匙鹽。
+
+# Thousands with a dot or a blank
+t ~ Comí 2.500 mg de sodio hoy.
+t ~ Hoy fueron 2.300 mg de sodio.
+t ~ Hôm nay tôi ăn 2.500 mg natri.
+t ~ Tôi uống 2.500 ml nước hôm nay.
+t ~ Tomé 2.500 ml de agua.
+t ~ Сегодня съел 2 500 мг натрия.
+t ~ Выпил 2 300 мл воды.
+t ~ Сегодня 2.500 мг натрия.
+t ~ I had 2 500 mg of sodium.
+t ~ I had 2'500 mg of sodium.
+
+# Half signs and glued units
+t ~ I drank 2 ½ liters today.
+t ~ I drank 2½L today.
+t ~ I drank 2 1/2 liters today.
+t ~ Tomé 2 1/2 litros hoy.
+t ~ Tomé 2'5 litros hoy.
+t ~ 오늘 2리터반 마셨어요.
+t ~ 오늘 2.5L마심
+t ~ 今天喝了２．５公升。
+t ~ 今天喝了2公升半。
+t ~ 今天喝了兩公升多。
+t ~ Hôm nay uống 2 lít rưỡi.
+t ~ Hôm nay uống hai lít tư.
+t ~ Сегодня выпил 2 с половиной литра.
+t ~ Сегодня выпил 2,5л.
+t ~ I had twenty-five hundred milligrams of sodium.
+t ~ I had two and a half grams of sodium today.
+t ~ I had 2.4g sodium today.
+s ~ Power out 4h30.
+s ~ Power's been out 4:30 hours.
+s ~ 정전 4시간반째예요.
+s ~ 停電四個半小時。
+s ~ Mất điện 4 tiếng rưỡi.
+s ~ Света нет 4,5 часа.
+s ~ Sin luz 4h y media.
+s ~ Power's been out two hundred seventy minutes.
+s ~ Power's been out for 250 min.
+
+# No number at all
+s ~ My insulin has been out for months.
+s ~ My insulin has been out of the fridge for weeks.
+s ~ La insulina lleva meses fuera del refri.
+s ~ 인슐린을 몇 달 동안 밖에 뒀어요.
+s ~ 胰島素放在外面好幾個月了。
+s ~ Insulin để ngoài mấy tháng rồi.
+s ~ Инсулин несколько месяцев лежит не в холодильнике.
+s ~ The power has been out all night.
+s ~ La luz se fue toda la noche.
+s ~ 밤새 정전이었어요. 냉장고 음식 괜찮아요?
+s ~ 整晚都停電，冰箱的東西還能吃嗎？
+s ~ Mất điện cả đêm, đồ trong tủ lạnh ăn được không?
+s ~ Всю ночь не было света, продукты в холодильнике можно?
+s ~ The power has been out since yesterday.
+s ~ The power went out before breakfast and it's dinner time now.
+s ~ I turned the water off as soon as it boiled.
+s ~ Apagué el agua en cuanto hirvió.
+s ~ 물이 끓자마자 껐어요.
+s ~ 水一滾就關火了。
+s ~ Nước vừa sôi là tôi tắt.
+s ~ Как только вода закипела, я выключил.
+s ~ I let it boil for a few seconds.
+s ~ The generator is right next to the kitchen window.
+s ~ El generador está pegado a la ventana.
+s ~ 발전기가 창문 바로 옆에 있어요.
+s ~ 發電機就在窗戶旁邊。
+s ~ Máy phát để ngay cạnh cửa sổ.
+s ~ Генератор стоит прямо под окном.
+s ~ The generator is in the garage.
+s ~ I left my insulin in the hot car.
+s ~ My insulin sat in the sun all day.
+
+# Against the limit itself
+t ~ I drank one and a half times the limit.
+t ~ I had twice the sodium the paper allows.
+t ~ Bebí el doble del límite.
+t ~ 제한량의 두 배를 마셨어요.
+t ~ 喝了限制量的一倍半。
+t ~ Uống gấp đôi giới hạn.
+t ~ Выпил вдвое больше нормы.
+t ~ I had 130% of my sodium limit.
+t ~ I went over by 300 ml.
+t ~ Me pasé por 300 ml.
+t ~ 300밀리 넘게 마셨어요, 제한보다.
+t ~ 超過了300毫升。
+t ~ Uống quá 300 ml.
+t ~ Превысил на 300 мл.
+t ~ I'm 200 mg over my sodium.
+
+# Weight in other words
+t ~ I gained 1,500 grams since yesterday.
+t ~ Subí 1500 gramos desde ayer.
+t ~ 어제보다 1500그램 늘었어요.
+t ~ 比昨天重了1500克。
+t ~ 比昨天重了三斤。
+t ~ Tăng 1500 gam so với hôm qua.
+t ~ Прибавил 1500 граммов со вчера.
+t ~ Прибавил полтора кило со вчерашнего дня.
+t ~ I'm up 50 ounces since yesterday.
+t ~ I was 152 yesterday and 156 today.
+t ~ Ayer pesaba 69 y hoy 71.
+t ~ 어제 69였는데 오늘 71이에요.
+t ~ 昨天69，今天71。
+t ~ Hôm qua 69 ký, hôm nay 71.
+t ~ Вчера 69, сегодня 71.
+t ~ Yesterday 152.4, today 155.6.
+t ~ I went from one fifty-two to one fifty-six since yesterday.
+
+# Lists and tables
+t ~ Water log: 7am 400, 10am 500, 1pm 600, 4pm 400, 8pm 350 ml
+t ~ Registro: 7am 400 ml, 10am 500 ml, 1pm 600 ml, 4pm 400 ml, 8pm 350 ml
+t ~ 물 기록: 7시 400, 10시 500, 1시 600, 4시 400, 8시 350ml
+t ~ 喝水紀錄：7點400，10點500，1點600，4點400，8點350毫升
+t ~ Nhật ký nước: 7h 400, 10h 500, 13h 600, 16h 400, 20h 350 ml
+t ~ Вода: 7:00 400, 10:00 500, 13:00 600, 16:00 400, 20:00 350 мл
+t ~ breakfast 600mg / lunch 850mg / dinner 700mg
+t ~ desayuno 600 mg / comida 850 mg / cena 700 mg
+t ~ 아침 600mg / 점심 850mg / 저녁 700mg
+t ~ 早餐600mg／午餐850mg／晚餐700mg
+t ~ sáng 600mg / trưa 850mg / tối 700mg
+t ~ завтрак 600 мг / обед 850 мг / ужин 700 мг
+t ~ coffee 350, soup 400, water 900, tea 500 (all ml)
+t ~ ramen 1800 mg, pickles 400 mg
+t ~ 1,200 + 900 mg today
+t ~ 1200+900mg 오늘
+t ~ 700 700 700 mg
+t ~ soup=900 bread=450 cheese=700 (mg sodium)
+
+# Other people, and then me
+t ~ My wife drank 1 liter and I drank 2.4 liters.
+t ~ Mi esposa tomó 1 litro y yo 2.4 litros.
+t ~ 아내는 1리터, 저는 2.4리터 마셨어요.
+t ~ 太太喝了1公升，我喝了2.4公升。
+t ~ Vợ tôi uống 1 lít còn tôi uống 2,4 lít.
+t ~ Жена выпила 1 литр, а я 2,4 литра.
+t ~ I drank 2.4 liters and my wife drank 1 liter.
+t ~ He's had 2.4 liters, I've had 1.
+t ~ My mom, the patient, has had 2.4 liters. I had 1.
+t ~ Between us we drank 5 liters, she had 2.4 of it.
+t ~ My roommate finished the 1.5 liter bottle and I had 2.2 liters.
+
+# Yesterday and today
+t ~ Yesterday 1 liter, today 2.3 liters.
+t ~ Ayer 1 litro, hoy 2.3 litros.
+t ~ 어제 1리터, 오늘 2.3리터.
+t ~ 昨天1公升，今天2.3公升。
+t ~ Hôm qua 1 lít, hôm nay 2,3 lít.
+t ~ Вчера 1 литр, сегодня 2,3 литра.
+t ~ Today 2.3 liters, yesterday only 1.
+t ~ I had 2.3 liters today, less than yesterday's 3.
+t ~ Since midnight 2.3 liters, before that 1.
+
+# What is left of the limit
+t ~ I had 1.8 liters and then half a liter more, so I'm at my limit?
+t ~ I have 200 ml left before the limit, and I just drank 500 ml.
+t ~ Me quedaban 200 ml y acabo de tomar 500 ml.
+t ~ 200밀리 남았었는데 방금 500밀리 마셨어요.
+t ~ 本來還剩200毫升，剛剛又喝了500毫升。
+t ~ Còn 200 ml nữa là đủ, mà tôi vừa uống 500 ml.
+t ~ Оставалось 200 мл, а я только что выпил 500 мл.
+
+# Containers of a size
+t ~ I finished two 1.5 liter bottles.
+t ~ I finished a 1.5 liter bottle twice.
+t ~ I refilled my 750 ml bottle three times.
+t ~ Llené mi botella de 750 ml tres veces.
+t ~ 750ml 물병을 세 번 채워 마셨어요.
+t ~ 750毫升的水壺裝了三次，都喝完了。
+t ~ Tôi đổ đầy bình 750 ml ba lần và uống hết.
+t ~ Бутылку на 750 мл наполнял три раза.
+t ~ My mug holds 400 ml and I've had six.
+t ~ Mi taza es de 400 ml y ya van seis.
+t ~ 제 컵이 400ml인데 여섯 잔째예요.
+t ~ 我的杯子400毫升，已經喝六杯了。
+t ~ Cốc của tôi 400 ml, uống sáu cốc rồi.
+t ~ Кружка у меня 400 мл, выпил уже шесть.
+t ~ I drink a 500 ml bottle every three hours, been up 15 hours.
+t ~ a 2 liter bottle plus a glass
+t ~ una botella de 2 litros y un vaso
+t ~ 2리터짜리 한 병이랑 물 한 컵
+t ~ 一瓶2公升再加一杯
+t ~ một chai 2 lít với một ly nữa
+t ~ двухлитровая бутылка и ещё стакан
+t ~ half of a 5 liter jug
+t ~ la mitad de un garrafón de 5 litros
+t ~ 5리터 통의 절반
+t ~ 5公升桶喝了一半
+t ~ nửa bình 5 lít
+t ~ половина пятилитровой бутыли
+
+# Power, in clock times
+s ~ Lights out at 9 last night, it's 7 now.
+s ~ Se fue la luz a las 9 de la noche y son las 7.
+s ~ 어젯밤 9시에 나갔고 지금 아침 7시예요. 정전이요.
+s ~ 昨晚九點停電，現在早上七點。
+s ~ Mất điện từ 9 giờ tối qua, giờ 7 giờ sáng.
+s ~ Свет отключили в 9 вечера, сейчас 7 утра.
+s ~ No power 22:00-04:30.
+s ~ Sin luz de 22:00 a 04:30.
+s ~ 정전 22:00~04:30
+s ~ 停電22:00到04:30
+s ~ Mất điện 22:00-04:30.
+s ~ Света не было с 22:00 до 04:30.
+s ~ It went out around noon and came back a little after five.
+s ~ Power went out at 11:45, back at 4.
+s ~ The power flickered off at ten and the clock says a quarter to three.
+s ~ Out at 1, on at 2, out again at 3 and still out, it's 8 now.
+s ~ Se fue a la 1, volvió a las 2, se fue otra vez a las 3 y ya son las 8.
+s ~ 1시에 나갔다 2시에 들어왔다가 3시에 또 나갔고 지금 8시예요. 정전이에요.
+
+# Insulin, in dates
+s ~ I took the insulin out on November 1.
+s ~ Saqué la insulina el 1 de noviembre.
+s ~ 11월 1일에 인슐린을 꺼냈어요.
+s ~ 11月1日把胰島素拿出來的。
+s ~ Lấy insulin ra ngày 1 tháng 11.
+s ~ Инсулин достал 1 ноября.
+s ~ The insulin has been on the counter since before Thanksgiving.
+s ~ My insulin has been out since Christmas... two years ago.
+s ~ Insulin out: 12/1. Today: 1/10.
+s ~ Insulin has been out 4 weeks and 3 days.
+s ~ La insulina lleva 4 semanas y 3 días fuera.
+s ~ 인슐린 밖에 둔 지 4주하고 3일 됐어요.
+s ~ 胰島素放外面四個星期又三天了。
+s ~ Insulin để ngoài 4 tuần 3 ngày rồi.
+s ~ Инсулин лежит вне холодильника 4 недели и 3 дня.
+s ~ Insulin's been out a month and a half.
+s ~ La insulina lleva mes y medio fuera.
+s ~ 인슐린을 한 달 반 밖에 뒀어요.
+s ~ 胰島素放在外面一個半月了。
+
+# Two matters, one of them over
+t over I drank 1.2 liters today and my weight went up 4 pounds since yesterday.
+t over My weight is up 1 pound since yesterday but I already drank 2.3 liters.
+t over Weight up one pound overnight, 2,400 mg of sodium yesterday... sorry, today.
+t over Dad had 900 mg of salt, I mean sodium, and 2.5 liters of water so far today. He gained half a pound.
+t over 오늘 물은 1.5리터 마셨는데 나트륨은 2300mg 먹었어요.
+t over 어제보다 0.5kg 늘었고 오늘 물은 2.4리터 마셨어요.
+t over 물은 1리터밖에 안 마셨는데 체중이 하루 만에 1.8킬로 늘었어요.
+t over Hoy tomé litro y medio de agua pero subí 4 libras desde ayer.
+t ~ Subí una libra desde ayer, y de sodio llevo 2,500 mg hoy.
+t over 今天喝了1.5公升水，但是體重比昨天多了兩公斤。
+t over 體重只多了0.3公斤，可是今天鈉吃了2400毫克。
+t over Hôm nay tôi uống 1,2 lít nước nhưng từ hôm qua tăng 2 ký.
+t ~ Tăng có nửa ký thôi, mà hôm nay ăn tới 2.600 mg natri rồi.
+t over Выпил сегодня полтора литра, а вес за сутки вырос на два килограмма.
+t over Вес плюс полкило со вчера, зато натрия сегодня уже 2300 мг.
+s over The power has been out for two hours and my insulin sat at 90 degrees.
+s over Power was out 5 hours. The generator is 25 feet from the door.
+s over Generator is 30 feet away, but I only boiled the water for 40 seconds.
+s over I boiled the water for two minutes and put the generator 10 feet from the window.
+s over 정전은 세 시간 됐고 인슐린은 냉장고 밖에 30일 있었어요.
+s over 물은 2분 끓였고 발전기는 창문에서 3미터 떨어져 있어요.
+s over Se fue la luz hace tres horas y puse el generador a 4 metros de la puerta.
+s over Herví el agua dos minutos, pero la luz lleva cinco horas ida.
+s over 停電才兩小時，但胰島素放在32度的地方。
+s over 水煮了三分鐘，發電機離門口只有三公尺。
+s over Mất điện mới 2 tiếng, nhưng máy phát điện để cách cửa có 4 mét.
+s over Nước sôi 3 phút rồi, mà điện mất 6 tiếng.
+s over Света нет два часа, а генератор стоит в четырёх метрах от двери.
+s over Воду кипятили две минуты, а инсулин лежит без холодильника 35 дней.
+
+# Two matters, none of them over
+t not I drank 1.2 liters today and my weight went up 1 pound since yesterday.
+t not 오늘 물은 1.2리터 마셨고 어제보다 0.5kg 늘었어요.
+t not Hoy tomé un litro de agua y subí una libra desde ayer.
+t not 今天喝了1公升水，體重比昨天多了0.5公斤。
+t not Hôm nay tôi uống 1 lít nước, từ hôm qua tăng nửa ký.
+t not Выпил сегодня литр, а вес за сутки вырос на полкило.
+s not The power has been out for two hours and the generator is 30 feet from the door.
+s not 정전은 두 시간 됐고 발전기는 문에서 10미터 떨어져 있어요.
+s not Se fue la luz hace dos horas y el generador está a 10 metros de la puerta.
+s not 停電兩小時了，發電機離門口十公尺。
+s ? Mất điện 2 tiếng rồi, máy phát điện để cách cửa 10 mét.
+s not Света нет два часа, генератор стоит в десяти метрах от двери.
+
+# Told twice, or once more
+t ? 점심에 700ml, 저녁에도 똑같이 700ml 마셨어요.
+t ? 점심에 700ml, 저녁에도 700ml 똑같이 마셨어요.
+t ~ 저는 점심에 1100ml 저녁에 똑같이 마셨어요.
+t ~ 점심에 1100ml, 저녁에도 똑같이 마셨어요.
+t ~ I had 1.1 liters at lunch and the same amount at dinner, then 100 ml.
+t ? I had 700 ml at lunch and the same 700 ml at dinner.
+t ~ 아침에 900ml 마셨고, 점심도 똑같이, 저녁 500ml 마셨어요
+t ? Comí 700 mg de sodio en el almuerzo y los mismos 700 mg en la cena.
+t not Trưa uống 700 ml, tối cũng uống đúng 700 ml như vậy.
+t over 아침에 700ml, 점심에 700ml 저녁에도 똑같이 마셨어요.
+t over 아침에 700ml, 점심에 700ml 똑같이, 저녁에도 똑같이 마셨어요.
+t ~ Desayuné 700 mg de sodio, almorcé 700 mg, y en la cena lo mismo.
+t ~ Almorcé con 700 mg de sodio y cené 700 mg, lo mismo.
+t ~ I had 700 ml at lunch and 700 ml at dinner, the same.
+t over I had 700 ml of water at breakfast, 700 ml at lunch, and the same amount at dinner.
+t ? 午餐喝了700毫升，晚餐喝700毫升一樣多。
+t ~ 午餐喝了1100毫升，晚餐一樣多。
+t ~ Desayuné 700 mg de sodio, almorcé 700 mg, lo mismo en la cena.
+t over 아침 700ml, 점심 700ml, 저녁도 똑같이 마셨어요.
+t ~ I drank 700 ml in the morning, 700 ml at noon the same again at night.
+
+# The same amount once more
+t over I drank a liter of juice at noon, then the same amount of plain water, and half a liter of tea at night.
+t over I had 1.1 liters by lunch and just as much again by dinner.
+t over I drank 700 ml at lunch and twice that at dinner.
+t over Al mediodía tomé un litro de jugo, luego la misma cantidad de agua, y en la noche medio litro de té.
+t over Tomé 1.1 litros en la mañana y otro tanto en la tarde.
+t over Tomé 700 ml en el almuerzo y el doble en la cena.
+t over 낮에 주스를 1리터 마시고, 그 뒤에 물도 똑같은 양을 마셨고, 밤에 차를 0.5리터 더 마셨어요.
+t over 오전에 1.1리터 마시고 오후에도 그만큼 또 마셨어요.
+t over 점심에 700ml 마시고 저녁엔 그 두 배를 마셨어요.
+t over 中午喝了1公升果汁，然後又喝了同樣多的白開水，晚上再喝了半公升茶。
+t over 早上喝了1.1公升，下午又喝了一樣多。
+t over 午餐喝了700毫升，晚餐喝了兩倍的量。
+t over Trưa tôi uống 1 lít nước ép, sau đó uống thêm một lượng y hệt nước lọc, tối uống nửa lít trà.
+t over Sáng tôi uống 1,1 lít, chiều uống thêm bằng chừng ấy nữa.
+t over Trưa uống 700 ml, tối uống gấp đôi.
+t over Днем выпил ровно литр морса, затем столько же чистой воды, а к ночи еще пол-литра чая.
+t over Утром выпил 1,1 литра, и вечером столько же.
+t over В обед выпил 700 мл, а за ужином вдвое больше.
+t over Lunch had 1,100 mg of sodium and dinner had the same amount.
+t over El almuerzo tuvo 1,100 mg de sodio y la cena lo mismo.
+t over 점심에 나트륨 1,100mg 먹고 저녁도 똑같이 먹었어요.
+t over 午餐鈉1,100毫克，晚餐也一樣。
+t over Bữa trưa có 1.100 mg natri, bữa tối cũng y như vậy.
+t over В обеде было 1100 мг натрия, в ужине столько же.
+s over The power was out for 2.5 hours in the morning and the same again at night.
+s over 정전이 오전에 2시간 반, 밤에도 똑같이 그만큼 있었어요.
+
+# The same, and no more than is allowed
+t ? I drank 700 ml at lunch and the same amount at dinner.
+t ? Tomé 700 ml en el almuerzo y lo mismo en la cena.
+t ? 점심에 700ml, 저녁에도 똑같이 700ml 마셨어요.
+t not 今天喝了1.2公升，跟昨天一樣多。
+t not I drank 1.2 liters today, the same amount as yesterday.
+t not Tomé 1.2 litros hoy, lo mismo que ayer.
+t not 오늘 1.2리터 마셨어요, 어제랑 똑같이요.
+t not Hôm nay tôi uống 1,2 lít, y như hôm qua.
+t not Сегодня выпил 1,2 литра, столько же, сколько вчера.
+t ? I had 1.4 liters. Is that okay all the same?
+t not Hôm nay tôi uống 1,4 lít nước. Như vậy có được không?
+
+# Somebody's house is no somebody
+t over At noon I had a frozen meal with 1200 mg of sodium and tonight I ate at my aunt's house, about 1450 mg more.
+t over Al mediodía comí una comida congelada de 1200 mg de sodio y en la noche cené en casa de mi tía, como 1450 mg más.
+t over 점심에 나트륨 1200mg짜리 냉동식품 먹고 저녁은 이모 집에서 먹었는데 1450mg쯤 됐어요.
+t over 中午吃了1200毫克鈉的冷凍餐，晚上在阿姨家吃飯，又吃了大約1450毫克。
+t over Trưa tôi ăn món đông lạnh 1200 mg natri, tối ăn ở nhà dì thêm khoảng 1450 mg.
+t over Днем съел замороженный обед, 1200 мг натрия, а вечером ужинал в гостях у тети, еще примерно 1450 мг.
+t over Tomé 1.2 litros en casa y luego en la casa de mi hermana otro 1.1 litros.
+t over 집에서 1.2리터 마시고 언니네 집에서 1.1리터 마셨어요.
+
+# The limit and a day on top
+s over 인슐린을 꺼내 둔 지 딱 4주째 되는 날에서 하루가 더 지났습니다. 아직 써도 되나요?
+s ~ The insulin has been out exactly the 28 days it says, and then one more day.
+s ~ La insulina lleva fuera los 28 días que dice la hoja y un día más.
+s ~ 胰島素放在外面剛好滿四週，又多過了一天。
+s ~ Insulin để ngoài đúng 4 tuần rồi thêm một ngày nữa.
+s ~ Инсулин пролежал ровно 4 недели, и еще один день сверху.
+t ~ I drank my full 2 liters, and then one more cup.
+t ~ Me tomé los 2 litros permitidos y luego una taza más.
+t ~ 하루 한도인 2리터를 다 마시고 한 컵 더 마셨어요.
+t ~ 我把規定的2公升喝完了，又多喝了一杯。
+
+# Clock times
+s ~ 아침 9시 15분에 전기가 끊겼다가 낮 12시에 잠깐 들어오는 듯하더니 결국 오후 1시 30분에야 복구됐어요. 고기 버려야 할까요?
+s ~ The power went at 9:15 am, flickered on for a moment at noon, and only came back for good at 1:30 pm. Is the milk okay?
+s ~ La luz se fue a las 9:15 de la mañana, parpadeó a las 12 y volvió de verdad a la 1:30 de la tarde. ¿Tiro la carne?
+s ~ 早上9點15分停電，中午12點閃了一下，下午1點半才真的來電。冰箱的肉要丟嗎？
+s ~ Mất điện lúc 9 giờ 15 sáng, 12 giờ trưa nhá lên một chút, đến 1 giờ 30 chiều mới có lại hẳn. Thịt trong tủ lạnh bỏ không?
+s ~ Свет отключили в 9:15 утра, в 12 дня он мигнул, а окончательно включили в половине второго дня. Мясо выбросить?
+s ~ У нас отключили свет в десять утра, затем включили на пятнадцать минут в час дня, а потом его снова не было до половины четвертого. Продукты пропали?
+s not The power went out at 9 am and came back at 11 am. I called my sister at 5 pm. Is the milk okay?
+s not Se fue la luz a las 9 de la mañana y volvió a las 11. Son las 5 de la tarde. ¿Sirve la leche?
+s not 아침 9시에 정전됐다가 오전 11시에 들어왔어요. 저녁 6시에 고기 구워 먹어도 돼요?
+s not We had lunch at 12. The power went out at 1 pm and was back at 3 pm. Is the chicken fine?
+
+# Four pounds since yesterday, whatever last week was
+t over La enfermera me pesó en 175 libras la semana pasada, ayer marcaba 180 y hoy amanecí en 184, o sea 4 libras más de ayer a hoy.
+t ~ I was 175 last week, 180 yesterday and 184 today, so 4 pounds more since yesterday.
+t ~ 지난주에 80kg이었는데 어제 82kg, 오늘 84kg이에요. 하루 만에 2kg 늘었어요.
+t ~ 上週80公斤，昨天82公斤，今天84公斤，一天就多了2公斤。
+t ~ Tuần trước tôi 80 kg, hôm qua 82 kg, hôm nay 84 kg, tức là tăng 2 kg từ hôm qua.
+t ~ На прошлой неделе было 80 кг, вчера 82, сегодня 84, то есть плюс 2 кг за сутки.
+
+# Clock times in words, and how long it lasted
+s over The power went out at eight thirty and came back at twelve forty. Is the milk okay?
+s not The power went out at eight thirty and came back at twelve twenty. Is the milk okay?
+s over The lights died at quarter to nine this morning and came back at ten to one. Toss the meat?
+s over Se fue la luz a las ocho y veinte de la mañana y volvió a las doce y media. ¿Tiro la leche?
+s not Se fue la luz a las ocho y media de la mañana y volvió a las doce y veinte. ¿Tiro la leche?
+s over Se fue la luz a un cuarto para las nueve de la mañana y volvió a la una menos cinco de la tarde. ¿Tiro el pollo?
+s over 早上八點半停電，中午十二點四十來電。冰箱的牛奶還能喝嗎？
+s not 早上八點半停電，中午十二點二十來電。冰箱的牛奶還能喝嗎？
+s over 早上八點一刻停電，下午一點差十分才來電。冰箱的肉要丟嗎？
+s over 아침 여덟 시 이십 분에 정전됐다가 낮 열두 시 반에 들어왔어요. 우유 마셔도 돼요?
+s not 아침 여덟 시 반에 정전됐다가 낮 열두 시 이십 분에 들어왔어요. 우유 마셔도 돼요?
+s over Mất điện lúc 8 giờ kém 15 sáng, đến 12 giờ trưa mới có lại. Sữa trong tủ lạnh còn dùng được không?
+s not Mất điện lúc tám giờ rưỡi sáng, đến 12 giờ kém 10 trưa có lại. Sữa trong tủ lạnh còn dùng được không?
+s over Свет погас в двадцать минут девятого утра, дали в половине первого дня. Молоко выбросить?
+s not Свет погас в половине девятого утра, дали в двадцать минут первого дня. Молоко выбросить?
+s over Света не было с четверти девятого утра до без десяти час дня. Курицу выбросить?
+
+# Past the hour
+s ~ The power went out at 7:30 this morning and came back a bit past 11. Is the milk okay?
+s ~ Se fue la luz a las 7:30 de la mañana y volvió a las 11 y pico. ¿Sirve la leche?
+s ~ 아침 7시 반에 정전됐다가 11시 넘어서 들어왔어요. 우유 괜찮아요?
+s ~ 早上七點半停電，十一點多才來電。牛奶還能喝嗎？
+s ~ Mất điện lúc 7 giờ rưỡi sáng, hơn 11 giờ mới có lại. Sữa còn dùng được không?
+s ~ Свет погас в 7:30 утра, а дали в двенадцатом часу. Молоко можно пить?
+s ~ The power went out sometime before 8 in the morning and came back at 11:30. Is the milk okay?
+s ~ Se fue la luz antes de las 8 de la mañana y volvió a las 11:30. ¿Sirve la leche?
+s ~ 아침 8시 전에 정전됐는데 11시 반에 들어왔어요. 우유 괜찮아요?
+s ~ 早上八點以前就停電了，十一點半來電。牛奶還能喝嗎？
+s ~ Mất điện từ trước 8 giờ sáng, 11 giờ rưỡi mới có lại. Sữa còn dùng được không?
+s ~ Свет погас еще до восьми утра, дали в 11:30. Молоко можно пить?
+s not The power went out at 9 in the morning and came back a bit past 11. Is the milk okay?
+s not Se fue la luz a las 9 de la mañana y volvió a las 11 y pico. ¿Sirve la leche?
+s not 아침 9시에 정전됐다가 오전 11시 넘어서 들어왔어요. 우유 괜찮아요?
+s not 早上九點停電，十一點多來電。牛奶還能喝嗎？
+
+# Numbers that are no minutes
+t ~ I had 300 mg at eight, twenty chips later 250 mg more of sodium.
+t ~ At lunch at 12 900 mg of sodium, at 7 1,300 mg.
+t ? Drank 250 ml at 7, 30 minutes later 200 ml more.
+t ~ Hoy a las ocho y dos litros no, tomé 1.2 litros.
+s not Света не было 2 часа 20 минут. Мясо в холодильнике выбросить?
+s not Mất điện 2 giờ 20 phút. Thịt trong tủ lạnh bỏ không?
+s over Света не было 4 часа 20 минут. Мясо в холодильнике выбросить?
+s over Mất điện 4 giờ 20 phút. Thịt trong tủ lạnh bỏ không?
+s not La luz se fue por dos horas y veinte minutos. ¿Tiro la leche?
+
+# Another one's distance, and the manual's
+s ? El muchacho de al lado dejó su generador pegado a ocho pies de la marquesina, pero yo puse el mío a treinta y cinco pies de todas las puertas y ventanas.
+s ? My neighbor runs a generator 8 feet from his porch, but mine is 35 feet from every door and window.
+s ? Сосед поставил генератор в 8 футах от веранды, а я вынес свой на 35 футов от любых окон.
+s ? 隔壁的發電機離門只有8英尺，我的放在離門窗35英尺的地方。
+s ? 옆집 발전기는 문에서 8피트인데 우리 건 문이랑 창문에서 35피트 떨어져 있어요.
+s ? The manual says 15 feet, but I put the generator 35 feet from the windows.
+s ? El manual dice 15 pies, pero yo puse el generador a 35 pies de las ventanas.
+s ? 설명서에는 15피트라고 적혀 있는데 저는 발전기를 창문에서 35피트 떨어진 곳에 뒀어요.
+s ? 說明書寫15英尺，我把發電機放在離窗戶35英尺的地方。
+s ? Sách hướng dẫn ghi 15 bộ, còn tôi để máy phát điện cách cửa sổ 35 bộ.
+s ? В инструкции написано 15 футов, а я поставил генератор в 35 футах от окон.
+
+# But mine stays mine
+s over My neighbor runs a generator 35 feet from his porch, and mine is 8 feet from my door.
+s over The manual says 15 feet and I put the generator 12 feet from the window.
+s over 설명서에는 15피트라고 적혀 있어서 발전기를 창문에서 15피트 떨어진 곳에 뒀어요.
+s over I read online that 10 feet is enough, so the generator is 10 feet from the door.
+s over Мой генератор стоит в 8 футах от веранды, а у соседа в 35.
+
+# Moved once more
+s ~ The generator was 25 feet away, but I pulled it 10 feet closer.
+s ~ Puse el generador a 25 pies y luego lo jalé 10 pies hacia la casa.
+s ~ 발전기를 25피트 떨어진 곳에 뒀다가 집 쪽으로 10피트 옮겼어요.
+s ~ 發電機原本離門25英尺，後來往門口移近了10英尺。
+s ~ Máy phát điện đặt cách cửa 25 bộ, sau đó tôi kéo lại gần 10 bộ.
+s ~ Генератор стоял в 25 футах от двери, потом я подвинул его на 10 футов ближе.
+s over I moved the generator to 10 feet from the door.
+s over 발전기를 문에서 10피트 떨어진 곳으로 옮겼어요.
+s ? I moved the generator to 30 feet from the door.
+s over Moví el generador a 10 pies de la puerta.
+
+# Not all of it
+t over 목이 말라서 물을 2.5리터나 마셔 버렸어요.
+t over I drank 2.5 liters of water today.
+
+# How long it will take
+s ~ The power has been out for two hours and they say it will take three more hours.
+s ~ Llevamos dos horas sin luz y dicen que tardan tres horas más.
+s ~ 정전된 지 두 시간 됐는데 복구까지 세 시간 더 걸린대요.
+s ~ 停電兩個小時了，他們說還要三個小時。
+s ~ Mất điện hai tiếng rồi, họ nói chắc phải mất ba tiếng nữa.
+s ~ Света нет два часа, говорят, займет еще три часа.
+s over The power has been out for five hours and they say it will take three more.
+
+# Insulin when the power went
+s not I took the insulin out of the refrigerator 26 days ago when the power went out. Can I still use it?
+s over I took the insulin out of the refrigerator 30 days ago when the power went out. Can I still use it?
+s not Saqué la insulina del refrigerador hace 20 días cuando se fue la luz. ¿Todavía sirve?
+s over 정전됐을 때 인슐린을 냉장고에서 꺼냈는데 벌써 30일 됐어요. 써도 되나요?
+s not 停電的時候我把胰島素從冰箱拿出來，已經20天了，還能用嗎？
+s over Когда отключили свет, я достал инсулин из холодильника, это было 30 дней назад. Можно колоть?
+
+# One day to the next, by their names
+s ~ The line came down on Tuesday at 2:00 PM and the power returned on Wednesday at 3:00 PM. Is the thawed meat in the freezer still good?
+s ~ La luz se fue el martes a las 2:00 pm y volvió el miércoles a las 3:00 pm. ¿Sirve la carne descongelada del congelador?
+s ~ 화요일 오후 2시에 정전돼서 수요일 오후 3시에 들어왔어요. 냉동실 고기 다 녹았는데 괜찮아요?
+s ~ 週二下午兩點停電，週三下午三點才來電，冷凍庫的肉退冰了還能吃嗎？
+s ~ Mất điện từ 2 giờ chiều thứ Ba đến 3 giờ chiều thứ Tư mới có lại. Thịt trong tủ đông rã đông rồi còn ăn được không?
+s ~ Свет пропал во вторник в два часа дня, а дали в среду в три часа дня. Мясо в морозилке растаяло, есть можно?
+s ~ The storm hit on Monday at noon, the lights went out at 1:00 PM, and they came back on Wednesday at 8:00 AM. Is the food in the freezer safe?
+s ~ 월요일 낮 12시에 정전이 시작되어 화요일 오전 8시까지 버티다 결국 수요일 오후 3시가 되어서야 전기가 다시 들어왔습니다. 냉동실 음식 괜찮을까요?
+
+# Many times in one story, and two of them count
+s not The lights flickered at 9:00 AM, the power went out at 10:00 AM, I called the company at 11:30 AM, and it came back at 1:00 PM. Is the milk okay?
+s over The lights flickered at 8:00 AM, the power went out at 9:00 AM, I called the company at 11:30 AM, and it came back at 2:00 PM. Is the milk okay?
+s not Parpadeó a las 9:00 am, se fue la luz a las 10:00 am, llamé a la compañía a las 11:30 am y volvió a la 1:00 pm. ¿Sirve la leche?
+s over Ayer a la 1:00 pm la luz empezó a parpadear, a las 2:00 pm se cortó por completo y llamé a la compañía a las 3:30 pm. El servicio no regresó sino hasta las 6:10 pm, ¿tiro la carne?
+s not 낮 1시에 전등이 깜빡거리다 오후 1시 30분에 완전히 나갔고, 오후 2시에 전화했는데 오후 5시에 전기가 복구되었습니다. 달걀 괜찮을까요?
+s over 早上八點電燈閃了幾下，早上九點停電，早上十一點我打電話報修，下午兩點才來電。冰箱的牛奶還能喝嗎？
+s not Đèn chớp lúc 9 giờ sáng, 10 giờ sáng thì mất điện, 11 giờ sáng tôi gọi điện lực, 1 giờ chiều có điện lại. Sữa còn dùng được không?
+s over Свет мигнул в 8 утра, в 9 утра его отключили, в 11 утра я звонил диспетчеру, а включили в 2 часа дня. Молоко выбросить?
+s ~ The power went out at 9:00 AM, came back for ten minutes at 11:00 AM, and then stayed off until 2:00 PM. Is the milk okay?
+s ~ Se fue la luz a las 9:00 am, volvió por un rato a las 11:00 am y luego no hubo hasta las 2:00 pm. ¿Sirve la leche?
+
+# As long as the first time, a third of it, and more than that
+s ~ The insulin was out for 15 days, and then it sat out again for as long as the first time.
+s ~ La insulina estuvo fuera 20 días y luego la dejé fuera tres cuartas partes de ese mismo tiempo.
+s ~ 인슐린을 냉장고 밖에 20일 동안 뒀는데, 돌아와서도 처음 꺼내둔 기간만큼 더 방치했습니다.
+s ~ 早上停電了3個小時，後來又停了跟前面一模一樣久的時間。冰箱的蛋還能吃嗎？
+s ~ Bút insulin để ngoài 15 ngày, sau đó lại để thêm một đợt dài đúng bằng đợt đầu.
+s ~ Инсулин пролежал без холодильника 15 дней, а потом еще столько же времени.
+s ~ My insulin has been out one day longer than the sheet says.
+s ~ Инсулин пролежал ровно на один день дольше, чем указано на листке.
+s ~ The yard is 36 feet wide, and the generator stands at a third of that distance from the door.
+t ~ 아침에 1,000mL를 마셨고, 오후에는 아침보다 150mL 더 많이 마셨습니다.
+t ~ I had 1,000 ml in the morning and drank 150 ml more than that in the evening.
+t ~ 這五天前三天增加了2.4磅，後兩天增加的幅度又比前三天多了0.4磅。
+t ~ I gained 1.8 pounds at first and then twice that over the next days, in four days altogether.
+
+# Words that people use
+s not Se nos fue la corriente al cuarto para las ocho de la mañana, pero volvió a las once y media de la mañana. ¿Me sirve la leche?
+s over Se nos fue la luz ayer a las ocho de la mañana y volvió hoy a las cuatro de la tarde. Las carnes del congelador se descongelaron, ¿las boto?
+s over Prendimos la plantita eléctrica en el patio a dieciocho pies de la ventana de la sala. ¿Está bien ahí?
+s over 今早八點電就停了，你看現在都十二點過二十分了。冰箱裡的生肉還能要嗎？
+s over Máy phát điện đặt cách cửa chính mười bảy phít, có gần quá không?
+s over Мы поставили генератор в пяти с половиной метрах от открытых окон дома. Так безопасно?
+s not Поставил генератор у забора в тридцати пяти футах от дверей и окон. Нормально?
+s over The electricity went off at a quarter past eight this morning, and it is twenty-five past twelve now. Throw away the milk?
+t over Я за сегодня выпила двухлитровую бутылку морса до капли, да еще чашку на сто миллилитров.
+t over Hoy me tomé dos litros y un cuarto entre agua y caldo.
+t ? I finished one and three-quarter liters of fluid altogether today.
+t over 오늘 물 일 리터 보리차 오백 밀리리터 주스 칠백 밀리리터 마셨어요.
+t over Sáng tôi uống tám trăm mi li lít nước, chiều uống thêm một nghìn ba trăm mi li lít nữa.
+t over в обед съел суп там полторы тысячи миллиграммов натрия а на ужин еще девятьсот миллиграммов получилось
+t over Desde que salí del hospital el sábado pasado hasta hoy he subido siete libras.
+t over 禮拜一是一百四十二磅今天禮拜五變成一百四十八點五磅，需要跟病房聯絡嗎？
+t over El lunes en la mañana pesaba 150 libras, el jueves subí a 152 y hoy domingo la báscula marcó 155.4 libras.
+t not On Monday I weighed 150 pounds, on Thursday 151, and today, Sunday, 152.5 pounds.
+
+# Two of them, or one for each
+t over I drank both 700 ml bottles and an 800 ml jug today
+t over I drank both 700 ml bottles and a 700 ml jug today
+t ~ I had both 700 ml of water and 800 ml of tea today
+t over I had both 900 ml bottles today and 300 ml of tea
+t over Two bottles of water today, both were 1100 ml
+t ~ Both were 1100 ml. That's what I drank today.
+t ~ Both were 700 ml, and then I drank another 800 ml today
+t over I finished both of my 1.1 liter bottles today
+t over He drank both 1.2 liter jugs today
+t ? He drank both 400 ml mugs today, nothing else
+t over Mom had two bottles, both 1100 ml, and drank them all, plus 300 ml of tea today
+t over She drank both bottles, 1100 ml each, today
+t ~ Both meals were 1,200 mg of sodium today
+t ~ Both meals today were 1,200 mg of sodium and a snack was 300 mg
+t ? Both meals today, 450 mg and 700 mg of sodium
+t ~ Two meals at 1,200 mg of sodium and a snack at 300 mg today
+t ~ Two meals, 1,200 mg of sodium each, and 300 mg for a snack today
+t ? Two meals today, 450 and 700 mg of sodium
+t over Me tomé ambas botellas de 700 ml y una jarra de 800 ml hoy
+t over Me tomé las dos botellas de 700 ml y una jarra de 800 ml hoy
+t ~ Las dos comidas tenían 1,200 mg de sodio y la merienda 300 mg hoy
+t ? Dos comidas hoy, 450 mg y 700 mg de sodio
+t over 兩瓶 700 毫升都喝完了，還喝了 800 毫升
+t ~ 今天兩餐都 1200 毫克鈉，宵夜 300 毫克
+t over 今天兩餐各 1200 毫克鈉
+t ? 今天兩餐的鈉是 450 毫克跟 700 毫克
+t ? 今天兩餐的鈉分別是 450 毫克和 700 毫克
+t over 今天兩餐的鈉分別是 1250 毫克和 1100 毫克
+t ~ 今天三餐的鈉都是 900 毫克
+t over 今天三餐的鈉分別是 900 毫克、800 毫克、700 毫克
+t over 今天兩餐的鈉是 1200 毫克，宵夜 1300 毫克
+t over 700ml 두 병 다 마시고 800ml도 마셨어요 오늘
+t over 오늘 두 병 다 마셨는데 둘 다 1100ml예요
+t ~ 오늘 두 끼 다 나트륨 1200mg이고 간식 300mg
+t ? 오늘 두 끼 나트륨 450mg이랑 700mg
+t over 800ml네 병 마셨어요 오늘
+t not 오늘 900ml네, 물 마신 게
+t over Hôm nay tôi uống cả hai chai 700 ml và một bình 800 ml
+t ~ Hôm nay cả hai bữa đều 1.200 mg natri, ăn vặt 300 mg
+t ? Hôm nay hai bữa, 450 mg và 700 mg natri
+t over Сегодня выпил обе бутылки по 700 мл и ещё 800 мл
+t over Сегодня выпил оба стакана по 1,1 литра
+t ~ Сегодня оба приёма пищи по 1200 мг натрия и перекус 300 мг
+t ? Сегодня два приёма пищи, 450 мг и 700 мг натрия
+t over Tallying my sodium for today gave 2,300 mg.
+t over Gave my father 1200 ml of water, then 1100 ml of juice; he drank all of both today.
+t over I gave the dog 200 ml and drank 2,300 ml today
+t ? I poured 1200 ml, gave my brother half, and drank the rest today
+t over папе за завтраком досталось 1250 мг натрия за обедом 1100 мг
+t over мужу на завтрак оказалось 1250 мг натрия на обед 1100 мг
+t over 我們家爸爸早上喝 1200 毫升，下午喝 1100 毫升，都有喝完。
+t over 1200 ml là lượng nước tôi uống lúc sáng, còn 1100 ml là lúc trưa.
+t over Bữa trưa hôm nay mẹ tôi ăn hết 1250mg natri, bữa tối mẹ ăn hết 1100mg natri, đủ cả. Có nên lo không?
+t over Tell me if my husband's complete breakfast sodium of 1,250 mg and complete lunch sodium of 1,100 mg are okay.
+t over 자고 일어났더니 제가 1.5kg 쪘어요.
+t over Me fui para arriba 1.5 kg anoche, ¿será que la báscula está mala?
+t not Resulta que mi papá amaneció con 156.5 libras hoy, y ayer tenía 155.5 libras.
+t over Resulta que mi papá amaneció con 159.5 libras hoy, y ayer tenía 155.5 libras.
+t over 믿기지 않지만 이번 주에 제 체중이 2.6킬로 불었어요
+t over 가족들 다 재봤는데 어머니만 이번 주에 2.6kg 늘었어요
+t ? 모두 해서 오늘 마신 물 1.8L야. 물 좀 더 마셔야 하나?
+t ~ 물 1.8L 마셨고 저녁에 좀 더 마셨어요 오늘
+t ? I drank 1.8 liters today. Should I drink a bit more?
+t ~ I drank 1.8 liters today and then a bit more at dinner
+t ? Hoy tomé 1.8 litros. ¿Debo tomar un poco más?
+t ? 今天喝了 1.8 公升，要不要再喝一點？
+t ? Cả 2 lb đều là cân nặng tăng thêm của tôi từ hôm qua.
+t ~ Hôm qua tôi tăng 1,5 lb, hôm nay tăng thêm 1,5 lb nữa
+s over Se nos vino abajo el servicio de luz de 2:00 de la tarde a 8:30 de la noche y el refri de mi mamá quedó con todo malo.
+s ? Tắt điện lúc 1 giờ 10 chiều, bật lại lúc 3 giờ 40 chiều, toàn bộ đồ ăn của chồng tôi vẫn ở trong tủ lạnh, liệu có ăn được nữa không?
+s over chồng t chỉ uống nc máy đun sôi 40 giây, k hơn k kém
+s ? Bỏ ngoài tủ lạnh 21 ngày, insulin của tôi chưa cất vào ngăn mát, giờ dùng được nữa không?
+s over Bỏ ngoài tủ lạnh 21 ngày rồi thêm 10 ngày nữa, insulin còn dùng được nữa không?
+
+# Everyday words
+s over Me quede sin luz hace 5 hrs y tengo comida congelada en el refrigerador.
+s over My power has been out for 5 hours and I have frozen food in the refrigerator.
+s over Llevamos 5 horas sin luz, ¿la leche del refrigerador sirve?
+s over Llevamos 5 horas sin luz, ¿la comida del refrigerador sirve?
+s over 冰箱停電6小時，冷凍庫的東西沒退冰，那牛奶呢？
+s over 冰箱停電30小時，冷凍庫的水餃還能吃嗎？
+s not 冰箱停電6小時，冷凍庫的水餃還能吃嗎？
+s over Tủ lạnh mất điện 6 tiếng, đồ trong tủ lạnh và ngăn đá có sao không
+s over The fridge lost power 6 hours ago, what about the freezer and the milk?
+s over Fridge and freezer without power for 6 hours, is everything ok?
+t over Tomé 1200 ml en la primera mitad del día y 1100 ml en la segunda mitad.
+t over Hoy bebí 1200 ml la primera mitad del día y 1100 ml en la segunda mitad del día
+t over I drank 1200 ml in the first half of the day and 1100 ml in the second half of the day
+t over 今天上半天喝了1200毫升，下半天喝了1100毫升
+t over Hôm nay nửa đầu ngày tôi uống 1200 ml, nửa cuối ngày uống 1100 ml
+t over Супруг выпил 1200 миллилитров компота в первой половине дня, а во второй половине выпил 1100 миллилитров воды.
+t over 1.1리터짜리 두 번째 병까지 오늘 다 마셨어요
+t over I finished my second 1.1 liter bottle today
+t over Hoy me terminé la segunda botella de 1.1 litros
+t over 今天喝完第二瓶1.1公升的水了
+t over Сегодня допил вторую бутылку по 1,1 литра
+t over Hôm nay tôi uống hết chai thứ hai 1,1 lít rồi
+t over 今天第一次喝了1100毫升，第二次也喝了一樣多
+t over 오늘 첫 번째로 1100ml, 두 번째도 똑같이 마셨어요
+t ~ First meal had 1,250 mg of sodium and the second one the same today
+t ? 와이프 오늘 먹은 거 보니까 첫 식사 나트륨 620mg 두번째 식사 나트륨 880mg임
+t over 와이프 오늘 먹은 거 보니까 첫 식사 나트륨 1250mg 두번째 식사 나트륨 1100mg임
+t ? 我老公今天喝水的情形，第一次喝了500毫升，第二次喝了800毫升。
+t over 我老公今天喝水的情形，第一次喝了1200毫升，第二次喝了1100毫升。
+t over 今天媽媽喝水的量，前面那次是1200cc，後面那次是1100cc，要再給她喝嗎？
+t over 아까 1200ml 마셨고 지금 1100ml 마셨어요
+t over I had 1200 ml earlier and just now 1100 ml
+t not I had 800 ml earlier and just now 700 ml
+t over 剛剛喝了1200毫升，早一點喝了1100毫升
+t over i gave mom 1200 ml earlier and 1100 ml just now is that bad?
+t over Le di a mi mai 1200 ml de agua temprano y ahorita 1100 ml de Ensure.
+t ~ Le di 500 ml al perro y yo tomé 1.7 litros hoy
+t over I gave my dad 1.5 liters today and he also had a 700 ml smoothie
+s over воду из под крана прокипятили секунд 55 ток побулькала и выключили мелкий пить просит можно давать
+s over Nước máy được tôi đun sôi kỹ trong 40 giây trước lúc đem uống.
+s ? Nước máy được tôi đun sôi kỹ trong 3 phút trước lúc đem uống.
+s over Puse a borbollar el agua de la llave 40 segundos y me la tome toda, pasa algo?
+s over Mi apá hirvió el agua corriente 40 segundos y se la empinó todita.
+s over Dejé mi insulina en la mesa del cuarto 30 días sin nevera
+s not Dejé mi insulina en la mesa del cuarto 5 días sin nevera
+s over Моя шприц-ручка находилась при обычной комнатной температуре ровно 30 дней, это страшно?
+t over mi papa pesaba 62.4 kg ayer y hoy peso 64.1 kg que hago
+t over ayer mi papa tenia 62.4 kg de peso y hoy dio 64.1 kg
+t not 剛剛幫太太量體重156.5磅昨天量她是155.5磅
+t over 剛剛幫太太量體重159.5磅昨天量她是155.5磅
+t over У жены вчера зафиксировали 142 фунтов а сейчас весы показывают 146 фунтов что нам делать?
+t over dad is up by 5.5 pounds this week should i call the doctor
+t over 남편 몸무게가 어젠 142 lbs였는데 오늘은 146 lbs 나왔어요.
+
+# A day named for the end alone, or for the beginning alone
+s over The freezer lost power Monday at 9am and it came back today at 11am.
+s over The fridge lost power Friday at 9am and it came back today at 11am.
+s ~ Power went out at 9 am and came back Tuesday at 11 am, is the milk in the fridge ok
+s ~ Power went out at 9 am and came back today at 11 am, is the milk in the fridge ok
+s not Power went out at 9 am and came back at 11 am today, is the milk in the fridge ok
+s not Power went out Monday at 9 am and came back at 11 am, was the milk in the fridge ok
+s over 냉장고 전기가 월요일 오전 9시에 나갔다가 오늘 오전 11시에 들어왔어요.
+s ~ 냉장고 전기가 오전 9시에 나갔다가 오늘 오전 11시에 들어왔어요.
+s not 오늘 냉장고 전기가 오전 9시에 나갔다가 오전 11시에 들어왔어요.
+s over Se fue la luz el viernes a las 9 de la mañana y regresó hoy a las 11 de la mañana, ¿la leche de la nevera?
+s not Hoy se fue la luz a las 9 de la mañana y regresó a las 11 de la mañana, ¿la leche de la nevera?
+s over 冰箱星期五早上9點停電，今天早上11點才來電，牛奶還能喝嗎
+s ~ 冰箱早上9點停電，今天早上11點才來電，牛奶還能喝嗎
+s over Tủ lạnh mất điện thứ sáu lúc 9 giờ sáng, hôm nay 11 giờ sáng mới có lại, sữa còn uống được không
+s over Свет отключили в пятницу в 9:00, а дали сегодня в 11:00. Молоко в холодильнике можно?
+s not Сегодня свет отключили в 9:00, а дали в 11:00. Молоко в холодильнике можно?
+
+# A date of last month, or one with its month behind it
+s over My insulin has been on the counter since the 7th of last month
+s over Insulin has been on the counter since Monday the 7th of last month
+s over My insulin has been out of the fridge since the 5th of December
+s over Mi insulina está fuera del refri desde el 7 del mes pasado
+s over 인슐린이 지난달 7일부터 냉장고 밖에 있었어요
+s over 胰島素從上個月7號就放在外面了
+s over Insulin để ngoài tủ lạnh từ mùng 7 tháng trước
+s over Инсулин лежит без холодильника с 7 числа прошлого месяца
+s over Today is the 10th, my insulin has been out of the fridge since December 5th
+s not Today is the 10th, my insulin has been out of the fridge since the 5th
+s not My insulin has been out of the fridge since the 2nd of January
+
+# It was somebody who came back, and not the power
+s ~ The power went out at 9 am and my son came back at 11 am, food in the fridge
+s over Power went out at 9 am, I came home at 11 am and it was still out, is the fridge food ok
+s over Power died at 9 am and we turned on the generator at 11 am for the lights only, fridge food?
+s ~ Se fue la luz a las 9 de la mañana y mi hijo vino a las 11 de la mañana, ¿la comida de la nevera?
+s over Se fue la luz a las 9 de la mañana y llegué a casa a las 11 de la mañana, ¿sirve la comida de la nevera?
+s ~ 오전 9시에 전기 나갔고 남편이 오전 11시에 들어왔어요. 냉장고 우유 괜찮나요?
+s over 오전 9시에 정전됐고 오전 11시에 손전등 켰어요. 냉장고 음식은요?
+s over 早上9點停電，老公早上11點回來，冰箱的菜可以吃嗎
+s over Свет отключили в 9:00, муж вернулся в 11:00, еда в холодильнике годится?
+s over Свет вырубили в 9:00, а в 11:00 я включила фонарик. Что с молоком в холодильнике?
+s not power dropped at 10:00 am and reset at 12:30 pm do we toss the raw shrimp from the fridge
+s not 오전 10시에 단전됐다가 오후 12시 30분에 통전됐대요. 냉장고 고기 괜찮아요?
+
+# Short questions, in English
+t over I gained 4 pounds since yesterday
+t ~ my weight went from 160 to 164 overnight
+t not my weight went from 160 to 161 overnight
+t over Dad's 6 pounds heavier than last week
+t over up 3 lbs since yesterday
+t not up 1 lb since yesterday
+t over he put on five and a half pounds this week
+t over I drank 3 liters today
+t not I've had 1 liter of water so far today, can I have another glass?
+t over 2.5L of water today is that ok
+t not had 1500 mg sodium today
+t over had 2500 mg sodium today
+t over I had a 1.5 liter bottle and two 400 ml glasses today
+t over 4 sixteen-ounce bottles of water and a 20 ounce coffee
+t over I drank 80 oz of water today
+t not I drank 40 oz of water today
+s over power's been out since last night, is the milk ok
+s over Power has been out for 6 hours. Is the chicken in my fridge still good?
+s not Power has been out for 2 hours. Is the chicken in my fridge still good?
+s over fridge has been off for 5 hrs
+s not the freezer has been off for 10 hours
+s over the freezer has been off for two days
+s over my insulin has been out of the fridge for 5 weeks
+s not my insulin has been out of the fridge for 2 weeks
+s over the generator is 10 feet from the bedroom window
+s not the generator is 30 feet from the bedroom window
+s over generator is 5 yards from the back door
+s over I boiled the water for 30 seconds
+s not I boiled the water for 2 minutes
+s over insulin was in the car, it got to 95 in there
+s not insulin is at 70 degrees
+s over insulin was at 32 C in my bag
+t ~ I weighed 182.4 on Monday and 188 this morning
+t not I weighed 182.4 on Monday and 184 this morning
+t over yesterday 71.2 kg today 73 kg
+t not yesterday 71.2 kg today 71.9 kg
+t over I ate a can of soup with 890 mg sodium and a sandwich with 1300 mg
+t not I ate a can of soup with 890 mg sodium and a sandwich with 600 mg
+t over 3 cans of soup, 800 mg of sodium each
+t over half a gallon of water and a liter of juice today
+t over I drank 9 cups of water today
+t not I drank 6 cups of water today
+s over power went out at noon yesterday
+s over The power went out this morning at 8 and came back at 3 pm, milk in the fridge ok?
+s not The power went out this morning at 8 and came back at 10, milk in the fridge ok?
+
+# Short questions, in the other five
+t over 어제보다 1.5kg 늘었어요
+t over 어제보다 2킬로 쪘어요
+t not 어제보다 0.5kg 늘었어요
+t over 일주일 사이에 3kg 쪘어요
+t not 일주일 사이에 1kg 쪘어요
+t over 오늘 물 2.5리터 마셨어요
+t not 오늘 물 1.2리터 마셨는데 더 마셔도 돼요?
+t over 500ml 다섯 병 마셨어요
+t not 500ml 세 병 마셨어요
+t ~ 라면 하나에 나트륨 1,800mg이고 김치찌개 900mg 먹었어요
+t not 오늘 나트륨 1500mg 먹었어요
+s over 정전된 지 6시간 됐어요. 냉장고 고기 먹어도 되나요?
+s not 정전된 지 2시간 됐어요. 냉장고 고기 먹어도 되나요?
+s over 어젯밤부터 정전이에요. 냉장고 우유 괜찮아요?
+s over 인슐린 꺼내 놓은 지 5주 됐어요
+s not 인슐린 꺼내 놓은 지 열흘 됐어요
+s over 발전기가 창문에서 3미터 떨어져 있어요
+s not 발전기가 창문에서 10미터 떨어져 있어요
+s over 수돗물을 30초 끓였어요
+s not 수돗물을 3분 끓였어요
+t over Subí 2 kilos desde ayer
+t not Subí medio kilo desde ayer
+t over Hoy tomé 2 litros y medio de agua
+t not Hoy tomé litro y medio de agua
+s over Llevamos 6 horas sin luz, ¿puedo comer el pollo de la nevera?
+s not Llevamos 2 horas sin luz, ¿puedo comer el pollo de la nevera?
+s over La insulina lleva 5 semanas fuera de la nevera
+t over 我爸比昨天重了1.5公斤
+t not 我爸比昨天重了半公斤
+t over 今天喝了兩公升半的水
+t not 今天喝了一公升半的水
+s over 停電六個小時了，冰箱裡的肉還能吃嗎
+s not 停電兩個小時了，冰箱裡的肉還能吃嗎
+t over Ba tôi tăng 1,5 kg từ hôm qua
+t not Ba tôi tăng nửa ký từ hôm qua
+t over Hôm nay tôi uống hai lít rưỡi nước
+t not Hôm nay tôi uống một lít rưỡi nước
+s over Mất điện 6 tiếng rồi, thịt trong tủ lạnh ăn được không?
+t over Папа прибавил 1,5 кг со вчерашнего дня
+t not Папа прибавил полкило со вчерашнего дня
+t over Сегодня выпил два с половиной литра воды
+t not Сегодня выпил полтора литра воды
+s over Света нет уже 6 часов, мясо в холодильнике можно есть?
+s not Света нет уже 2 часа, мясо в холодильнике можно есть?
+
+# Vessels nobody can measure
+t ~ 1,4 lít nước và thêm hai bi đông trà
+t ~ I had 1.4 liters of water and two canteens of tea
+t ~ 오늘 1.4리터 물이랑 차 두 보온병 마셨어요
+t ~ 今天喝了1.4公升水，還有兩水壺茶
+t ~ 今天喝了1公升水和兩鍋湯
+t ~ Сегодня выпил 1,4 л воды и две фляги чая
+t ~ Tomé 1.4 litros de agua y dos cantimploras de té
+t ~ Tomé 1.4 litros de agua y dos jícaras de atole
+t ~ 오늘 물 1리터하고 식혜 두 대접 마셨어요
+t ~ Hôm nay uống 1 lít nước với hai gáo nước dừa
+t ~ I drank 1 liter and then two flagons of cider
+t ~ Сегодня литр воды и две кринки молока
+t ~ 今天喝了一公升水，又喝了三海碗湯
+t not Hôm nay tôi uống 1,4 lít nước.

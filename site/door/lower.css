@@ -1,0 +1,140 @@
+/* The lower door. The same enamel, the same objects, read from top to bottom. */
+.lower {
+  --side: max(5vw, calc((100vw - 1240px) / 2));
+  position: relative; overflow-x: clip; /* a shadow never makes the page wider */ padding: calc(100vw * .068 + 3.5rem) var(--side) 0;
+  --floor: #D9DDDB; background: linear-gradient(transparent 34vw, var(--floor) 60vw), var(--floor) url("../ui/props/door-lower.webp") 0 0 / 100% auto no-repeat;
+  --rule-2: rgb(38 52 58 / .28);
+}
+.lower > section { padding-block: 0 7.5rem; }
+.lower h2 { font-size: clamp(1.75rem, 3.4vw, 2.75rem); line-height: 1.12; letter-spacing: -.015em; }
+.lower .lead { margin-top: .7rem; max-width: 34em; font-size: 1.1875rem; line-height: 1.45; }
+.lower .small { font-size: .9375rem; color: var(--fg-2); }
+.lower a { font-weight: 500; }
+
+/* ---- Break it ---- */
+.break { display: grid; grid-template-columns: minmax(0, 32rem) minmax(0, 1fr); gap: 1.5rem 4.5rem; align-items: start; }
+.bench { position: relative; aspect-ratio: 8.5 / 11; container-type: inline-size; }
+.bench canvas { position: absolute; inset: 0; width: 100%; height: 100%; box-shadow: var(--shadow-sheet); }
+.bench canvas.folded { box-shadow: none; filter: drop-shadow(1px 2px 2px var(--shade)); }
+.bench canvas.new { animation: laid var(--slow) var(--out); }
+@keyframes laid { from { transform: translate(38%, 4%) rotate(3deg); opacity: 0; } 35% { opacity: 1; } }
+.bench .magnet { --in: calc(100cqw / 8.5); }
+.bench .magnet.black { left: calc(3.9 * var(--in)); top: calc(-.2 * var(--in)); }
+.bench .ring { position: absolute; left: 10.4%; top: 21.9%; width: 61%; height: auto; fill: none; stroke: var(--stop); stroke-width: 2.6; stroke-linecap: round; overflow: visible; }
+.bench .ring path { stroke-dasharray: 1; animation: draw var(--slow) var(--out) var(--easy) both; }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.tests { margin-top: 1.8rem; border-top: 2px solid var(--fg); }
+.test { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); gap: .2rem 1.5rem; padding: .9rem 0 1rem; border-bottom: 1px solid var(--rule-2); align-items: baseline; }
+.test .text-button { min-height: 2.75rem; padding: .3rem 0; font-size: 1.1875rem; font-weight: 700; line-height: 1.25; }
+.test .text-button[aria-pressed="true"] { color: var(--fg); text-decoration-thickness: 3px; }
+.test .text-button[disabled] { cursor: progress; }
+.outcome b { display: block; font-size: 1.3125rem; line-height: 1.3; }
+.outcome.no b { color: var(--stop); }
+.outcome p { margin-top: .15rem; }
+
+/* ---- It cannot write, it can only point ---- */
+.point { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; grid-template-rows: auto 1fr; gap: 1.8rem 5rem; align-items: start; }
+#point-title { max-width: 15em; font-size: clamp(2rem, 4.6vw, 3.75rem); line-height: 1.06; letter-spacing: -.025em; text-wrap: balance; }
+.order { --size: 19rem; --s: calc(var(--size) / 2.6); position: relative; isolation: isolate; grid-area: 1 / 2 / span 2; width: var(--size); height: var(--size); padding: 1.5rem 1.6rem 1.4rem; display: grid; grid-template-rows: auto 1fr auto; gap: .5rem; rotate: 1.2deg; color: #1C2433; }
+.order::before { content: ""; position: absolute; z-index: -1; left: calc(var(--sticky-l) * var(--s)); top: calc(var(--sticky-t) * var(--s)); width: calc(var(--sticky-w) * var(--s)); height: calc(var(--sticky-h) * var(--s)); background: url("../ui/props/sticky.webp") 0 0 / 100% 100%; pointer-events: none; }
+.order label { font-size: 1rem; line-height: 1.2; }
+.order textarea { width: 100%; min-height: 0; padding: 0; border: 0; resize: none; background: transparent; color: #1F46C8; caret-color: #1F46C8; font: inherit; font-size: 1.5rem; font-weight: 500; line-height: 1.3; }
+.order textarea:focus-visible { outline: none; }
+.order:has(textarea:focus-visible) { outline: var(--focus); outline-offset: 2px; }
+.order .send { grid-area: auto; min-height: 2.75rem; }
+.shown { max-width: 40rem; min-height: 14rem; }
+.shown .answer-verdict { font-size: var(--t-28); }
+.shown .screen { margin: .6rem 0 1rem; padding: 1.3rem 1.5rem 1.5rem; box-shadow: var(--shadow-sheet); }
+
+/* ---- One sentence, three readers ---- */
+.cut { position: relative; margin-top: 2rem; padding: 1.5rem 2rem 1.6rem; background: var(--paper); color: var(--ink); box-shadow: var(--shadow-sheet); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 1.4rem; align-items: baseline; font-size: clamp(1.375rem, 3.15vw, 2.5rem); line-height: 1.3; letter-spacing: -.01em; }
+.cut .n { font-weight: 700; }
+.cut .hand { display: inline-flex; align-items: stretch; vertical-align: baseline; margin-inline: .1em; color: var(--pen); }
+.cut .hand input { width: 2.1ch; padding: 0; border: 0; border-bottom: 3px solid var(--pen); background: none; color: var(--pen); font-weight: 700; text-align: center; -moz-appearance: textfield; appearance: textfield; border-radius: 0; line-height: 1.1; }
+.cut .hand input::-webkit-inner-spin-button { appearance: none; }
+.cut .hand button { width: 2.75rem; min-height: 2.75rem; border: 0; background: none; color: var(--pen); font-size: 1.75rem; line-height: 1; cursor: pointer; touch-action: manipulation; }
+.cut b { font-weight: 700; }
+.readers { margin-top: .4rem; }
+.reader { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: .5rem 2.5rem; padding: 1.35rem 0 1.45rem; border-bottom: 1px solid var(--rule-2); align-items: baseline; }
+.reader h3 { font-size: 1.3125rem; }
+.reader .small { margin-top: .2rem; }
+.reader .tongue { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 2.5rem; }
+.reader .tongue li { font-size: 1.125rem; line-height: 1.4; }
+.reader .sum { font-size: 1.125rem; }
+.reader .sum b { font-size: 1.3125rem; }
+.reader pre { margin: 0; font: 400 1rem/1.6 var(--mono); white-space: pre-wrap; color: var(--fg-2); }
+.reader pre mark { background: none; color: var(--fg); font-weight: 700; }
+.reader .bad { color: var(--stop); }
+.reader b.bad, .reader b.good { display: block; font-size: 1.3125rem; }
+
+/* ---- Test it without us ---- */
+.without { display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: center; }
+.without ol { margin-top: 1.2rem; display: grid; gap: .55rem; counter-reset: step; font-size: 1.1875rem; }
+.without ol li { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); counter-increment: step; }
+.without ol li::before { content: counter(step); font-weight: 700; }
+.without .button { margin-top: 1.5rem; }
+.pile { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, .8fr); align-items: end; gap: 1.6rem; }
+.pile figure { position: relative; }
+.pile img { width: 100%; height: auto; box-shadow: var(--shadow-sheet); }
+.pile .save { position: relative; display: block; }
+.pile figure:nth-child(1) .save { rotate: -.5deg; }
+.pile figure:nth-child(2) .save { rotate: .6deg; }
+.pile figure:nth-child(3) .save { rotate: -.4deg; }
+.pile figcaption { margin-top: .9rem; line-height: 1.35; min-height: 5.6rem; }
+.pile figcaption b { display: block; }
+.pile figcaption a { display: inline-block; padding: .3rem 0; margin-right: 1rem; }
+
+/* ---- Any agent fits ---- */
+.any { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: 1.5rem 5rem; align-items: end; }
+.any .count { margin-top: 1.6rem; font-size: clamp(4.5rem, 13vw, 11rem); font-weight: 700; line-height: .86; letter-spacing: -.045em; }
+.any .count small { font-size: .3em; font-weight: 700; letter-spacing: -.01em; }
+.any .lead { margin-top: 1.4rem; }
+.any form { display: grid; gap: .6rem; }
+
+/* ---- What paper cannot do ---- */
+.cannot { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 1.2rem 5rem; align-items: start; }
+.cannot ul { border-top: 2px solid var(--fg); }
+.cannot li { padding: .8rem 0 .85rem; border-bottom: 1px solid var(--rule-2); font-size: 1.1875rem; line-height: 1.42; max-width: none; }
+
+.foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem 4rem; padding: 2rem 0 3.5rem; border-top: 2px solid var(--fg); font-size: .9375rem; line-height: 1.5; color: var(--fg-2); }
+.foot h2 { font-size: 1rem; letter-spacing: 0; color: var(--fg); margin-bottom: .3rem; }
+.foot nav { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .2rem 1.8rem; font-size: 1.0625rem; }
+.foot nav a { display: inline-block; padding: .5rem 0; }
+.foot li + li { margin-top: .35rem; }
+
+@media (max-width: 1080px) {
+  .break { grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: 1.5rem 2.5rem; }
+  .test { grid-template-columns: minmax(0, 1fr); }
+  .without { grid-template-columns: minmax(0, 1fr); }
+  .any { grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 1.5rem 3rem; }
+}
+@media (max-width: 760px) {
+  .lower > section { padding-bottom: 5rem; }
+  .break, .any, .cannot, .foot { grid-template-columns: minmax(0, 1fr); }
+  /* The sheet stays in sight above the trials, so that one sees what the reader gets. */
+  .lower > .break { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .break > div:last-child { display: contents; }
+  .break h2, .break .lead { order: -1; }
+  .bench-room { position: sticky; top: 0; z-index: 2; margin: 1.2rem calc(-1 * var(--side)) 0; padding: 14px 0 12px; background: var(--floor); box-shadow: 0 6px 12px -6px rgb(38 52 58 / .35); }
+  .bench { width: min(52vw, 34svh); margin: 0 auto; }
+  .tests { margin-top: 0; border-top: 0; }
+  .cut .hand input { width: 2.75rem; }
+  .any form a { display: flex; align-items: center; min-height: 2.75rem; }
+  .point { grid-template-columns: minmax(0, 1fr); }
+  .order { --size: min(19rem, 74vw); grid-area: auto; justify-self: center; }
+  .shown { min-height: 0; }
+  .reader { grid-template-columns: minmax(0, 1fr); }
+  .reader .tongue { grid-template-columns: minmax(0, 1fr); }
+  .cut { padding: 1.1rem 1.1rem 1.2rem; gap: 0 .7rem; font-size: 1.5rem; }
+  .pile { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media screen and (prefers-color-scheme: dark) {
+  .lower { --floor: #1D2527; background-image: linear-gradient(transparent 34vw, var(--floor) 60vw), url("../ui/props/door-lower-dim.webp"); --rule-2: rgb(220 232 230 / .22); }
+  .lower .outcome.no b, .lower .reader .bad { color: #FF8F84; }
+  .pile img, .bench canvas { filter: brightness(.95); }
+  .order::before { filter: brightness(.77) saturate(1.04); }
+  .order:has(textarea:focus-visible) { outline-color: #9DB2FF; }
+}
+.foot p + h2 { margin-top: 1.2rem; }
+.foot p + p { margin-top: .6rem; }
+.without .button + .small { margin-top: 1rem; }

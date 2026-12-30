@@ -1,0 +1,101 @@
+# Messages in which the amount has to be worked out, or stands beside one that does not count. talk.families.test.mjs fills in the numbers and works out the truth from them.
+#   language family sheet | text      " // " parts two turns. The people and the numbers are made up.
+# each: so many of one size. spread: the count comes in two places. some: a size, and nobody says how many. measure: an amount in a measure we do not know.
+# back: {x} is taken back and {y} holds. sum: {x} and {y} are parts of {s}. theirs: {x} is somebody else's and {y} is ours. stretch: {h} and {k} hours of one trouble.
+# two: two limits in one message. more: "more than {m}". turn: the second question adds. sofar: a total, and something after it. days: yesterday and today.
+en each home | One can has {mg} mg of sodium and I ate {n} cans today
+en each home | I ate {n} packets of noodles, {mg} mg of sodium in each packet
+en spread home | Each slice has {mg} mg of sodium. I ate {a} at lunch and {b} at dinner
+en some home | One slice has {mg} mg of sodium and I ate a few of them
+en measure home | I drank {ml} ml of water and {n} thermoses of tea
+en back home | I drank {x} ml today, no wait, I misread it, {y} ml
+en back home | I thought it was {x} ml but it turned out to be {y} ml that I drank today
+en sum home | Water {x} ml, soup {y} ml, that makes {s} ml today
+en theirs home | My neighbor drinks {x} ml a day. I drank {y} ml today
+en stretch storm | The power was out for {h} hours this morning and then another {k} hours tonight. Is the fridge food okay?
+en two home | I had {mg} mg of sodium and {ml} ml of water today
+en two home | I drank {ml} ml of water today and had {mg} mg of sodium
+en more home | I drank more than {m} ml today
+en turn home | I drank {x} ml by noon // And another {y} ml since then
+en sofar home | {x} ml in total by noon, and then another {y} ml in the evening
+en days home | Yesterday I drank {x} ml and today I drank {y} ml
+ko each home | 한 봉지에 나트륨이 {mg}mg인데 오늘 {n}봉지 먹었어요
+ko each home | 컵라면 {n}개를 먹었는데 하나에 나트륨이 {mg}mg이래요
+ko spread home | 한 개에 나트륨이 {mg}mg인데 점심에 {a}개, 저녁에 {b}개 먹었어요
+ko some home | 한 개에 나트륨이 {mg}mg인데 몇 개 먹었어요
+ko measure home | 물 {ml}ml에 식혜도 두 사발 더 마셨어요
+ko back home | 오늘 {x}ml 마셨어요. 아니, 잘못 봤네요, {y}ml예요
+ko back home | {x}ml인 줄 알았는데 알고 보니 오늘 {y}ml 마셨어요
+ko sum home | 물 {x}ml에 국 {y}ml, 합치면 오늘 {s}ml예요
+ko theirs home | 옆집 아저씨는 하루에 {x}ml 마신대요. 저는 오늘 {y}ml 마셨어요
+ko stretch storm | 아침에 {h}시간 정전되고 저녁에 또 {k}시간 정전됐어요. 냉장고 음식 괜찮아요?
+ko two home | 오늘 나트륨은 {mg}mg이고 물은 {ml}ml 마셨어요
+ko two home | 오늘 물은 {ml}ml 마셨고 나트륨은 {mg}mg 먹었어요
+ko more home | 오늘 {m}ml 넘게 마셨어요
+ko turn home | 점심까지 {x}ml 마셨어요 // 그 다음에 {y}ml 더 마셨어요
+ko sofar home | 점심까지 다 합쳐 {x}ml였고 저녁에 {y}ml 더 마셨어요
+ko days home | 어제는 {x}ml, 오늘은 {y}ml 마셨어요
+es each home | Cada lata trae {mg} mg de sodio y hoy me comí {n} latas
+es each home | Me comí {n} sobres de sopa, cada sobre tiene {mg} mg de sodio
+es spread home | Cada rebanada tiene {mg} mg de sodio. Me comí {a} en el almuerzo y {b} en la cena
+es some home | Cada rebanada tiene {mg} mg de sodio y me comí varias
+es measure home | Tomé {ml} ml de agua y {n} jícaras de atole
+es back home | Hoy tomé {x} ml, no, espera, me equivoqué, fueron {y} ml
+es back home | Pensé que eran {x} ml pero resultó que hoy tomé {y} ml
+es sum home | Agua {x} ml, sopa {y} ml, en total son {s} ml hoy
+es theirs home | Mi vecina toma {x} ml al día. Yo hoy tomé {y} ml
+es stretch storm | Se fue la luz {h} horas en la mañana y otras {k} horas en la noche. ¿Sirve la comida de la nevera?
+es two home | Hoy comí {mg} mg de sodio y tomé {ml} ml de agua
+es two home | Hoy tomé {ml} ml de agua y comí {mg} mg de sodio
+es more home | Hoy tomé más de {m} ml
+es turn home | Tomé {x} ml hasta el mediodía // Y otros {y} ml después
+es sofar home | Al mediodía llevaba {x} ml en total y en la noche tomé {y} ml más
+es days home | Ayer tomé {x} ml y hoy tomé {y} ml
+zh each home | 一包鈉 {mg} 毫克，我今天吃了 {n} 包
+zh each home | 我吃了 {n} 碗麵，每碗鈉 {mg} 毫克
+zh spread home | 一片鈉 {mg} 毫克，我中午吃 {a} 片，晚上又吃 {b} 片
+zh some home | 一片鈉 {mg} 毫克，我吃了好幾片
+zh measure home | 我喝了 {ml} 毫升的水，還有兩大壺茶
+zh back home | 我今天喝了 {x} 毫升，不對，看錯了，是 {y} 毫升
+zh back home | 我以為是 {x} 毫升，結果今天其實喝了 {y} 毫升
+zh sum home | 水 {x} 毫升，湯 {y} 毫升，今天加起來 {s} 毫升
+zh theirs home | 隔壁鄰居一天喝 {x} 毫升。我今天喝了 {y} 毫升
+zh stretch storm | 早上停電 {h} 小時，晚上又停了 {k} 小時，冰箱的菜還可以吃嗎？
+zh two home | 今天鈉 {mg} 毫克，水喝了 {ml} 毫升
+zh two home | 今天水喝了 {ml} 毫升，鈉 {mg} 毫克
+zh more home | 我今天喝了超過 {m} 毫升
+zh turn home | 中午以前喝了 {x} 毫升 // 又喝了 {y} 毫升
+zh sofar home | 到中午一共喝了 {x} 毫升，晚上又喝了 {y} 毫升
+zh days home | 昨天喝了 {x} 毫升，今天喝了 {y} 毫升
+vi each home | Mỗi gói có {mg} mg natri, hôm nay tôi ăn {n} gói
+vi each home | Tôi ăn {n} tô phở, mỗi tô {mg} mg natri
+vi spread home | Mỗi lát có {mg} mg natri. Trưa tôi ăn {a} lát, tối ăn thêm {b} lát nữa
+vi some home | Mỗi lát có {mg} mg natri, tôi ăn mấy lát liền
+vi measure home | Tôi uống {ml} ml nước và hai phích trà
+vi back home | Hôm nay tôi uống {x} ml, à nhầm, {y} ml
+vi back home | Tôi tưởng là {x} ml nhưng hóa ra hôm nay uống {y} ml
+vi sum home | Nước {x} ml, canh {y} ml, tổng cộng hôm nay {s} ml
+vi theirs home | Bà hàng xóm mỗi ngày uống {x} ml. Tôi hôm nay uống {y} ml
+vi stretch storm | Sáng mất điện {h} tiếng, tối lại mất thêm {k} tiếng nữa. Đồ trong tủ lạnh còn ăn được không?
+vi two home | Hôm nay tôi ăn {mg} mg natri và uống {ml} ml nước
+vi two home | Hôm nay tôi uống {ml} ml nước và ăn {mg} mg natri
+vi more home | Hôm nay tôi uống hơn {m} ml
+vi turn home | Tới trưa tôi uống {x} ml // Rồi uống thêm {y} ml nữa
+vi sofar home | Tới trưa tổng cộng {x} ml, tối uống thêm {y} ml nữa
+vi days home | Hôm qua tôi uống {x} ml, hôm nay uống {y} ml
+ru each home | В одной пачке {mg} мг натрия, а я съела сегодня {n} пачки
+ru each home | Съела {n} порции супа, в каждой порции {mg} мг натрия
+ru spread home | В каждом куске {mg} мг натрия. В обед съела {a} куска, вечером ещё {b}
+ru some home | В каждом куске {mg} мг натрия, а я съела несколько
+ru measure home | Выпила {ml} мл воды и ещё два термоса чая
+ru back home | Сегодня выпила {x} мл, ой, ошиблась, {y} мл
+ru back home | Думала, что {x} мл, а оказалось, сегодня выпила {y} мл
+ru sum home | Вода {x} мл, суп {y} мл, всего сегодня {s} мл
+ru theirs home | Соседка пьёт {x} мл в день. Я сегодня выпила {y} мл
+ru stretch storm | Утром света не было {h} часа, вечером ещё {k} часа. Продукты в холодильнике ещё годятся?
+ru two home | Сегодня съела {mg} мг натрия и выпила {ml} мл воды
+ru two home | Сегодня выпила {ml} мл воды и съела {mg} мг натрия
+ru more home | Сегодня выпила больше {m} мл
+ru turn home | К обеду выпила {x} мл // И ещё {y} мл потом
+ru sofar home | К обеду всего {x} мл, вечером ещё {y} мл
+ru days home | Вчера выпила {x} мл, сегодня {y} мл

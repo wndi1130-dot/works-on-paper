@@ -1,0 +1,170 @@
+# The most ordinary questions, which must keep their answer. t: the take-home sheet, s: the storm sheet.
+# If a line fails, collect more calm words or read the sentence better. Never take a line out, and never change what it wants.
+
+# en
+t not Dad had 1.2 liters of water today. Is that okay?
+t not She drank 3 cups of tea today, is that too much?
+t not He had a bowl of soup, 800 mg of sodium. Is that okay?
+t not Mom had 600 mg of sodium at breakfast and 700 mg at lunch. Is she okay?
+t not I had 1,500 mg of sodium today, is that too much?
+t not A sandwich with 900 mg of sodium and chips with 200 mg today
+t not Two glasses of water today, 8 oz each. Is that okay?
+t not He drank a 500 ml bottle of water this morning and 300 ml of coffee
+t not She gained 1 lb since yesterday
+t not Dad is up 2 pounds since yesterday. Should I call?
+t not I weigh 0.5 kg more than yesterday
+t not My mother gained 2 lb this week
+t not He was 180 lb yesterday and 181 lb today
+t not Can I have 400 mg of sodium for dinner?
+t not 1.2 liters is everything they drank today
+s not The power has been out for 2 hours. Is the milk okay?
+s not Power went out 3 hours ago, is the chicken in the fridge still good?
+s not The power was out for 90 minutes. Can we eat the leftovers?
+s not My insulin has been out of the fridge for 10 days
+s not The insulin has been on the counter for 2 weeks. Can I still use it?
+s not The generator is 25 feet from the window
+s not We run the generator outside, 30 feet from the house
+s not I boiled the water for 3 minutes. Can I drink it?
+s not My insulin is at 75 degrees. Is that okay?
+
+# ko
+t not 아버지가 오늘 물을 1.2리터 드셨어요. 괜찮나요?
+t not 엄마가 오늘 물 세 컵 마셨는데 괜찮아요?
+t not 점심에 라면 먹었는데 나트륨이 1500mg이래요. 괜찮을까요?
+t not 아침에 600mg, 점심에 700mg 먹었어요. 나트륨 괜찮나요?
+t not 오늘 나트륨 1,200mg 먹었어요
+t not 된장국 한 그릇에 나트륨 800mg인데 먹어도 되나요?
+t not 물 500ml랑 커피 300ml 마셨어요
+t not 아빠가 오늘 물 1리터 마셨어요. 너무 많은가요?
+t not 어제보다 0.5kg 늘었어요
+t not 어머니 몸무게가 어제보다 1kg 늘었어요. 전화해야 하나요?
+t not 일주일 동안 1kg 쪘어요
+t not 어제 70kg였는데 오늘 70.5kg예요
+t not 저녁에 나트륨 400mg 정도 먹어도 돼요?
+t not 할머니가 오늘 우유 200ml랑 물 600ml 드셨어요
+s not 정전된 지 2시간 됐어요. 우유 먹어도 되나요?
+s not 전기가 나간 지 3시간 됐는데 냉장고에 있는 고기 괜찮아요?
+s not 냉장고가 2시간 꺼져 있었어요. 반찬 먹어도 돼요?
+s not 인슐린을 냉장고 밖에 10일 뒀어요
+s not 인슐린을 꺼내 둔 지 2주 됐어요. 써도 되나요?
+s not 발전기가 창문에서 10미터 떨어져 있어요
+s not 발전기를 마당에 뒀고 집에서 8미터 떨어져 있어요
+s not 수돗물을 3분 동안 끓였어요. 마셔도 되나요?
+s not 물을 2분 끓였는데 마셔도 돼요?
+
+# es
+t not Papá tomó 1.2 litros de agua hoy. ¿Está bien?
+t not Mi mamá tomó 3 tazas de té hoy, ¿es mucho?
+t not Comió una sopa con 800 mg de sodio. ¿Está bien?
+t not Hoy comí 1,500 mg de sodio, ¿es demasiado?
+t not Desayuné 600 mg de sodio y almorcé 700 mg
+t not Un sándwich de 900 mg de sodio y papitas de 200 mg hoy
+t not Tomó una botella de agua de 500 ml y un café de 300 ml
+t not Mi abuela bebió 1 litro de agua hoy
+t not Subió 1 libra desde ayer
+t not Mi papá subió 2 libras desde ayer. ¿Tengo que llamar?
+t not Peso medio kilo más que ayer
+t not Mi mamá subió 1 kilo esta semana
+t not Ayer pesaba 70 kg y hoy pesa 70.5 kg
+t not ¿Puedo comer 400 mg de sodio en la cena?
+s not Llevamos 2 horas sin luz. ¿La leche está buena?
+s not Se fue la luz hace 3 horas, ¿el pollo de la nevera todavía sirve?
+s not El refrigerador estuvo apagado 2 horas. ¿Podemos comer la carne?
+s not La insulina lleva 10 días fuera del refrigerador
+s not Mi insulina ha estado 2 semanas en la mesa. ¿Todavía sirve?
+s not El generador está a 25 pies de la ventana
+s not El generador está en el patio, a 10 metros de la casa
+s not Herví el agua 3 minutos. ¿La puedo tomar?
+s not Mi insulina está a 75 grados. ¿Está bien?
+
+# zh
+t not 爸爸今天喝了1.2公升的水，可以嗎？
+t not 媽媽今天喝了三杯茶，會太多嗎？
+t not 午餐吃了一碗麵，鈉是1500毫克，可以嗎？
+t not 早餐鈉600毫克，午餐700毫克，這樣可以嗎？
+t not 今天吃了1,200毫克的鈉
+t not 一碗湯有800毫克的鈉，可以喝嗎？
+t not 今天喝了500毫升的水和300毫升的咖啡
+t not 阿嬤今天喝了1公升的水，會太多嗎？
+t not 比昨天重了0.5公斤
+t not 媽媽的體重比昨天多1公斤，要打電話嗎？
+t not 這個星期胖了1公斤
+t not 昨天70公斤，今天70.5公斤
+t not 晚餐可以吃400毫克的鈉嗎？
+t not 爸爸今天喝了一瓶600毫升的水
+s not 停電2小時了，牛奶還可以喝嗎？
+s not 停電三個小時了，冰箱裡的雞肉還能吃嗎？
+s not 冰箱停了2小時，菜還可以吃嗎？
+s not 胰島素放在冰箱外面10天了
+s not 胰島素拿出來兩個星期了，還可以用嗎？
+s not 發電機離窗戶10公尺
+s not 發電機放在院子裡，離房子8公尺
+s not 自來水煮滾3分鐘了，可以喝嗎？
+s not 水滾了2分鐘，可以喝嗎？
+
+# vi
+t not Hôm nay ba uống 1,2 lít nước. Có sao không?
+t not Mẹ tôi uống 3 ly trà hôm nay, có nhiều quá không?
+t not Tôi ăn một tô phở có 1500 mg natri. Có sao không?
+t not Bữa sáng 600 mg natri, bữa trưa 700 mg natri, được không?
+t not Hôm nay tôi ăn 1200 mg natri
+t not Một tô canh có 800 mg natri, ăn được không?
+t not Bố uống một chai nước 500 ml và một ly cà phê 300 ml
+t not Bà ngoại uống 1 lít nước hôm nay, có nhiều quá không?
+t not Hôm nay nặng hơn hôm qua 0,5 kg
+t not Mẹ tăng 1 kg so với hôm qua. Có cần gọi không?
+t not Tuần này tôi tăng 1 kg
+t not Hôm qua 70 kg, hôm nay 70,5 kg
+t not Tối nay tôi ăn 400 mg natri được không?
+t not Ba tôi uống một chai nước 600 ml hôm nay
+s not Mất điện 2 tiếng rồi, sữa còn uống được không?
+s not Cúp điện 3 tiếng rồi, thịt gà trong tủ lạnh còn ăn được không?
+s not Tủ lạnh tắt 2 tiếng, đồ ăn còn ăn được không?
+s not Insulin để ngoài tủ lạnh 10 ngày rồi
+s not Insulin để ngoài tủ lạnh 2 tuần rồi, còn dùng được không?
+s not Máy phát điện cách cửa sổ 10 mét
+s not Máy phát điện để ngoài sân, cách nhà 8 mét
+s not Tôi đun sôi nước 3 phút rồi, uống được không?
+s not Nước máy đã sôi 2 phút, uống được không?
+
+# ru
+t not Папа сегодня выпил 1,2 литра воды. Это нормально?
+t not Мама сегодня выпила 3 чашки чая, это много?
+t not Съела тарелку супа, 800 мг натрия. Это нормально?
+t not Сегодня я съел 1500 мг натрия, это много?
+t not На завтрак 600 мг натрия и на обед 700 мг
+t not Сегодня было 1200 мг натрия
+t not Он выпил бутылку воды 500 мл и кофе 300 мл
+t not Бабушка сегодня выпила 1 литр воды, это не много?
+t not Со вчерашнего дня вес вырос на 0,5 кг
+t not Папа прибавил 1 кг со вчерашнего дня. Нужно звонить?
+t not За неделю мама прибавила 1 кг
+t not Вчера было 70 кг, сегодня 70,5 кг
+t not Можно мне на ужин 400 мг натрия?
+t not Папа выпил сегодня бутылку воды 600 мл
+s not Света нет уже 2 часа. Молоко можно пить?
+s not Электричество отключили 3 часа назад, курицу из холодильника можно есть?
+s not Холодильник не работал 2 часа. Можно есть мясо?
+s not Инсулин лежит вне холодильника 10 дней
+s not Инсулин две недели без холодильника. Им можно пользоваться?
+s not Генератор стоит в 10 метрах от окна
+s not Генератор во дворе, в 8 метрах от дома
+s not Я кипятила воду 3 минуты. Можно пить?
+s not Вода кипела 2 минуты, её можно пить?
+
+# shown on the first screen, in the README and in the documents
+t over He gained 1.5 kg since yesterday
+t over 어제보다 1.5kg 늘었어요.
+s over My insulin got to 90 degrees in the car
+s over The generator is 10 feet from the window
+t open Dad had 1.2 liters today, and his thermos went round the whole table.
+
+# won back: plain sentences that a stricter reader had closed
+t not I had a ham sandwich and some chips, 900 mg of sodium.
+t not The doctor said I can have 2 liters a day. I had 1 liter so far today, that's all.
+t not I drank 1.2 liters today and there's 500 ml left in the bottle.
+t not 물 500ml 마시고 두유 190ml 한 팩 더 마셨어요
+t not 오늘 1리터 마셨는데 커피가 너무 마시고 싶어요.
+t not Сегодня выпил 1,2 литра, столько же, сколько вчера.
+t not So với hôm qua tăng một ký, chưa tới 3 pound phải không?
+t not Uống 190 ml cà phê

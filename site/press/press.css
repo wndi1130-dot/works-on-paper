@@ -1,0 +1,178 @@
+/* The press: a working table with paper on it. The note lies on the left, the sheet on the right, the lines between them. */
+h2 { font-size: var(--t-21); }
+/* The dock at the bottom stays in sight. A line that gets the focus stops above it. */
+.line-side { --dock: 8.5rem; }
+.work:has(.ready:not([hidden])) .line-side { --dock: 21rem; }
+.line-side :is(.row, input, button, textarea, summary) { scroll-margin-block: 1rem var(--dock); }
+
+.intro { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.4rem; padding: 1.1rem 0 1rem; }
+.intro p { color: var(--fg-2); }
+
+.table { display: grid; grid-template-columns: minmax(19rem, 21fr) minmax(22rem, 25fr) auto; gap: 0 2rem; align-items: start; grid-template-areas: "note lines paper"; }
+.note-side { grid-area: note; min-width: 0; position: sticky; top: 1rem; }
+.work { grid-area: lines; align-self: stretch; display: flex; flex-direction: column; min-width: 0; }
+.line-side { padding-bottom: 1.5rem; }
+.paper-side { grid-area: paper; position: sticky; top: 1rem; }
+.side-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; min-height: 2.4rem; }
+
+/* ---- The note ---- */
+.pick #notes { display: flex; flex-wrap: wrap; gap: 0 .9rem; }
+.pick button { min-height: 2rem; padding: .1rem 0; font-size: var(--t-15); }
+.pick button[disabled] { color: var(--fg-2); text-decoration: none; opacity: .6; cursor: default; }
+.pick button[aria-pressed="true"] { color: var(--fg); text-decoration: none; cursor: default; }
+.note-paper { position: relative; display: grid; box-shadow: var(--shadow-sheet); }
+.note-text, .note-marks {
+  grid-area: 1 / 1; min-width: 0; margin: 0; padding: 1.1rem 1.15rem 1.3rem; border: 0;
+  font: 400 var(--t-15)/1.52 var(--sans); font-feature-settings: "tnum"; letter-spacing: 0;
+  white-space: pre-wrap; overflow-wrap: break-word; text-wrap: wrap; tab-size: 4;
+}
+.note-text { position: relative; width: 100%; min-height: 26rem; background: transparent; color: var(--ink); resize: none; overflow: hidden; border-radius: 0; }
+.note-text::placeholder { color: var(--ink-2); opacity: 1; }
+.note-marks { color: transparent; pointer-events: none; }
+/* A thin pen line: these words are on the paper. A thick one with a wash: this is where the line you are at comes from. */
+.note-marks mark { background: none; color: transparent; border-radius: 1px; box-shadow: 0 1.5px 0 -0.25px var(--pen); }
+.note-marks mark.now { background: rgb(31 70 200 / .13); box-shadow: 0 3px 0 var(--pen); }
+#note-help { margin-top: .6rem; }
+.turn { margin-top: .8rem; }
+.turn .button { width: 100%; }
+.who { margin-top: .6rem; }
+.settings-of { min-height: 2.4rem; font-size: var(--t-15); }
+.log .receipt { width: min(100%, 21rem); margin-top: .8rem; font-size: var(--t-15); }
+
+/* ---- What a family would miss: a sticky note ---- */
+.gaps { margin: .1rem 0 1rem; padding: .85rem 1rem 1rem; background: var(--note); color: var(--ink); box-shadow: var(--shadow-low), 3px 6px 10px rgb(38 52 58 / .1); --link: var(--ink); }
+.gaps h3 { font-size: var(--t-17); }
+.gaps li { margin-top: .4rem; font-size: var(--t-15); line-height: 1.4; }
+.gaps .by { color: #4F4A2A; }
+.gaps ul + h3 { margin-top: .9rem; }
+.gaps p { margin-top: .25rem; font-size: var(--t-15); line-height: 1.4; }
+.gaps details { margin-top: .5rem; font-size: var(--t-15); }
+.gaps summary { cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.gaps > button { margin-top: .6rem; }
+.gaps button { display: inline; min-height: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; cursor: pointer; }
+
+/* ---- The lines ---- */
+.start { max-width: 28rem; padding: .4rem 0 1rem; }
+.start > p:first-child { color: var(--fg-2); }
+.start .button { width: 100%; margin-top: 1.1rem; }
+.row { display: grid; grid-template-columns: 2.9rem 1.9rem minmax(0, 1fr); padding: .15rem 0; border-top: 1px solid var(--enamel-lo); }
+.row[data-first] { border-top: 2px solid var(--fg-2); }
+.row .n { padding-top: .62rem; font-weight: 700; }
+.row .body { padding: .6rem 0 .65rem; }
+.row .text { line-height: 1.36; }
+.row .from { margin-top: .15rem; font-size: var(--t-15); line-height: 1.35; color: var(--fg-2); }
+.row[data-now] { background: linear-gradient(90deg, transparent, var(--enamel-hi) 12%); }
+.row .doubt { margin-top: .3rem; padding-inline-start: .7rem; border-inline-start: 3px solid var(--pen); font-size: var(--t-15); line-height: 1.38; }
+.row[data-state="broken"] .doubt { border-color: var(--stop); }
+.row .do { display: none; flex-wrap: wrap; gap: 0 .25rem; margin: .15rem 0 0 -.4rem; }
+.row[data-now] .do { display: flex; }
+.row .do button, .row .doubt button { min-width: 0; min-height: 2.25rem; padding: .2rem 0; font-size: var(--t-15); }
+.row .do button { padding-inline: .4rem; }
+.row .do button[disabled] { color: var(--fg-2); text-decoration: none; opacity: .6; cursor: default; }
+
+/* Mending a line */
+.mend { display: grid; gap: .5rem; padding: .5rem 0 .7rem; }
+.mend textarea { min-height: 4.6rem; line-height: 1.36; resize: vertical; field-sizing: content; }
+.mend .says { font-size: var(--t-15); line-height: 1.4; }
+.mend .says[data-good] { color: var(--fg-2); }
+.mend .buttons { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.2rem; }
+.mend .button { min-height: 2.6rem; padding-block: .35rem; }
+
+#add { margin-top: .3rem; border-top: 0; }
+.head-fields { margin-top: .4rem; padding: .7rem 0; border-top: 1px solid var(--enamel-lo); border-bottom: 1px solid var(--enamel-lo); font-size: var(--t-15); }
+.head-fields summary { overflow-wrap: anywhere; cursor: pointer; list-style: none; color: var(--fg-2); line-height: 1.45; }
+.head-fields summary::-webkit-details-marker { display: none; }
+.like-link { color: var(--link); text-decoration: underline; text-underline-offset: .18em; }
+.head-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; padding-top: .8rem; }
+.head-grid .wide { grid-column: 1 / -1; }
+.head-grid .field { min-height: 2.6rem; margin-top: .2rem; padding: .35rem .6rem; }
+.trouble { margin-top: .5rem; color: var(--fg); font-weight: 700; }
+.trouble:empty { display: none; }
+.tell { margin-top: 1rem; }
+.tell label { font-size: var(--t-15); font-weight: 700; }
+.tell div { display: flex; gap: .5rem; margin-top: .25rem; }
+#clerk-said { margin-top: .4rem; }
+
+/* ---- Pressing ---- */
+.work > .dock { position: sticky; bottom: 0; z-index: 2; margin: auto -.5rem 0; padding: .9rem .5rem 1rem; background: var(--enamel); box-shadow: 0 -1px 0 var(--enamel-lo); }
+.work > .dock .button { width: 100%; }
+#why { min-height: 1.45em; margin-top: .45rem; }
+.ready h3 { font-size: var(--t-28); letter-spacing: -.01em; }
+.ready p { margin-top: .3rem; }
+.ready .number { font-size: var(--t-17); color: var(--fg); }
+.ready .number b { font-family: var(--mono); font-weight: 700; white-space: nowrap; }
+.ready .go { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .8rem; }
+.ready .go .button { min-height: 2.75rem; padding-inline: .5rem; }
+.ready .go :first-child { grid-column: 1 / -1; }
+
+/* ---- The paper ---- */
+.bed { position: relative; width: min(calc((100dvh - 3.6rem) * 8.5 / 11), 41vw); container-type: inline-size; --in: calc(100cqw / 8.5); }
+.bed .paper { --in: calc(100cqw / 8.5); box-shadow: var(--shadow-sheet); }
+/* The press prints in English, where "Evening" and "Bedtime" would touch on a sheet with few lines. */
+#paper:empty { aspect-ratio: 8.5 / 11; background: var(--paper); box-shadow: var(--shadow-sheet); }
+.bed .slots .slot { margin-inline: .25em; }
+/* Pencil until a person ticks the line */
+.bed .line.pencil { color: #66737A; }
+.bed .line.pencil b { font-weight: 600; }
+.bed .line.pencil .pill { background: none; box-shadow: inset 0 0 0 calc(.014 * var(--in)) currentColor; }
+.bed .urgent.pencil { background: none; box-shadow: inset 0 0 0 calc(.014 * var(--in)) currentColor; }
+.bed > .place, .bed > .block { position: absolute; left: calc(100cqw * 5.38 / 8.5); top: calc(100cqw * 7.56 / 8.5); width: calc(100cqw * 2.52 / 8.5); height: calc(100cqw * 2.52 / 8.5); }
+.bed > .place { display: grid; place-items: center; padding: 10%; border: 1.5px dashed #66737A; color: #4A5559; font-size: var(--t-15); line-height: 1.3; text-align: center; }
+.legend { margin-top: .6rem; }
+
+/* The block comes down, rests on the paper and lifts. What stays is the square. */
+.bed > .block { background: #22292C; border-radius: 2px; }
+.bed > .block.down { animation: down 210ms cubic-bezier(.5, 0, .9, .5) both; }
+.bed > .block.up { animation: up 300ms var(--out) both; }
+@keyframes down {
+  from { transform: translate(-7%, -34%) scale(1.09); opacity: 0; box-shadow: 14px 34px 40px rgb(38 52 58 / .3); }
+  35% { opacity: 1; }
+  to { transform: none; opacity: 1; box-shadow: 1px 1px 2px rgb(38 52 58 / .3); }
+}
+@keyframes up {
+  from { transform: none; opacity: 1; box-shadow: 1px 1px 2px rgb(38 52 58 / .3); }
+  60% { opacity: 1; }
+  to { transform: translate(-7%, -40%) scale(1.1); opacity: 0; box-shadow: 14px 34px 40px rgb(38 52 58 / .25); }
+}
+
+/* ---- The book of sentences ---- */
+.book { width: min(44rem, calc(100vw - 1.5rem)); }
+.book-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.book h3 { margin: 1.1rem 0 .1rem; padding-top: .5rem; border-top: 2px solid var(--ink); font-size: var(--t-17); }
+.book li button { display: block; width: 100%; min-height: 2.75rem; padding: .5rem 0; border: 0; border-bottom: 1px solid var(--rule); background: none; color: var(--ink); text-align: start; line-height: 1.35; cursor: pointer; }
+.book li button:hover { color: var(--pen); }
+.settings-sheet .close { margin-top: 1rem; }
+
+/* ---- Narrower ---- */
+@media (max-width: 1239px) {
+  .table { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "note paper" "lines paper"; gap: 1.4rem 1.8rem; }
+  .bed { width: min(calc((100dvh - 3.6rem) * 8.5 / 11), 46vw); }
+  .note-side { position: static; }
+  .note-text { min-height: 0; }
+  .work > .ready { position: static; }
+  .work:has(.ready:not([hidden])) .line-side { --dock: 1rem; }
+}
+@media (max-width: 759px) {
+  .line-side { --dock: 1rem; }
+  .table { grid-template-columns: minmax(0, 1fr); grid-template-areas: "note" "lines" "dock" "paper" "ready"; gap: 1.4rem; }
+  .work { display: contents; }
+  .line-side { grid-area: lines; padding-bottom: 0; }
+  .work > .dock { grid-area: dock; position: static; padding-top: 0; box-shadow: none; }
+  .work > .ready { grid-area: ready; }
+  .paper-side { position: static; }
+  .bed { width: 100%; }
+  .bed > .place { font-size: .75rem; }
+}
+@media (min-width: 760px) and (max-height: 700px) { .bed { width: min(34rem, 46vw); } }
+
+@media (prefers-reduced-motion: reduce) { .bed > .block { display: none; } }
+
+/* ---- Printing prints the paper and nothing else ---- */
+@media print {
+  @page { size: letter; margin: 0; }
+  html, body { margin: 0; padding: 0; background: none; }
+  .intro, .note-side, .line-side, .dock, .place, .block, .legend, #paper-title, dialog, #live { display: none !important; }
+  main, .table, .paper-side { display: block; margin: 0; padding: 0; position: static; }
+  .bed { width: 8.5in; container-type: normal; --in: 1in; }
+  .bed .paper { --in: 1in; box-shadow: none; }
+}

@@ -1,0 +1,6 @@
+# Only the site and its one function go up. The signing keys in .keys/ never do.
+/*
+!/site
+!/api
+!/vercel.json
+!/package.json

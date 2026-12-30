@@ -1,0 +1,74 @@
+{
+  "brand": "Works on Paper",
+  "networks": [
+    {
+      "name": "take_home_sheet",
+      "front_man": "sheet_guide",
+      "hocon": "./take_home_sheet.network.json",
+      "description": "A take-home sheet from a made-up hospital ward. It answers from its printed lines: which pills are due, whether something is over a limit, who to call, and, through the ward's own site, whether the sheet is still current.",
+      "tags": ["paper", "sheet"],
+      "sample_queries": [
+        "He gained 1.5 kg since yesterday",
+        "Can he take Advil?",
+        "What does he take at bedtime?",
+        "I had 900 mg and then 1,400 mg of sodium today",
+        "Is this sheet still current?"
+      ]
+    },
+    {
+      "name": "storm_sheet",
+      "front_man": "storm_guide",
+      "hocon": "./storm_sheet.network.json",
+      "description": "A storm sheet from a made-up emergency office. It answers from its printed lines: what to throw out, how long insulin keeps, where to go and who to call.",
+      "tags": ["paper", "sheet"],
+      "sample_queries": [
+        "The power went out at 2 pm. Is the milk still good?",
+        "My insulin got to 90 degrees in the car",
+        "Can I run the generator 10 feet from the window?",
+        "Where is the shelter, and can I bring my dog?"
+      ]
+    },
+    {
+      "name": "paper_press",
+      "front_man": "press_clerk",
+      "hocon": "./paper_press.network.json",
+      "description": "Turns a hospital's discharge note into short printed lines that a person checks one by one, says what a family would miss, and presses the sheet when that person agrees.",
+      "tags": ["paper", "press"],
+      "sample_queries": [
+        "Turn this note into lines: furosemide 40 mg tab, 80 mg PO qAM. 2 g Na. Call 5 West 555-0142 if >3 lb/24h.",
+        "What would a family miss in this note: lisinopril 10 mg PO qAM, call if dizzy, f/u in 2 wk?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "/api/llm",
+    "mock": false,
+    "publisher_funded": true,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": ["https://marrow-point-general.vercel.app"],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "A sheet asks only the site of the office that signed it, and only after the visitor agrees."
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": ["doses_at", "check_limit", "call_line", "put_lines", "press_sheet"],
+    "effects": { "read": ["doses_at", "check_limit"], "write": ["put_lines"], "irreversible": ["call_line", "press_sheet"] }
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      { "network": "take_home_sheet", "front_man": "sheet_guide", "aliases": ["take_home_sheet"], "url": "take_home_sheet" },
+      { "network": "storm_sheet", "front_man": "storm_guide", "aliases": ["storm_sheet"], "url": "storm_sheet" },
+      { "network": "paper_press", "front_man": "press_clerk", "aliases": ["paper_press"], "url": "paper_press" }
+    ],
+    "imports": [],
+    "link_updates": { "mode": "browser-local" }
+  },
+  "theme": { "primary": "#1F46C8" },
+  "deployment": { "mode": "static", "self_contained_runtime": true, "browser_mock": false, "direct_byok": true }
+}

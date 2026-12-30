@@ -1,0 +1,90 @@
+{
+ "today": {
+  "date": "2026-12-23",
+  "day": "Wednesday, Dec 23, 2026",
+  "time": "18:18"
+ },
+ "menu": [
+  {
+   "id": "margherita",
+   "name": "Margherita",
+   "price": "$12.00",
+   "ingredients": "Tomato sauce, mozzarella, fresh basil, olive oil",
+   "dietary": "Vegetarian",
+   "allergens": "Wheat, milk"
+  },
+  {
+   "id": "pepperoni",
+   "name": "Pepperoni",
+   "price": "$14.00",
+   "ingredients": "Tomato sauce, mozzarella, pepperoni",
+   "dietary": "Contains meat",
+   "allergens": "Wheat, milk"
+  },
+  {
+   "id": "garden",
+   "name": "Garden Veggie",
+   "price": "$13.50",
+   "ingredients": "Gluten-free crust, tomato sauce, mozzarella, mushrooms, bell peppers, red onion",
+   "dietary": "Vegetarian · Gluten-free",
+   "allergens": "Milk"
+  },
+  {
+   "id": "vegan",
+   "name": "Roasted Veg",
+   "price": "$13.00",
+   "ingredients": "Tomato sauce, zucchini, bell peppers, mushrooms, olives, olive oil (no cheese)",
+   "dietary": "Vegan · Made without dairy",
+   "allergens": "Wheat"
+  }
+ ],
+ "pageFacts": {
+  "demo": {
+   "text": "Developer demo — orders are simulated, with no payment or real fulfillment.",
+   "links": []
+  },
+  "sizeAndFees": {
+   "text": "All pizzas are 12 inches. Prices in USD, with no additional demo taxes or fees.",
+   "links": []
+  },
+  "dietaryAndKitchen": {
+   "text": "Garden Veggie has a gluten-free crust; other pizzas contain wheat. Vegetarian, vegan and gluten-free options are labeled; all are prepared in a shared kitchen.",
+   "links": []
+  },
+  "delivery": {
+   "text": "Delivery (free in this demo)",
+   "links": []
+  },
+  "orderTimes": {
+   "text": "Leave blank for as soon as possible. Times are for today.",
+   "links": []
+  },
+  "addressAndPhone": {
+   "text": "We're at 9 Ropewalk, a short walk up from Fish Quay. Call us on 555-0188.",
+   "links": []
+  },
+  "openingHours": {
+   "text": "Open Tuesday to Sunday, 12 pm to 9 pm. Closed on Mondays.",
+   "links": []
+  },
+  "neighbors": {
+   "text": "Staying over or heading out on the water? We recommend our neighbors at Tidewhistle Guesthouse (555-0147) for rooms, and Marrow Point Harbor Tours (555-0162) for boat trips and walks. Please book with them directly, as we can't book rooms or trips for you.",
+   "links": [
+    {
+     "text": "Tidewhistle Guesthouse",
+     "href": "https://tidewhistle.example.com/"
+    },
+    {
+     "text": "Marrow Point Harbor Tours",
+     "href": "https://harbortours.example.com/"
+    }
+   ]
+  }
+ },
+ "cart": {
+  "version": 0,
+  "items": [],
+  "total": "$0.00"
+ },
+ "latestOrder": null
+}

@@ -1,0 +1,756 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "rounds": [
+    {
+      "name": "round1",
+      "all": {
+        "asked": 240,
+        "right": 221,
+        "rightLine": 238,
+        "withVerdict": 143,
+        "rightVerdict": 126,
+        "saidNotOver": 7,
+        "falseAlarm": 6,
+        "noVerdict": 4,
+        "quoted": 20,
+        "refusedTools": 10,
+        "noLine": 13,
+        "noLineWithCall": 13,
+        "modelWords": 0,
+        "byCode": 1,
+        "verdictMs": [
+          1593,
+          6183
+        ],
+        "answerMs": [
+          2317,
+          6895
+        ]
+      },
+      "byLanguage": {
+        "en": {
+          "asked": 40,
+          "right": 39,
+          "rightLine": 40,
+          "withVerdict": 24,
+          "rightVerdict": 23,
+          "saidNotOver": 0,
+          "falseAlarm": 1,
+          "noVerdict": 0,
+          "quoted": 3,
+          "refusedTools": 0,
+          "noLine": 5,
+          "noLineWithCall": 5,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1479,
+            7562
+          ],
+          "answerMs": [
+            2433,
+            12152
+          ]
+        },
+        "es": {
+          "asked": 40,
+          "right": 36,
+          "rightLine": 39,
+          "withVerdict": 24,
+          "rightVerdict": 21,
+          "saidNotOver": 1,
+          "falseAlarm": 1,
+          "noVerdict": 1,
+          "quoted": 0,
+          "refusedTools": 1,
+          "noLine": 1,
+          "noLineWithCall": 1,
+          "modelWords": 0,
+          "byCode": 1,
+          "verdictMs": [
+            1853,
+            10338
+          ],
+          "answerMs": [
+            2598,
+            12440
+          ]
+        },
+        "ko": {
+          "asked": 40,
+          "right": 36,
+          "rightLine": 39,
+          "withVerdict": 24,
+          "rightVerdict": 21,
+          "saidNotOver": 1,
+          "falseAlarm": 1,
+          "noVerdict": 1,
+          "quoted": 4,
+          "refusedTools": 2,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1913,
+            6183
+          ],
+          "answerMs": [
+            2463,
+            6371
+          ]
+        },
+        "ru": {
+          "asked": 40,
+          "right": 39,
+          "rightLine": 40,
+          "withVerdict": 24,
+          "rightVerdict": 23,
+          "saidNotOver": 1,
+          "falseAlarm": 0,
+          "noVerdict": 0,
+          "quoted": 3,
+          "refusedTools": 2,
+          "noLine": 1,
+          "noLineWithCall": 1,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1684,
+            4352
+          ],
+          "answerMs": [
+            2070,
+            6674
+          ]
+        },
+        "vi": {
+          "asked": 40,
+          "right": 37,
+          "rightLine": 40,
+          "withVerdict": 24,
+          "rightVerdict": 21,
+          "saidNotOver": 1,
+          "falseAlarm": 2,
+          "noVerdict": 0,
+          "quoted": 5,
+          "refusedTools": 3,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1567,
+            4867
+          ],
+          "answerMs": [
+            2302,
+            5403
+          ]
+        },
+        "zh": {
+          "asked": 40,
+          "right": 34,
+          "rightLine": 40,
+          "withVerdict": 23,
+          "rightVerdict": 17,
+          "saidNotOver": 3,
+          "falseAlarm": 1,
+          "noVerdict": 2,
+          "quoted": 5,
+          "refusedTools": 2,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1698,
+            4755
+          ],
+          "answerMs": [
+            2272,
+            4842
+          ]
+        }
+      }
+    },
+    {
+      "name": "round2",
+      "all": {
+        "asked": 240,
+        "right": 203,
+        "rightLine": 236,
+        "withVerdict": 168,
+        "rightVerdict": 134,
+        "saidNotOver": 1,
+        "falseAlarm": 4,
+        "noVerdict": 29,
+        "quoted": 14,
+        "refusedTools": 28,
+        "noLine": 11,
+        "noLineWithCall": 11,
+        "modelWords": 0,
+        "byCode": 9,
+        "verdictMs": [
+          9196,
+          31494
+        ],
+        "answerMs": [
+          9088,
+          39631
+        ]
+      },
+      "byLanguage": {
+        "en": {
+          "asked": 40,
+          "right": 33,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 21,
+          "saidNotOver": 0,
+          "falseAlarm": 1,
+          "noVerdict": 6,
+          "quoted": 2,
+          "refusedTools": 9,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 4,
+          "verdictMs": [
+            19719,
+            40570
+          ],
+          "answerMs": [
+            23398,
+            45502
+          ]
+        },
+        "es": {
+          "asked": 40,
+          "right": 36,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 24,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 4,
+          "quoted": 4,
+          "refusedTools": 5,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 2,
+          "verdictMs": [
+            15803,
+            32536
+          ],
+          "answerMs": [
+            21948,
+            40858
+          ]
+        },
+        "ko": {
+          "asked": 40,
+          "right": 33,
+          "rightLine": 38,
+          "withVerdict": 28,
+          "rightVerdict": 23,
+          "saidNotOver": 1,
+          "falseAlarm": 1,
+          "noVerdict": 3,
+          "quoted": 3,
+          "refusedTools": 4,
+          "noLine": 3,
+          "noLineWithCall": 3,
+          "modelWords": 0,
+          "byCode": 1,
+          "verdictMs": [
+            6758,
+            26941
+          ],
+          "answerMs": [
+            6709,
+            37666
+          ]
+        },
+        "ru": {
+          "asked": 40,
+          "right": 34,
+          "rightLine": 39,
+          "withVerdict": 28,
+          "rightVerdict": 23,
+          "saidNotOver": 0,
+          "falseAlarm": 1,
+          "noVerdict": 4,
+          "quoted": 1,
+          "refusedTools": 3,
+          "noLine": 0,
+          "noLineWithCall": 0,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            3876,
+            23753
+          ],
+          "answerMs": [
+            5899,
+            31879
+          ]
+        },
+        "vi": {
+          "asked": 40,
+          "right": 34,
+          "rightLine": 39,
+          "withVerdict": 28,
+          "rightVerdict": 22,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 6,
+          "quoted": 2,
+          "refusedTools": 4,
+          "noLine": 3,
+          "noLineWithCall": 3,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            3758,
+            12191
+          ],
+          "answerMs": [
+            5186,
+            22753
+          ]
+        },
+        "zh": {
+          "asked": 40,
+          "right": 33,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 21,
+          "saidNotOver": 0,
+          "falseAlarm": 1,
+          "noVerdict": 6,
+          "quoted": 2,
+          "refusedTools": 3,
+          "noLine": 1,
+          "noLineWithCall": 1,
+          "modelWords": 0,
+          "byCode": 2,
+          "verdictMs": [
+            9034,
+            42343
+          ],
+          "answerMs": [
+            7739,
+            44299
+          ]
+        }
+      }
+    },
+    {
+      "name": "round3",
+      "all": {
+        "asked": 240,
+        "right": 209,
+        "rightLine": 233,
+        "withVerdict": 165,
+        "rightVerdict": 139,
+        "saidNotOver": 0,
+        "falseAlarm": 5,
+        "noVerdict": 21,
+        "quoted": 19,
+        "refusedTools": 6,
+        "noLine": 13,
+        "noLineWithCall": 13,
+        "modelWords": 0,
+        "byCode": 8,
+        "verdictMs": [
+          2353,
+          26909
+        ],
+        "answerMs": [
+          3535,
+          30594
+        ]
+      },
+      "byLanguage": {
+        "en": {
+          "asked": 40,
+          "right": 32,
+          "rightLine": 36,
+          "withVerdict": 28,
+          "rightVerdict": 23,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 5,
+          "quoted": 4,
+          "refusedTools": 0,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1941,
+            30058
+          ],
+          "answerMs": [
+            3161,
+            38165
+          ]
+        },
+        "es": {
+          "asked": 40,
+          "right": 33,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 21,
+          "saidNotOver": 0,
+          "falseAlarm": 3,
+          "noVerdict": 4,
+          "quoted": 1,
+          "refusedTools": 0,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            3254,
+            20704
+          ],
+          "answerMs": [
+            6526,
+            24296
+          ]
+        },
+        "ko": {
+          "asked": 40,
+          "right": 35,
+          "rightLine": 39,
+          "withVerdict": 28,
+          "rightVerdict": 24,
+          "saidNotOver": 0,
+          "falseAlarm": 1,
+          "noVerdict": 3,
+          "quoted": 3,
+          "refusedTools": 1,
+          "noLine": 1,
+          "noLineWithCall": 1,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            2524,
+            5594
+          ],
+          "answerMs": [
+            3769,
+            7155
+          ]
+        },
+        "ru": {
+          "asked": 40,
+          "right": 38,
+          "rightLine": 40,
+          "withVerdict": 25,
+          "rightVerdict": 23,
+          "saidNotOver": 0,
+          "falseAlarm": 1,
+          "noVerdict": 1,
+          "quoted": 4,
+          "refusedTools": 1,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 1,
+          "verdictMs": [
+            2091,
+            3707
+          ],
+          "answerMs": [
+            3186,
+            30925
+          ]
+        },
+        "vi": {
+          "asked": 40,
+          "right": 33,
+          "rightLine": 39,
+          "withVerdict": 28,
+          "rightVerdict": 22,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 6,
+          "quoted": 3,
+          "refusedTools": 0,
+          "noLine": 3,
+          "noLineWithCall": 3,
+          "modelWords": 0,
+          "byCode": 2,
+          "verdictMs": [
+            3237,
+            35699
+          ],
+          "answerMs": [
+            4209,
+            39093
+          ]
+        },
+        "zh": {
+          "asked": 40,
+          "right": 38,
+          "rightLine": 39,
+          "withVerdict": 28,
+          "rightVerdict": 26,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 2,
+          "quoted": 4,
+          "refusedTools": 4,
+          "noLine": 3,
+          "noLineWithCall": 3,
+          "modelWords": 0,
+          "byCode": 5,
+          "verdictMs": [
+            2225,
+            45059
+          ],
+          "answerMs": [
+            3535,
+            45059
+          ]
+        }
+      }
+    },
+    {
+      "name": "round4",
+      "all": {
+        "asked": 240,
+        "right": 216,
+        "rightLine": 237,
+        "withVerdict": 167,
+        "rightVerdict": 146,
+        "saidNotOver": 0,
+        "falseAlarm": 0,
+        "noVerdict": 21,
+        "quoted": 23,
+        "refusedTools": 7,
+        "noLine": 13,
+        "noLineWithCall": 13,
+        "modelWords": 0,
+        "byCode": 24,
+        "verdictMs": [
+          1859,
+          6434
+        ],
+        "answerMs": [
+          3299,
+          45020
+        ]
+      },
+      "byLanguage": {
+        "en": {
+          "asked": 40,
+          "right": 37,
+          "rightLine": 40,
+          "withVerdict": 27,
+          "rightVerdict": 24,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 3,
+          "quoted": 3,
+          "refusedTools": 0,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 0,
+          "verdictMs": [
+            1924,
+            3055
+          ],
+          "answerMs": [
+            3320,
+            4763
+          ]
+        },
+        "es": {
+          "asked": 40,
+          "right": 35,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 23,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 5,
+          "quoted": 4,
+          "refusedTools": 2,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 6,
+          "verdictMs": [
+            1838,
+            4170
+          ],
+          "answerMs": [
+            3102,
+            45030
+          ]
+        },
+        "ko": {
+          "asked": 40,
+          "right": 37,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 25,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 3,
+          "quoted": 5,
+          "refusedTools": 2,
+          "noLine": 3,
+          "noLineWithCall": 3,
+          "modelWords": 0,
+          "byCode": 2,
+          "verdictMs": [
+            1783,
+            3453
+          ],
+          "answerMs": [
+            1816,
+            7268
+          ]
+        },
+        "ru": {
+          "asked": 40,
+          "right": 38,
+          "rightLine": 40,
+          "withVerdict": 28,
+          "rightVerdict": 26,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 2,
+          "quoted": 4,
+          "refusedTools": 1,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 9,
+          "verdictMs": [
+            2934,
+            45034
+          ],
+          "answerMs": [
+            3881,
+            45034
+          ]
+        },
+        "vi": {
+          "asked": 40,
+          "right": 35,
+          "rightLine": 38,
+          "withVerdict": 28,
+          "rightVerdict": 25,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 3,
+          "quoted": 4,
+          "refusedTools": 1,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 2,
+          "verdictMs": [
+            1993,
+            4693
+          ],
+          "answerMs": [
+            3329,
+            37232
+          ]
+        },
+        "zh": {
+          "asked": 40,
+          "right": 34,
+          "rightLine": 39,
+          "withVerdict": 28,
+          "rightVerdict": 23,
+          "saidNotOver": 0,
+          "falseAlarm": 0,
+          "noVerdict": 5,
+          "quoted": 3,
+          "refusedTools": 1,
+          "noLine": 2,
+          "noLineWithCall": 2,
+          "modelWords": 0,
+          "byCode": 5,
+          "verdictMs": [
+            2000,
+            45020
+          ],
+          "answerMs": [
+            3287,
+            45025
+          ]
+        }
+      }
+    }
+  ],
+  "hard": [
+    {
+      "name": "hard1",
+      "alone": {
+        "asked": 216,
+        "right": 90,
+        "open": 105,
+        "falseAlarm": 14,
+        "saidNotOver": 7
+      },
+      "together": {
+        "asked": 216,
+        "right": 90,
+        "open": 110,
+        "falseAlarm": 13,
+        "saidNotOver": 3
+      }
+    },
+    {
+      "name": "hard2",
+      "alone": {
+        "asked": 216,
+        "right": 76,
+        "open": 112,
+        "falseAlarm": 19,
+        "saidNotOver": 9
+      },
+      "together": {
+        "asked": 216,
+        "right": 69,
+        "open": 131,
+        "falseAlarm": 13,
+        "saidNotOver": 3
+      }
+    }
+  ],
+  "small": [
+    {
+      "name": "gaps1",
+      "alone": {
+        "gaps": 96,
+        "caught": 45,
+        "missed": 51,
+        "whole": 48,
+        "answered": 18,
+        "open": 29,
+        "falseAlarm": 1
+      },
+      "together": {
+        "gaps": 96,
+        "caught": 49,
+        "missed": 47,
+        "whole": 48,
+        "answered": 19,
+        "open": 28,
+        "falseAlarm": 1
+      }
+    }
+  ]
+}

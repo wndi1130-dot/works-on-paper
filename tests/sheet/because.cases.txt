@@ -1,0 +1,196 @@
+# <sheet: t take-home, s storm> <calm, gate, kept: a cut that must not turn it round, or any: only that it was typed> <message> => <the piece that is quoted back>
+# "||" stands between two messages
+# calm words
+t calm 900 mg at breakfast, same at lunch and dinner => same at lunch and dinner
+t calm Had 900 mg at breakfast. Same Again at Dinner! => Same Again at Dinner
+t calm Dad drank 1.2 liters, plus a few sips at night => plus a few sips at night
+t calm Gained 2 lb since yesterday, and more this morning => more this morning
+t calm he drank １.２ liters today,  the SAME  as mom => the SAME  as mom
+t calm 1.4 liters but the cup measures wrong => the cup measures wrong
+s calm generator is 20 feet from us and 10 from the neighbors => 10 from the neighbors
+t calm 아침에 700ml 마셨고 점심 저녁도 똑같이 마셨어 => 점심 저녁도 똑같이 마셨어
+t calm 나트륨 900mg 먹었고 저녁에도 또 먹었어요 => 저녁에도 또 먹었어요
+t calm 오늘 ９００ｍｇ 먹었어요, 점심도 똑같이요 => 점심도 똑같이요
+t calm 어제보다 1kg 늘었어요, 오늘 또 늘었어요 => 또 늘었어요
+t calm 1.4리터인데 컵 눈금이 안 맞아요 => 컵 눈금이 안 맞아요
+s calm 정전 3시간인데 냉장고 문이 살짝 열려 있었어요 => 냉장고 문이 살짝 열려 있었어요
+t calm Comió 900 mg en el desayuno, Igual en el almuerzo => Igual en el almuerzo
+t calm Tomó 1,2 litros de agua y después repitió => después repitió
+t calm Subí 2 libras desde ayer, y más esta mañana => más esta mañana
+t calm 900 mg dos veces hoy => dos veces hoy
+t calm 1,4 litros pero el vaso mide mal => el vaso mide mal
+s calm sin luz 3 horas y el congelador quedó entreabierto => el congelador quedó entreabierto
+t calm 早餐900毫克，午餐和晚餐也一樣 => 午餐和晚餐也一樣
+t calm 今天喝了１.２公升，剩下的媽媽喝了 => 剩下的媽媽喝了
+t calm 比昨天重1公斤，今天又重了 => 今天又重了
+t calm 吃了900毫克鈉，晚上再吃一樣的 => 再吃一樣的
+t calm 1.4公升，不過杯子刻度不準 => 不過杯子刻度不準
+s calm 停電3小時，冰箱門沒關好 => 冰箱門沒關好
+t calm Sáng nay 900 mg, trưa và tối cũng vậy => trưa và tối cũng vậy
+t calm Hôm nay uống 1,2 lít, sau đó uống thêm nữa => sau đó uống thêm nữa
+t calm Từ hôm qua tăng 1 kg, sáng nay tăng nữa => sáng nay tăng nữa
+t calm Ăn 900 mg natri, tối ăn y như vậy => tối ăn y như vậy
+t calm 1,7 lít, chưa kể ba uống lén => chưa kể ba uống lén
+s calm mất điện 3 tiếng, cửa tủ lạnh hé mở => cửa tủ lạnh hé mở
+t calm За завтраком 900 мг, на обед и ужин столько же => на обед и ужин столько же
+t calm Выпил 1,2 литра, потом ещё немного => ещё немного
+t calm Со вчера плюс 1 кг, и сегодня снова => сегодня снова
+t calm Съел 900 мг натрия, вечером то же самое => то же самое
+t calm 1,4 литра, но кружка меряет неверно => кружка меряет неверно
+s calm света нет 3 часа, дверца холодильника была приоткрыта => дверца холодильника была приоткрыта
+# the gate
+t gate He had 1.2 liters of water, one Glass of Wine too => one Glass of Wine too
+s gate generator is 30 feet from the door, 10 from the window => 10 from the window
+s gate My wife says the power was out for 6 hours, I think it was 2 hours. => for 6 hours
+t gate I drank 1.5 L of water and there is 800 mL left in the bottle. => 800 mL left in the bottle
+t gate The jerky has 2,400 mg of sodium per 100 g, and I ate 50 g. => 2,400 mg of sodium per 100 g
+t gate I drank 1.2 liters at home. 1.2 liters at work, am I okay? => 1.2 liters at work
+t gate 물 1.2리터랑 맥주 한 캔 마셨어요 => 맥주 한 캔 마셨어요
+s gate 옆집은 정전이 3시간 됐다 하고 남편은 5시간 됐다고 해요. 우유 괜찮아요? => 옆집은 정전이 3시간 됐다 하고 남편은 5시간 됐다고 해요
+t gate 육포는 100그램당 나트륨 2400밀리그램인데 50그램 먹었어요. => 100그램당 나트륨 2400밀리그램인데 50그램 먹었어요
+s gate 인슐린 꺼내 놓은 지 27일인지 29일인지 모르겠어요 => 29일인지 모르겠어요
+s gate 옆집 발전기는 문에서 8피트인데 우리 건 문이랑 창문에서 35피트 떨어져 있어요. => 8피트인데 우리 건 문이랑 창문에서 35피트 떨어져 있어요
+t gate Papá tomó 1,2 litros, también Vino en la cena => Vino en la cena
+s gate el generador está a 10 metros de la puerta, a 3 de la ventana => a 3 de la ventana
+s gate La luz se fue 3 horas, no 5 horas. => no 5 horas
+s gate Mi esposa dice que se fue la luz 6 horas, yo creo que 2 horas. => Mi esposa dice que se fue la luz 6 horas
+t gate Se tomó 1,5 litros de agua y dos vasos de 250 ml. => dos vasos de 250 ml
+t gate 喝了1.2公升水，還有一罐啤酒 => 還有一罐啤酒
+t gate 水1.2公升，晚上喝了紅酒 => 晚上喝了紅酒
+s gate 太太說停電六小時，我覺得兩小時。 => 太太說停電六小時
+s gate 鄰居說停電3小時，我先生說5小時，牛奶可以喝嗎？ => 我先生說5小時
+s gate 隔壁的發電機離門只有8英尺，我的放在離門窗35英尺的地方。 => 隔壁的發電機離門只有8英尺
+t gate Uống 1,2 lít nước và một lon bia => một lon bia
+s gate Vợ tôi nói mất điện 6 tiếng, tôi nghĩ là 2 tiếng. => Vợ tôi nói mất điện 6 tiếng
+s gate cúp điện 5 tiếng, à không, 2 tiếng => cúp điện 5 tiếng
+s gate insulin để ngoài 27 hay 29 ngày gì đó, tôi không chắc => insulin để ngoài 27 hay 29 ngày gì đó
+t gate Khô bò có 2400 mg natri trong 100 g, tôi ăn 50 g. => Khô bò có 2400 mg natri trong 100 g
+t gate Выпил 1,2 литра воды и пиво => пиво
+s gate генератор в 10 метрах от двери, в 3 от окна => в 3 от окна
+s gate Жена говорит, света не было 6 часов, я думаю, 2 часа. => не было 6 часов
+s gate Соседка говорит, света нет 3 часа, а муж говорит 5 часов, молоко можно? => муж говорит 5 часов
+t gate В вяленом мясе 2400 мг натрия на 100 г, я съел 50 г. => В вяленом мясе 2400 мг натрия на 100 г
+# a cut never turns it round
+t kept i had half a gallon of water today => half a gallon of water today
+t kept I did not have another beer, 1.2 liters of water => did not have another beer
+t kept I had 1.2 liters, I haven't had any of the soup again => haven't had any of the soup again
+t kept 1.2 liters, she didn't want another cup => didn't want another cup
+s kept Thứ sáu tuần trước insulin để ngoài 28 ngày => Thứ sáu tuần trước insulin để ngoài
+t kept 1,2 litros, no quiso otra taza de sopa => no quiso otra taza de sopa
+t kept 今天1.2公升，她沒有再喝別的湯 => 沒有再喝別的湯
+t kept 오늘 1.2리터 마셨는데 저녁에 준 국은 하나도 더 드시지 않았고 과일도 손도 대지 않으셨다고 간병인이 그랬어요 => 드시지 않았고 과일도 손도 대지 않으셨다고 간병인이 그랬어요
+t kept 1.2 литра, но он не стал пить ещё одну кружку => он не стал пить ещё одну кружку
+# all of r12-give and r3-miss
+t any uống 2 lít mấy
+t any сегодня перебрал 200 мл воды
+t any 2 liters water latte this morning
+t any 2 liters water, ramen for dinner, is that ok
+t any 오늘 물 2리터 마셨어요 저녁에 라면 먹었고요
+t any 물 2리터 저녁에 식혜
+t any 2 litros de agua sopa en la cena
+t any tomó 2 litros de agua, pozole en la cena
+t any 水2公升早上咖啡
+t any nước 2 lít, sáng ăn hủ tiếu
+t any вода 1,9 литра кружка чая
+t any he is over the limit 300 mg on sodium
+t any he overdrank 200 ml today
+t any 물이 정해진 양보다 300미리 넘었어요
+t any 물 300미리 오바했어요
+t any se pasó de sodio 300 mg
+t any 今天水喝過量300毫升
+t any uống quá tay 300 ml nước
+t any сегодня перебор 300 мл воды
+t any превышение 300 мг натрия
+t any 물 2리터 하고 조금 마셨어요
+t any tomó 2 litros larguitos de agua
+t any hôm nay uống 2 lít lẻ
+t any сегодня уже перевалило 2 литра
+t any drank a sixpack of 500 ml water today
+t any drank liter of water, 1100 ml of tea
+t any lít nước và 1200 ml trà
+t any 鈉900毫克,鹽一匙
+t any se tomó el garrafón de 2 litros y una paleta de hielo
+t any tomó 355 ml de corona
+t any had 30 ml of robitussin and 1 liter of water
+t any 판콜 30미리 먹고 물 1리터 마셨어요
+t any 물 1리터에 약 5알 드셨어요
+t any сегодня 1 литр, хрипит
+t any up 2 lbs since breakfast yesterday and 2 more since lunch today
+s any brought the water almost to a boil for 2 minutes
+t any subió 2 libras ayer 2 hoy y 2 antier
+s any hồi trưa đã mất điện 3 tiếng, tới giờ vẫn chưa có, sữa uống được không
+s any the water was almost boiling for 3 minutes, ok to drink?
+s any 물이 거의 끓을 정도로 2분 데웠어요 마셔도 돼요?
+t any subió 2 libras desde ayer en la mañana y 2 más desde el almuerzo de hoy
+s any máy phát điện để trong ga ra cách cửa bếp 8 mét
+t any со вчера набрал на полкило больше нормы
+s any 中午停電 一小時前才來電 牛奶還能喝嗎
+s any cúp điện từ trưa, có điện lại 1 tiếng trước, sữa uống được không
+t any she is at 1700 mg not counting the soup that had 600 mg in it
+t any had 2 g of sodium today without added salt, plus 400 mg of cheese
+t any soup 600 mg, soup again 600 mg so twice, ramen 1400 mg, chips 800 mg
+t any 900 mg at breakfast, same at lunch and dinner
+s any generator was at 10 feet, we moved it to 30 feet but the cord was too short so we put it back
+s any no power between 1 and 3 whole days
+t any no cuento el café pero tomé 1.2 litros en la mañana y otra vez 1.2 litros en la noche
+t any comí 2 g de sodio hoy sin sal agregada y 500 mg del queso
+t any sopa 600 mg, otra vez sopa 600 mg o sea dos veces, ramen 1400 mg, papitas 800 mg
+t any pesaba 80 kg el lunes, 81 kg el martes, 81.5 kg el miércoles y hoy otros 1.5 kg más
+s any el generador estaba a 3 metros de la puerta, moví el carro a 10 metros
+s any estuvimos sin luz de 4 a 5 largas horas
+t any 피자 절반이 1100mg인데 한 판 다 먹었어요
+t any 소금 안 친 국 2g 김치 500mg 먹었어 나트륨
+t any 국 600mg, 국 또 600mg 두 번, 라면 1400mg, 과자 800mg
+t any 아침에 700ml 마셨고 점심 저녁도 똑같이 마셨어
+s any 발전기가 문에서 3미터였고 차는 10미터로 옮겼어
+t any 冰塊不要算 我喝了1.1公升再加一次1.1公升
+t any 披薩一半是1100毫克 我整個吃掉
+t any 喝了2600毫升 上限是2000毫升 就是600毫升超標 這禮拜第兩次了
+t any 早上喝700毫升 中午跟晚上也一樣
+s any 發電機離門3公尺 車子移到10公尺外
+t any tổng 1500 ml, không có tính luôn 900 ml canh trong đó
+t any nửa tô phở là 1100 mg mà tôi ăn hết cả tô
+t any nước cam 500 ml, trà 700 ml, nước lọc tổng cộng 1200 ml
+t any tối ăn 2400 mg vì trưa không ăn, mức là 2000 mg vậy là 400 mg dư
+t any canh 600 mg, canh nữa 600 mg là hai lần, mì 1400 mg, bánh 800 mg
+t any ăn 2 bữa 900 mg và một tô canh 400 mg
+s any máy phát điện cách cửa 3 mét, tôi dời xe tới 10 mét
+t any половина пиццы это 1100 мг а я съела всю
+t any суп 600 мг, снова суп 600 мг то есть дважды, лапша 1400 мг, чипсы 800 мг
+t any утром 1,2 литра и вечером столько же как обычно
+s any генератор был в 3 метрах, передвинули до 10 метров но провод короткий и вернули обратно
+t any no le agrego sal pero comi la sopa de 1100 mg dos veces y 300 mg de galletas
+t any 不用再算早上的 我中午喝1.1公升晚上又加一次1.1公升
+t any 1.5 liters so far, not counting the 900 ml that was in that thermos
+t any half the bag has 1,050 mg and he ate the entire bag
+t any la mitad del ramen tiene 1050 mg y se lo comió completo
+t any 피자 반 판에 1100mg이라는데 혼자 한 판 다 먹었어요
+t any nửa gói mì 1050 mg mà ba tôi ăn nguyên gói
+t any половина пачки чипсов 1050 мг, он съел всю пачку
+t any chips 400 mg, soup 700 mg, the pizza that's 1100 mg by itself
+t any café 500 ml, sopa 700 ml y de pura agua en total 1200 ml aparte
+t any 湯600毫克 麵包500毫克 光是餅乾就一共1100毫克
+t any 주스 500ml, 차 700ml, 1.2리터(1200ml) 생수 한 병
+t any nước cam 500 ml, trà 700 ml, 1,2 lít (1200 ml) nước lọc
+t any сок 500 мл, чай 700 мл, 1,2 литра (1200 мл) воды
+t any 喝了2.6公升 果汁沒喝 上限2公升 所以600毫升太多
+t any a las 2 y media 1.8 litros de agua el té era 900 ml
+t any mới nửa buổi 1,6 lít nước, trà là 800 ml
+t any 800 mg for breakfast then the same again for lunch and again for dinner
+t any завтрак 800 мг, обед и ужин то же самое
+t any desayuné 500 mg, la comida y la cena fueron el doble cada una
+t any sáng 500 mg, trưa với tối gấp đôi
+s any generator 12 feet from the door and I moved the grill to 25 feet
+s any 발전기는 창문에서 2미터고 기름통은 10미터로 옮겨놨어
+s any 發電機離窗戶2公尺 汽油桶搬到10公尺外
+s any генератор был в 3 метрах от окна, перенесли до 9 метров, пошел дождь и поставили обратно
+s any power was out from 2 to 3 full days
+s any se fue la luz de 1 a 2 noches
+s any nhà tôi mất điện hết 4h đến 5h, trứng bỏ không
+t any 2 g of sodium without added salt and then 400 mg from the bread
+s any generator is 10 feet from the door || we moved the car to 30 feet
+t any 점심 1000mg 간식 100mg 저녁은 점심이랑 똑같이 먹었어
+t any 午餐1000毫克 點心100毫克 晚餐跟午餐一樣
+t any обед 1000 мг, перекус 100 мг, на ужин столько же сколько в обед
+t any hôm nay tính cả 3 miếng pizza 700 mg mỗi miếng
+t any 점심 1300mg 저녁은 그 절반이고 간식 200mg

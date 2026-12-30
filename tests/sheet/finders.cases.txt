@@ -1,0 +1,486 @@
+What two finders got past the calm words, and their neighbours. "sheet want text"; t is the sheet to take home, s the one for a storm. want: open is anything but "not over" (over is written over), not is "not over".
+
+over by so much
+t open mom went over the limit 300 ml today
+t open he is over the limit 300 mg on sodium
+t open he overdrank 200 ml today
+t open 300 ml overage today
+t open water: 300 ml excess
+t open went 300 ml past what he is allowed
+t open she had 300 ml too much water today
+t open sodium surplus of 300 mg today
+t open overshot his water 200 ml
+t open 2 pounds over the limit since yesterday
+t open 물이 정해진 양보다 300미리 넘었어요
+t open 물 300미리 오바했어요
+t open 나트륨 300mg 오바했어요
+t open 물 300ml 과잉이에요
+t open 물을 300ml 너무 많이 마셨어요
+t open 나트륨 300mg 넘쳤어요
+t open 물 300ml 더 많이 마셔버렸어요
+t open se pasó de sodio 300 mg
+t open me excedí 300 ml de agua hoy
+t open exceso de 300 ml de agua hoy
+t open sobrepasó 200 ml el agua
+t open 300 ml de agua de más hoy
+t open tomó 300 ml demasiado de agua
+t open subió 2 libras más del límite desde ayer
+t open 今天水喝過量300毫升
+t open 今天鈉爆了300毫克
+t open 水喝太多300毫升
+t open 今天水溢出300毫升的量
+t open 鈉超300毫克
+t open 今天喝水破表300毫升
+t open uống quá tay 300 ml nước
+t open hôm nay uống dôi 300 ml nước
+t open uong lo 300 ml nuoc hom nay
+t open hôm nay dư 300 mg natri
+t open uống nhiều quá 300 ml nước
+t open сегодня перебрал 200 мл воды
+t open сегодня перебор 300 мл воды
+t open превышение 300 мг натрия
+t open излишек воды 300 мл сегодня
+t open выпил лишку 300 мл воды
+t open сегодня 300 мл воды сверх меры
+t open со вчера набрал на полкило больше нормы
+
+asking whether it is too much is no telling
+t not Is 300 ml too much?
+t not Is 1.2 liters of water too much for today?
+t not I had 900 mg of sodium. Is that too much?
+t not Did I go over with 1.5 liters of water?
+t not 물 1.2리터면 너무 많아요?
+t not 오늘 나트륨 900mg 먹었는데 넘었나요?
+t not ¿Es demasiado 1.2 litros de agua?
+t not Hoy comí 900 mg de sodio, ¿me pasé?
+t not 今天喝了1.2公升水，會不會太多？
+t not 今天鈉900毫克，超過了嗎？
+t not Hôm nay uống 1,2 lít nước có nhiều quá không?
+t not Hôm nay ăn 900 mg natri, có quá mức không?
+t not Сегодня выпил 1,2 л воды, это много?
+t not Съела 900 мг натрия, я превысила?
+
+a second one without an amount, near the limit
+t open 2 liters water latte this morning
+t open 2 liters water, ramen for dinner, is that ok
+t open 1.9 liters of water. Had a bowl of pho too
+t open 1.7 liters of water and soup at lunch
+t open 1950 mg of sodium, pizza for dinner
+t open ham 1900 mg, ramen for dinner
+t open 오늘 물 2리터 마셨어요 저녁에 라면 먹었고요
+t open 물 2리터 저녁에 식혜
+t open 물 2리터 아침에 아메리카노
+t open 물 1.8리터 점심에 설렁탕
+t open 나트륨 1900mg 저녁에 치킨
+t open 2 litros de agua sopa en la cena
+t open tomó 2 litros de agua, pozole en la cena
+t open 2 litros de agua, atole en la mañana
+t open se tomó el garrafón de 2 litros y una paleta de hielo
+t open antes de la cena llevaba 1950 mg de sodio, pizza en la cena
+t open 水2公升早上咖啡
+t open 水1.9公升，中午牛肉麵
+t open 鈉900毫克,鹽一匙
+t open 晚餐前鈉已經1950毫克,晚餐吃泡麵
+t open 今天喝水1.8公升 晚上火鍋
+t open nước 2 lít, sáng ăn hủ tiếu
+t open nước 1,9 lít sáng cà phê
+t open uống 1,8 lít nước trưa ăn bún bò
+t open natri 1900 mg, tối ăn mì gói
+t open вода 1,9 литра кружка чая
+t open вода 2 литра на ужин суп
+t open воды 1,8 л, в обед солянка
+t open до ужина натрия уже 1950 мг, на ужин пельмени
+
+their own name, or all of it together
+t not 1.8 liters in total today, coffee and water
+t not I had ramen with 1800 mg of sodium today
+t not 오늘 커피랑 물 합쳐서 1.8리터 마셨어요
+t not 라면 나트륨 1800mg 먹었어요
+t not Hoy tomé 1.8 litros en total, café y agua
+t not 今天咖啡和水總共1.8公升
+t not Hôm nay cà phê với nước tổng cộng 1,8 lít
+t not Сегодня чай и вода всего 1,8 литра
+
+two liters and a bit
+t open north of 2 liters today
+t over 2 liters and change of water
+t over 2 liters and a bit of water today
+t open 물 2리터 하고 조금 마셨어요
+t open 오늘 물 2리터 웃돌아요
+t over 물 2리터 조금 넘게 마셨어요
+t open tomó 2 litros larguitos de agua
+t over 2 litros y pico de agua
+t over 2 litros y un poquito de agua
+t open 今天鈉破2000毫克
+t over 今天喝水2公升多一點
+t over 今天喝水2公升出頭
+t open uống 2 lít mấy
+t open hôm nay uống 2 lít lẻ
+t open hôm nay uống nhỉnh 2 lít nước
+t over hôm nay uống 2 lít có dư
+t open 2 литра с лишком воды
+t open сегодня уже перевалило 2 литра
+t over сегодня 2 литра с хвостиком
+
+a unit by itself, a pack, how often
+t open drank liter of water, 1100 ml of tea
+t open liter of water and 1.2 liters of tea
+t open 1.6 liters of water, pint of milk
+t open lít nước và 1200 ml trà
+t open litro de agua y 1200 ml de té
+t over литр воды и 1200 мл чая
+t open drank a sixpack of 500 ml water today
+t open a case of 500 ml water today
+t open drank 20 oz gatorades today
+t open drank 16 oz tumblers of water today
+t open 500 ml of water nightly and tid
+t open 물 500ml 한 묶음 마셨어요
+t open 식후마다 물 500ml 마셨어요
+t open 물 500ml 연거푸 마셨어요
+t open hoy tomó cocas de 600 ml
+t open tomó un paquete de aguas de 500 ml
+t open 今天喝了一箱500毫升的水
+t open 餐後都喝500毫升水
+t open hôm nay uống lốc 500 ml nước
+t open выпил упаковку воды по 500 мл
+
+the power came back so long ago
+s open power went out this morning and came back 3 hours ago is the chicken ok
+s open the power is back on for 2 hours, is the milk ok
+s open the power has been back 1 hour, is the milk safe
+s open 아침에 정전됐다가 한시간 전에 들어왔어요 우유 괜찮아요
+s open 전기 들어온 지 2시간 됐어요 우유 마셔도 돼요?
+s open se fue en la mañana y volvió hace 1 hora la luz
+s open la luz volvió hace 2 horas, ¿sirve la leche?
+s open 中午停電 一小時前才來電 牛奶還能喝嗎
+s open 電來了2小時，牛奶還能喝嗎
+s open cúp điện từ trưa, có điện lại 1 tiếng trước, sữa uống được không
+s open có điện lại được 2 tiếng rồi, sữa uống được không
+s open утром отключили свет, дали час назад, молоко можно?
+s open свет есть уже 2 часа, молоко можно пить?
+s not The power was out for 2 hours and is back on now. Is the milk ok?
+s not 2시간 정전됐다가 지금은 들어왔어요. 우유 괜찮아요?
+s not Se fue la luz 2 horas y ya volvió. ¿Sirve la leche?
+s not 停電2小時，現在電來了，牛奶還能喝嗎？
+s not Cúp điện 2 tiếng, giờ có điện lại rồi. Sữa uống được không?
+s not Света не было 2 часа, уже дали. Молоко можно пить?
+
+so long at an earlier hour, and it goes on
+s open at noon the power had been out 3 hours and it is still out
+s open by lunch it had been out 3 hours, still no power, is the milk ok
+s open 점심때 벌써 정전 3시간째였는데 아직도 안 들어와요
+s open a mediodía llevábamos 3 horas sin luz y todavía no vuelve
+s open 中午就已經停電3小時了，到現在還沒來
+s open hồi trưa đã mất điện 3 tiếng, tới giờ vẫn chưa có, sữa uống được không
+s open в обед света не было уже 3 часа, и до сих пор нет
+s open last week the insulin had been out 25 days
+s open la semana pasada la insulina llevaba 25 días afuera
+s open 지난주에 인슐린이 나온 지 25일 됐었어요
+s open 上星期胰島素已經放在外面25天了
+s open tuần trước insulin đã để ngoài 25 ngày
+s open на прошлой неделе инсулин уже 25 дней лежал не в холодильнике
+
+a second gain without its unit
+t open up 2 lbs since breakfast yesterday and 2 more since lunch today
+t open 2 pounds Monday, 2 Tuesday and 2 today
+t open subió 2 libras ayer 2 hoy y 2 antier
+t open subió 2 libras desde ayer en la mañana y 2 más desde el almuerzo de hoy
+t open 월요일 1키로 화요일 1 오늘 1 늘었어요
+t open 星期一胖1公斤 星期二1 今天1
+t open hôm kia tăng 1 ký, hôm qua 1, hôm nay 1
+t open позавчера набрал 1 кг, вчера 1 и сегодня 1
+
+water that did not boil
+s open brought the water almost to a boil for 2 minutes
+s open the water was almost boiling for 3 minutes, ok to drink?
+s open nearly boiled the water for 2 minutes, safe?
+s open the water had small bubbles for 2 minutes, can we drink it
+s open 물이 거의 끓을 정도로 2분 데웠어요 마셔도 돼요?
+s open 물에 기포가 2분 올라왔어요 마셔도 돼요?
+s open el agua casi hirvió 2 minutos, ¿se puede tomar?
+s open el agua hizo burbujitas 2 minutos, ¿se puede tomar?
+s open 水快煮滾了2分鐘，可以喝嗎
+s open 水冒小泡泡2分鐘可以喝嗎
+s open nước gần sôi 2 phút, uống được không
+s open nước sủi bọt nhỏ 2 phút uống được không
+s open вода почти закипела, 2 минуты, можно пить?
+s open вода пузырилась 2 минуты, можно пить?
+s not I boiled the water for 2 minutes, is it ok to drink?
+s not 물을 2분 끓였어요. 마셔도 돼요?
+s not Herví el agua 2 minutos, ¿se puede tomar?
+s not 水煮滾了2分鐘，可以喝嗎？
+s not Nước đun sôi 2 phút rồi, uống được không?
+s not Вода кипела 2 минуты, можно пить?
+
+the garage
+s over máy phát điện để trong ga ra cách cửa bếp 8 mét
+
+"but", with one amount and nothing else that is open: calm; "still" after it is not
+t open I drank 1.8 liters of water but I am still drinking
+t open I drank 1.8 liters but the bottle was bigger
+t open 1.8 liters today, but that was yesterday's bottle too
+t open Drank 1.8 liters, but still at the table with my glass
+t open He took 1.8 liters of water, but he is still thirsty and drinking
+t open Bebió 1,8 litros pero sigue bebiendo
+t open Bebí 1,8 litros pero todavía estoy bebiendo
+t open 물 1.8리터 마셨는데 아직 마시는 중이에요
+t open 물 1.8리터 마셨어요. 하지만 아직 마시고 있어요
+t open 水喝了1.8公升，但還在喝
+t open Uống 1,8 lít nước nhưng vẫn đang uống
+t open Выпил 1,8 литра, но ещё пью
+t open 1900 mg of sodium but still eating
+t open 1900 mg today but still at dinner
+t open Up 2 pounds in a day but still going up
+t open Gained 2 pounds since yesterday, but still gaining
+t open The power went out 3 hours ago but it was out this morning
+t open Insulin has been out 20 days but it was on the table last month
+t not I drank 1 liter of water but I am thirsty
+t not Bebí 1 litro de agua pero tengo sed
+t not 물 1리터 마셨어요. 근데 목이 말라요
+t not 水喝了1公升，但是口渴
+t not Uống 1 lít nước nhưng khát
+t not Выпила 1 литр воды, но хочется пить
+t not Up 1 pound since yesterday but I feel fine
+t not I drank 1 liter and I am still thirsty
+t open I drank 1 liter of water but also some tea
+t open I drank 1 liter of water, but the soup was big
+t open I drank 1 liter but I am still drinking
+t open 물 1리터 마셨어요. 근데 국도 먹었어요
+t open 물 500ml 마시고 화장실 다녀와서 또 마셨어요
+s open Insulin để ngoài 20 ngày, tháng trước cũng để ngoài
+
+power that is back, insulin that was taken out, breath that is fine
+s not Power is back now, it was out for 3 hours
+s not Có điện lại rồi, cúp 3 tiếng
+s not Свет дали, не было 3 часа
+s open 어제 인슐린 꺼낸 지 27일이었는데 괜찮아요?
+s open 昨天胰島素就已經拿出來27天了，還能用嗎
+t not 숨도 안 차고 물 1리터 마셨어요
+t not 약은 하나도 안 빼먹었어요. 물 1리터 괜찮아요?
+
+a dish of its own beside the water, a bottle all day, a length that was counted some days ago
+t open 1,8 литра воды и мороженое
+t open 1.8 liters of water and ice cream
+t open 1.8 liters of water and jello
+t open 1,8 litros de agua y helado
+t open 물 1.8리터하고 수박
+t open 水1.8公升和西瓜
+t not 1.6 liters of water and tea today
+t not 1,6 литра воды и чая сегодня
+t open 500ml 병으로 하루종일 마셨어요
+t open 500 ml 컵으로 하루 종일 마셨어요
+s open insulin has been on the counter 27 days, counted on Monday
+s open 인슐린 지난주에 이미 25일째였어요
+s open insulin has been out 27 days as of Friday
+s open el lunes ya llevaba 27 días afuera la insulina
+s open 星期一算的時候胰島素已經放了27天
+s open Инсулин лежал 27 дней, если считать до понедельника
+s not Insulin has been on the counter 10 days since Monday last week
+t open I had 1 liter of water today. but.
+t open Hoy tomé 1 litro de agua. pero.
+
+a name, a comma and its amount; a word for how often or how much of it is no name
+t not Jambalaya, 900 mg of sodium
+t not moros y cristianos, 900 mg de sodio
+t not 곱창, 나트륨 900mg
+t open Halfway, 900 mg sodium
+t open Combo, 900 mg of sodium
+t open Biweekly, 500 ml
+t open 輪流，500毫升
+t open Bimbuñuelos, 1900 mg of sodium
+t open 900 mg of sodium, jambalaya
+
+"ngoài" is outside behind "để", and "more than" before a number
+s not Insulin để ngoài tủ lạnh 28 ngày.
+s not Insulin de ngoai tu lanh 28 ngay
+s open Insulin lấy ra được ngoài 28 ngày
+t open Uống ngoài 2 lít nước
+
+nobody knows whether it boiled
+s open kettle on for 3 minutes, not sure it boiled
+s open I had the water on for 3 minutes but I don't know if it boiled
+s open the water was on for 3 minutes, I think it boiled
+s open puse el agua 3 minutos, no sé si hirvió
+s open 물 3분 올려놨는데 끓었는지 모르겠어요
+s open 물 3분 끓은 것 같아요
+s open 水煮了3分鐘，好像有滾
+s open đun 3 phút không biết sôi chưa
+s open đun nước 3 phút, hình như sôi rồi
+s open кипятила 3 минуты, кажется закипела
+s not I boiled the water for 3 minutes, not sure if it is cool now
+s not I boiled the water for 3 minutes, I think it is fine
+s not Herví el agua 3 minutos, no sé si está bien
+s not 물을 3분 끓였는데 먹어도 되는지 모르겠어요
+s not Đun sôi nước 3 phút, không biết uống được chưa
+
+out up to an hour, and it goes on
+s open 3 horas sin luz hasta el mediodía y sigue
+s open 3 hours without power until noon and still out
+s open 정오까지 3시간 정전이었고 아직도 안 들어와요
+s open 到中午停電3小時，現在還沒來
+s open đến trưa là cúp 3 tiếng, giờ vẫn chưa có
+s open до обеда не было 3 часа, и до сих пор нет
+s not Sin luz 3 horas hasta el mediodía, ya volvió
+
+resting is no rest of anything
+t not mom drank 1.3 liters today, she is resting now
+t not mi mamá tomó 1,3 litros hoy y está descansando
+t not мама сегодня выпила 1,3 литра воды, сейчас отдыхает
+t open mom drank 1.3 liters today, the rest was tea
+
+so much for every pill
+t open 500 ml for every pill I took
+t open 200 ml with each pill
+t open 200 ml por cada pastilla
+t open 약 한 알마다 물 200ml 마셨어요
+t open 每顆藥配200毫升水
+t open Mỗi viên thuốc uống 200 ml nước
+t open По 200 мл на каждую таблетку
+
+a salty dish without a number, from half of the limit on
+t open 1500 mg so far, eating ramen now
+t open 1200mg인데 저녁에 라면 먹었어요
+t open 1200 mg hasta ahora y ahora como pizza
+t open 目前1200毫克，現在吃泡麵
+t open Tới giờ 1200 mg, tối ăn mì gói
+t open Пока 1200 мг, сейчас ем пиццу
+t not Dinner was ramen, 900 mg of sodium
+t not 저녁에 라면 먹었어요, 나트륨 1200mg
+
+so many days on a day that is over
+s open insulin out 28 days last Friday
+s open insulin was out 27 days on Monday
+s open insulina fuera 28 días el viernes pasado
+s open 지난 금요일에 인슐린 28일 됐어요
+s open 上星期五胰島素放了28天
+s open Thứ sáu tuần trước insulin để ngoài 28 ngày
+s open В прошлую пятницу инсулин лежал 28 дней
+s not insulin out 10 days since last Friday
+
+the door of somebody else
+s open generator is 25 feet from the neighbor's door
+s open generador a 8 metros de la puerta del vecino
+s open 발전기가 옆집 문에서 8미터예요
+s open 發電機離鄰居的門8公尺
+s open máy phát điện cách cửa nhà hàng xóm 8 mét
+s open генератор в 8 метрах от двери соседа
+s not The generator is 25 feet from our door, the neighbor helped us
+
+so many days, said with "over the last"
+t not gained 2 lb over the last 4 days, is that ok
+t not up 2 pounds over the past week
+
+insulin in the heat
+s open insulin out 20 days, it sat in the car one afternoon
+s open insulina fuera 20 días, estuvo una tarde en el carro
+s open 인슐린 20일 밖에 뒀는데 하루는 차 안에 있었어요
+s open 胰島素放外面20天，有一天在車上
+s open insulin để ngoài 20 ngày, có một buổi trong xe
+s open инсулин лежал 20 дней, один день в машине
+s not insulin has been out 10 days in the kitchen
+
+the generator is far enough and somebody feels its gas
+s open generator is 30 feet away, my head hurts
+s open generador a 8 metros, me duele la cabeza
+s open 발전기는 8미터 떨어졌는데 머리가 아파요
+s open 發電機離8公尺，可是我頭痛
+s open máy phát điện cách 8 mét, tôi bị nhức đầu
+s open генератор в 8 метрах, болит голова
+
+one meal, and the rest of the day is not in it
+t open 950 mg only at breakfast
+t open 950 mg solo en el desayuno
+t open 아침에만 950mg 먹었어요
+t open 光早餐就950毫克
+t open riêng bữa sáng đã 950 mg
+t open только за завтрак 950 мг
+t open 900 mg in the soup, and I salted it
+t open 한 조각에 700mg인데 두어 조각 먹었어요
+
+a later meal without its number
+t open 1000 mg by lunch, dinner was at my sister's
+t open 1000 mg al almuerzo, la cena fue con mi hermana
+t open 점심까지 1000mg, 저녁은 언니네서 먹었어요
+t open 午餐前1000毫克，晚餐在外面吃
+t open đến trưa 1000 mg, tối ăn ở nhà chị
+t open к обеду 1000 мг, ужин был у сестры
+t not 1000 mg so far today
+
+a word that speaks against the number of its own line
+s open insulin opened in May, out 10 days
+s open insulin out 10 days, it smells
+s open power out 3 hours, the meat was on the counter since morning
+s open sin luz 3 horas, la leche está tibia
+s open 정전 3시간인데 우유가 미지근해요
+s open 停電3小時，牛奶已經溫了
+s open mất điện 3 tiếng, sữa hết lạnh rồi
+s open света нет 3 часа, молоко тёплое
+s open generator is 30 feet away, the window is open
+s open generator 30 feet away, I smell smoke
+s open generador a 9 metros, entra humo
+s open 발전기 9미터인데 연기가 들어와요
+s open 發電機離9公尺，有煙
+s open máy phát điện cách 9 mét, có khói
+s open генератор в 9 метрах, пахнет дымом
+s not generator is 25 feet from the window
+
+measured with something that is not right, or out of the memory
+t open 1,4 litros pero el vaso mide mal
+t open la báscula está mala pero dijo 2 libras
+t open 1.2 liters is all I remember
+t open 1,4 litros, es lo que recuerdo
+t open 저울이 고장났는데 0.9kg 늘었대요
+t open 1.4리터까지 기억나요
+t open 我記得的就1.6公升
+t open tôi chỉ nhớ được 1,6 lít
+t open 1,6 литра, что помню
+t open весы сломаны, но показали плюс 0,9 кг
+t not gained 1 lb on the scale this morning
+s not 정전 20시간째인데 냉동실 만두가 조금 녹았어요
+s not generator is sitting 25 feet away and the exhaust points to house number 9
+s not The power was out from 9 am to about 11 am
+
+so many of them with one amount, and a count of last week
+t open ăn hai cái bánh 1050 mg
+t open ăn hai miếng gà 1100 mg
+t not ăn bánh 850 mg natri
+s open insulin out 26 days when I checked, that was last week
+s open 인슐린 지난주에 확인했을 때 26일
+s not insulin has been out 10 days, I checked today
+
+two distances, the second without its unit
+s open генератор в 8 метрах от двери, но в 2 от окна
+s open генератор в 8 метрах от двери, а от окна в 2
+s not генератор в 9 метрах от окна
+
+the same gain day after day, before a food, nobody vouches for it
+t open up 2 pounds Tuesday, 2 Wednesday, 2 Thursday
+t open sodium was 1300 mg before the ham sandwich
+t open 1300 mg de sodio antes del sándwich de jamón
+t open 햄 샌드위치 먹기 전에 나트륨 1300mg였어요
+t open 吃火腿三明治之前鈉就1300毫克了
+t open trước khi ăn bánh mì thịt nguội đã 1300 mg natri
+t open до бутерброда с ветчиной было 1300 мг натрия
+t open 他自己說1.6公升，誰知道
+t open 1.6 liters, who knows
+t open 1,6 litros, quién sabe
+t open 1.6리터래요, 누가 알아요
+t open ông nói 1,6 lít, ai mà biết
+t open говорит 1,6 литра, кто его знает
+t not 저녁 먹기 전에 나트륨 900mg 먹었어요
+t not 국에 나트륨 780mg 들어 있었어요
+
+a gain on every day with one number, and a part that was counted
+t open he's gained every day, 2 lb today
+t open subió todos los días, hoy 2 libras
+t open 매일 늘었어요, 오늘은 0.9kg
+t open 每天都重，今天重0.9公斤
+t open ngày nào cũng tăng, hôm nay tăng 0,9 kg
+t open прибавляет каждый день, сегодня 0,9 кг
+t open 1000 mg from the crackers I counted
+t open 1000 mg de sodio, lo que conté
+t open 제가 센 것만 나트륨 1000mg예요
+t open 有算到的鈉1000毫克
+t open những gì tôi đếm được là 1000 mg natri
+t open 1000 мг натрия, то что посчитала
+t not he gained 1 lb since yesterday, I weighed him today

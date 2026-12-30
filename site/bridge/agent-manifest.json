@@ -1,0 +1,11 @@
+{
+  "networks": [
+    { "name": "take_home_sheet" },
+    { "name": "storm_sheet" },
+    { "name": "paper_press" }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

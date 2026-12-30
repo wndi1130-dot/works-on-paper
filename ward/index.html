@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ward 5 West at Marrow Point General, a made-up hospital: visiting hours, the way to the ward, a check that your take-home sheet is still current, and a call back.">
+    <meta name="theme-color" content="#E8EDEB" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#20282B" media="(prefers-color-scheme: dark)">
+    <title>Ward 5 West · Marrow Point General</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="agent-manifest" href="agent-manifest.json">
+    <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="ward.css">
+    <script type="module" src="js/ward-page.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the ward's page</a>
+    <p id="made-up" class="made-up"><strong>This hospital is made up.</strong> It is part of an entry in a web competition. Nobody here can treat, advise or call you. In a real emergency, call your local emergency number.</p>
+    <header class="masthead">
+      <p class="brand"><strong>Marrow Point General</strong><span>Ward 5 West</span></p>
+      <nav aria-label="On this page">
+        <a href="#sheet">Check a sheet</a>
+        <a href="#call">Call back</a>
+        <a href="#visiting">Visiting</a>
+        <a href="#way">The way here</a>
+        <a href="#assistant">Ask the desk</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="front" aria-labelledby="ward-name">
+        <div>
+          <h1 id="ward-name">Ward 5 West</h1>
+          <p id="about-ward" class="lead">Heart care, on the fifth floor. This page is for families: when to visit, how to find us, and what to do with the sheet you took home.</p>
+          <dl class="facts">
+            <dt>Visiting</dt><dd>11 am to 1 pm and 3 pm to 8 pm, every day</dd>
+            <dt>Ward desk</dt><dd>555-0142, day or night</dd>
+          </dl>
+        </div>
+        <p class="sign" aria-hidden="true"><span class="sign-floor">5</span><span class="sign-words">West<small>Heart care</small></span><svg viewBox="0 0 48 48" class="sign-arrow"><path d="M42 24H9M23 8 7 24l16 16"/></svg></p>
+      </section>
+
+      <div class="tasks">
+        <section id="sheet" class="paper" aria-labelledby="sheet-heading">
+          <h2 id="sheet-heading">Is my sheet still current?</h2>
+          <p>The ward sometimes prints a newer sheet. Type the number from yours.</p>
+          <figure class="stub">
+            <p aria-hidden="true"><b>Going home</b><span>Sheet <i>5W-0108-07</i></span></p>
+            <figcaption>It is in the small print. You can try this one.</figcaption>
+          </figure>
+          <form id="sheet-form" novalidate>
+            <div class="field">
+              <label for="sheet-number">Sheet number</label>
+              <input id="sheet-number" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" required aria-describedby="sheet-number-error">
+              <p id="sheet-number-error" class="field-error" role="alert" hidden></p>
+            </div>
+            <button type="submit">Check this sheet</button>
+          </form>
+          <div id="sheet-result" class="result" role="status" hidden></div>
+          <noscript><p class="notice">The check needs JavaScript. You can also call the ward desk at 555-0142.</p></noscript>
+        </section>
+
+        <section id="call" class="paper" aria-labelledby="call-heading">
+          <h2 id="call-heading">Ask for a call back</h2>
+          <p id="call-privacy">A nurse would call the number the ward has on file, so we do not ask for one. <strong>This is a demo: your request stays in this browser and nobody will call.</strong></p>
+          <form id="call-form" novalidate>
+            <div class="pair">
+              <div class="field">
+                <label for="call-sheet">Sheet number</label>
+                <input id="call-sheet" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" required aria-describedby="call-sheet-error">
+                <p id="call-sheet-error" class="field-error" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="call-name">Patient's name</label>
+                <input id="call-name" type="text" maxlength="80" autocomplete="off" required aria-describedby="call-name-error">
+                <p id="call-name-error" class="field-error" role="alert" hidden></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="call-about">What the call is about</label>
+              <textarea id="call-about" rows="2" maxlength="200" required aria-describedby="call-about-error"></textarea>
+              <p id="call-about-error" class="field-error" role="alert" hidden></p>
+            </div>
+            <div class="pair uneven">
+              <div class="field">
+                <label for="call-language">Language</label>
+                <select id="call-language" aria-describedby="call-language-error"></select>
+                <p id="call-language-error" class="field-error" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="call-slot">When</label>
+                <select id="call-slot" aria-describedby="call-slot-error"></select>
+                <p id="call-slot-error" class="field-error" role="alert" hidden></p>
+              </div>
+            </div>
+            <button type="submit">Ask for this call</button>
+          </form>
+          <p id="call-done" class="result good" role="status" hidden></p>
+          <div id="call-kept" hidden>
+            <h3 id="call-kept-heading" tabindex="-1">Requests in this browser</h3>
+            <ul id="call-list" class="kept"></ul>
+          </div>
+          <noscript><p class="notice">Asking for a call needs JavaScript. You can also call the ward desk at 555-0142.</p></noscript>
+          <p id="call-urgent" class="urgent">Chest pain, trouble breathing or fainting: call 911 now. Do not wait for a call.</p>
+        </section>
+      </div>
+
+      <div class="columns">
+        <section id="visiting" aria-labelledby="visiting-heading">
+          <h2 id="visiting-heading">Visiting</h2>
+          <dl id="visiting-hours" class="facts">
+            <dt>Late morning</dt><dd>11 am to 1 pm</dd>
+            <dt>Quiet hours</dt><dd>1 pm to 3 pm, no visits: patients rest</dd>
+            <dt>Afternoon and evening</dt><dd>3 pm to 8 pm</dd>
+          </dl>
+          <ul id="visiting-rules">
+            <li>The hours are the same every day of the week.</li>
+            <li>Two visitors at a time for each patient.</li>
+            <li>Children are welcome with an adult.</li>
+            <li>Please stay home if you have a cough or a fever.</li>
+          </ul>
+        </section>
+        <section id="way" aria-labelledby="way-heading">
+          <h2 id="way-heading">The way here</h2>
+          <ol id="way-steps">
+            <li>Come in by the main entrance, 40 Beacon Road.</li>
+            <li>Follow the blue line on the floor to the west elevators.</li>
+            <li>Go up to floor 5 and turn left.</li>
+            <li>Ring the bell at the blue doors. Someone will let you in.</li>
+          </ol>
+          <p id="way-more">Bus 4 stops at the main entrance. The way is step-free. The heart clinic is not on the ward: it is Room 210, on the second floor.</p>
+          <p>Ward desk, day or night: <strong id="ward-phone">555-0142</strong>.</p>
+        </section>
+      </div>
+
+      <section id="assistant" class="assistant paper" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the ward desk</h2>
+        <p>An assistant that can check a sheet number, tell you about visiting and the way here, and ask for a call back. It cannot give medical advice.</p>
+        <p class="assistant-note">Your messages and this page's data go to the AI provider you choose in the settings below. The patient's name is asked for outside the chat, so please keep it out of your messages. You confirm a call back before it is asked for.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. Everything above still works without it.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Marrow Point General is made up, and so are its patients, sheets and telephone numbers. The site is a second, separate agent site for <a href="https://works-on-paper.vercel.app/">Works on Paper</a>, whose sheets can ask this one a question once you agree.</p>
+      <p>For other agent sites: <a href="agent-manifest.json">agent-manifest.json</a> and <a href="paper-keys.json">paper-keys.json</a>, the keys this hospital signs its sheets with.</p>
+    </footer>
+  </body>
+</html>

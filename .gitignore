@@ -1,0 +1,8 @@
+node_modules/
+.dev/
+.keys/
+bench/.cache/
+*.log
+tests/**/shots/
+tests/**/made/
+tests/props/*.png

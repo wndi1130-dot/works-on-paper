@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Any agent on paper: Works on Paper</title>
+<meta name="description" content="Give the address of a published agent network and get a magnet card with the whole agent in one square, if it fits.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#E8EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#20282B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../door/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="../fonts/atkinson-next.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../ui/tokens.css">
+<link rel="stylesheet" href="../ui/fonts.css">
+<link rel="stylesheet" href="../paper/paper.css">
+<link rel="stylesheet" href="../ui/base.css">
+<link rel="stylesheet" href="../press/pages.css">
+<link rel="stylesheet" href="any.css">
+<link rel="modulepreload" href="card.js">
+<link rel="modulepreload" href="read.js">
+<link rel="modulepreload" href="../ink/ink.js">
+<link rel="modulepreload" href="../paper/paper.js">
+<link rel="modulepreload" href="../reader/open.js">
+<script type="module" src="any.js"></script>
+<script src="print-agent.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="../">Works on Paper</a>
+  <nav aria-label="Pages">
+    <a href="../press/">The press</a>
+    <a href="./" aria-current="page">Any agent on paper</a>
+    <a href="../spec/">How it works</a>
+  </nav>
+</header>
+
+<main class="make">
+  <div class="ask">
+    <h1>Any agent on paper</h1>
+    <p class="lead">Give the address of a published network. If they fit, its agents and their instructions go into one square, unchanged, on a card for your fridge.</p>
+
+    <form id="form" class="address" novalidate>
+      <label for="address" class="label">Address of the network</label>
+      <div>
+        <input id="address" class="field" type="url" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="https://their.site/their_network" aria-describedby="address-help trouble">
+        <button type="submit" id="go" class="button">Make the card</button>
+      </div>
+      <p id="address-help" class="small">Your browser asks that site directly. We do not see the address.</p>
+    </form>
+    <p class="pick"><span>Ready to try: </span><span id="examples"><button type="button" class="text-button" data-example="pizza" aria-pressed="true">Little Oven Pizza</button>, <button type="button" class="text-button" data-example="sheet" aria-pressed="false">our take-home sheet</button> or <button type="button" class="text-button" data-example="storm" aria-pressed="false">our storm sheet</button></span></p>
+
+    <div id="trouble" class="trouble" role="alert"></div>
+    <details id="paste" class="paste">
+      <summary>Paste the network file instead</summary>
+      <form id="paste-form">
+        <label for="json" class="label">The file, JSON or HOCON</label>
+        <textarea id="json" class="field" rows="6" spellcheck="false" autocomplete="off"></textarea>
+        <div class="paste-row">
+          <div><label for="name" class="label">Its name</label><input id="name" class="field" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="64" placeholder="their_network"></div>
+          <button type="submit" class="button quiet">Make the card</button>
+        </div>
+      </form>
+    </details>
+  </div>
+
+  <section class="card-side" aria-labelledby="card-title">
+    <h2 id="card-title" class="sr">The card</h2>
+    <div id="card" class="card-bed"></div>
+  </section>
+
+  <section id="report" class="report" aria-labelledby="report-title" tabindex="-1" hidden></section>
+
+  <section class="yours" aria-labelledby="yours-title">
+    <h2 id="yours-title">A button for your own site</h2>
+    <p>Two lines, no account. The button opens this page with your address in it.</p>
+    <pre class="on-paper" tabindex="0" aria-label="The two lines"><code id="snippet">&lt;script src="https://works-on-paper.vercel.app/any/print-agent.js" async&gt;&lt;/script&gt;
+&lt;print-agent network="https://their.site/their_network"&gt;&lt;/print-agent&gt;</code></pre>
+    <p class="show"><button type="button" id="copy" class="button quiet">Copy the two lines</button> <span>It looks like this: </span><print-agent id="sample"></print-agent></p>
+  </section>
+</main>
+
+<p id="live" class="sr" role="status"></p>
+<noscript><p class="noscript">The card is made inside your browser. Turn on JavaScript to use it.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "pxPerInch": 200,
+  "letters": [
+    { "id": "w",  "char": "W", "color": "red",    "angle": 4,  "seed": 11 },
+    { "id": "o1", "char": "O", "color": "yellow", "angle": -9,   "seed": 12 },
+    { "id": "r1", "char": "R", "color": "blue",   "angle": -5, "seed": 13 },
+    { "id": "k",  "char": "K", "color": "red",    "angle": 6,    "seed": 14 },
+    { "id": "s",  "char": "S", "color": "green",  "angle": -5,   "seed": 15 },
+    { "id": "o2", "char": "O", "color": "green",  "angle": 14,   "seed": 16 },
+    { "id": "n",  "char": "N", "color": "blue",   "angle": -7,   "seed": 17 },
+    { "id": "p1", "char": "P", "color": "yellow", "angle": -4,   "seed": 18 },
+    { "id": "a",  "char": "A", "color": "red",    "angle": 6,    "seed": 19 },
+    { "id": "p2", "char": "P", "color": "blue",   "angle": 8,    "seed": 20 },
+    { "id": "e",  "char": "E", "color": "yellow", "angle": -5,   "seed": 21 },
+    { "id": "r2", "char": "R", "color": "green",  "angle": 3.5,  "seed": 22 }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "networks": {
+    "take_home_sheet": {},
+    "storm_sheet": {},
+    "paper_press": {}
+  }
+}

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How it works: Works on Paper</title>
+<meta name="description" content="One sentence with three readers, the square byte by byte, what was measured, and what paper cannot do.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#E8EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#20282B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../door/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="../fonts/atkinson-next.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../ui/tokens.css">
+<link rel="stylesheet" href="../ui/fonts.css">
+<link rel="stylesheet" href="../ui/base.css">
+<link rel="stylesheet" href="../press/pages.css">
+<link rel="stylesheet" href="spec.css">
+<link rel="modulepreload" href="figures.js">
+<link rel="modulepreload" href="../sheet/lines.js">
+<link rel="modulepreload" href="../ink/ink.js">
+<script type="module" src="spec.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="../">Works on Paper</a>
+  <nav aria-label="Pages">
+    <a href="../press/">The press</a>
+    <a href="../any/">Any agent on paper</a>
+    <a href="./" aria-current="page">How it works</a>
+  </nav>
+</header>
+
+<div class="manual">
+<nav class="contents" aria-label="Chapters">
+  <ol role="list">
+    <li><a href="#sentence">One sentence, three readers</a></li>
+    <li><a href="#square">What is in the square</a></li>
+    <li><a href="#measured">What we measured</a></li>
+    <li><a href="#book">The closed book</a></li>
+    <li><a href="#sheet">How a sheet is made</a></li>
+    <li><a href="#answer">How an answer is made</a></li>
+    <li><a href="#cannot">What paper cannot do</a></li>
+    <li><a href="#before">Who came before us</a></li>
+    <li><a href="#sources">Sources</a></li>
+    <li><a href="#licences">Licences</a></li>
+  </ol>
+</nav>
+
+<main class="sheet on-paper">
+  <h1>How it works</h1>
+  <p class="lead">An agent network is a text file. We print the whole file in one square, sign it, and run it from a picture of the page.</p>
+
+  <section id="sentence" aria-labelledby="h-sentence">
+    <h2 id="h-sentence">One sentence, three readers</h2>
+    <p>This is line <span data-fill="line-n">9</span> of our sample sheet. It is stored once. The program and the model read this same string. A person reads it on the paper, or in a fixed translation.</p>
+    <p id="line" class="big-line"><span class="n">9</span> <span class="words"><span>Weight up 3 lb or more in 1 day: call Ward 5 West.</span></span></p>
+    <div class="readers">
+      <div>
+        <h3>A person reads it</h3>
+        <p>The paper shows it in English. The reader shows it in the person's own language, with the English underneath. The translation comes from the phrase book in chapter 4, not from a model.</p>
+        <p id="said" class="given"><span lang="ko">1일 사이에 체중이 3 lb(1.4 kg) 이상 늘면 Ward 5 West에 전화하세요.</span><br>Weight up 3 lb or more in 1 day: call Ward 5 West.</p>
+      </div>
+      <div>
+        <h3>Code parses it</h3>
+        <p>The sentence has a fixed form, so a program can take it apart and do the arithmetic.</p>
+        <dl id="parsed" class="given pairs"><dt>what</dt><dd>weight</dd><dt>dir</dt><dd>up</dd><dt>amount</dt><dd>3</dd><dt>unit</dt><dd>lb</dd><dt>span</dt><dd>1 day</dd><dt>then</dt><dd>call Ward 5 West</dd></dl>
+      </div>
+      <div>
+        <h3>The model is given it</h3>
+        <p>The line is part of the model's instructions. The model has no way to write to you and answers only by pointing to a line: <code id="points">[9]</code>.</p>
+        <pre id="told" class="given" tabindex="0" aria-label="The line inside the network file">8. Drinks: no more than 2 liters a day.
+<b>9. Weight up 3 lb or more in 1 day: call Ward 5 West.</b>
+10. Weight up 5 lb or more in 1 week: call Ward 5 West.</pre>
+      </div>
+    </div>
+    <form id="try" class="try" novalidate>
+      <label for="gain">Try the arithmetic. Since yesterday my weight is up</label>
+      <span><input id="gain" class="field" inputmode="decimal" autocomplete="off" value="4" maxlength="6"> lb.</span>
+      <output id="verdict" for="gain"></output>
+    </form>
+  </section>
+
+  <section id="square" aria-labelledby="h-square">
+    <h2 id="h-square">What is in the square</h2>
+    <p>Our take-home sheet, pressed in this page a moment ago with a practice key and unpacked again. The bars are to scale.</p>
+    <div id="bars" class="bars" role="group" aria-label="Sizes, drawn to scale"></div>
+    <div class="dissect">
+      <div id="code" class="code"></div>
+      <table id="frame"><caption>The bytes in order</caption></table>
+    </div>
+    <p>The coder predicts each bit from the ones before it, so predictable text takes almost no space. Before it starts, it reads a primer that is built into every reader. The primer already contains the fixed wording of our sheets, so nearly all of the square goes to the lines themselves:</p>
+    <div id="parts"></div>
+    <p id="example" hidden></p>
+    <p>Other people's networks gain much less from the primer. Chapter 3 has the numbers.</p>
+    <p>The bytes are written with 43 characters that a square code packs tightly, behind the address of the reader and a <code>#</code>. Browsers do not send what follows a <code>#</code> to the server.</p>
+    <p>The signature is Ed25519 over the text. The reader refuses a sheet whose text and signature disagree.</p>
+  </section>
+
+  <section id="measured" aria-labelledby="h-measured">
+    <h2 id="h-measured">What we measured</h2>
+    <h3>Other people's agents</h3>
+    <div id="ink"></div>
+    <h3 id="reading">Reading a damaged page</h3>
+    <div id="scan"></div>
+    <p class="aside">These pictures were made by a program that bends, blurs and stains the page. We have not yet tested real phones on real paper.</p>
+  </section>
+
+  <section id="book" aria-labelledby="h-book">
+    <h2 id="h-book">The closed book</h2>
+    <p>A line must match one of <span data-fill="patterns">these</span> sentence patterns. Only names and numbers change, so a translator can review the book once instead of reviewing every sheet.</p>
+    <form id="check" class="check" novalidate>
+      <label for="typed" class="label">Type a line</label>
+      <input id="typed" class="field" autocomplete="off" spellcheck="false" maxlength="200" value="Weight up 5 pounds or more in 1 week: call Ward 5 West">
+      <output id="heard" for="typed"></output>
+    </form>
+    <div id="patterns" class="patterns"></div>
+  </section>
+
+  <section id="sheet" aria-labelledby="h-sheet">
+    <h2 id="h-sheet">How a sheet is made</h2>
+    <ol class="steps">
+      <li>A person gives <a href="../press/">the press</a> a note. An agent called the clerk turns the note into lines from the phrase book, and for each line it has to quote the words in the note that support it.</li>
+      <li>Code looks for every part of the line in the note: the medicine, the dose, the time of day, the limit, the ward, the number to call. If any part is missing from the note, the line is rejected.</li>
+      <li>Anything in the note that no line covers yet stays visible to the person, and so does every question mark in the note.</li>
+      <li>A second agent asks what a family would ask on the first night at home. The sheet's own agents answer from the draft, and the person sees which questions no line can answer.</li>
+      <li>Only a person can tick a line, and every line has to be ticked. The page then asks for confirmation, because paper cannot be recalled.</li>
+    </ol>
+  </section>
+
+  <section id="answer" aria-labelledby="h-answer">
+    <h2 id="h-answer">How an answer is made</h2>
+    <ol class="steps">
+      <li>The front agent reads the question. The printed lines are in its instructions.</li>
+      <li>It hands the question to a helper, and the helper calls a tool. Tools are code.</li>
+      <li>A tool refuses an amount the person did not type. A model cannot turn 1.5 into 15.</li>
+      <li>Code says the verdict as soon as the tool returns, and names the line that decided.</li>
+      <li>The lines appear in the reader's language, with the printed English under them.</li>
+      <li>When no line answers the question, the reader says so, quotes the part of your question it means, and shows who to call.</li>
+    </ol>
+    <p>The model has no way to write to you. It can only point to a line or to words you typed. A wrong or tricked model can still point to the wrong line, but it cannot add words of its own.</p>
+    <p>Steps 4 and 5 work even without a model. Code cannot check whether the helper points to the most useful line, so we measured it:</p>
+    <div id="qa"></div>
+  </section>
+
+  <section id="cannot" aria-labelledby="h-cannot">
+    <h2 id="h-cannot">What paper cannot do</h2>
+    <ul class="plain">
+      <li>It cannot be recalled.</li>
+      <li>It can be copied, and whoever holds it can read it.</li>
+      <li>It goes out of date, so it carries a "good until" date and can ask the ward whether it is still current.</li>
+      <li>The first scan needs a connection to load the reader.</li>
+      <li>A signature shows who printed it, not whether the advice is right.</li>
+      <li>Our own translations were drafted by machine and cross-checked. No professional has reviewed them yet.</li>
+      <li>It is not for real patients.</li>
+    </ul>
+  </section>
+
+  <section id="before" aria-labelledby="h-before">
+    <h2 id="h-before">Who came before us</h2>
+    <p>Whole pages inside links and codes are not new.</p>
+    <ul class="plain">
+      <li><a href="https://itty.bitty.site">itty.bitty</a> by Nicholas Jitkoff put whole websites into links <a href="https://www.theverge.com/2018/7/5/17538474/itty-bitty-site-self-contained-websites-urls-open-web">in 2018</a>.</li>
+      <li><a href="https://johnjboren.github.io/pocketagent/">PocketAgent</a> and <a href="https://github.com/alicia112233/GhostDisk">GhostDisk</a> put agents into links and codes before we did.</li>
+    </ul>
+    <p>New here: a signed agent network on paper, run by an unmodified runtime, whose printed lines are its data, its instructions and its screen at once.</p>
+  </section>
+
+  <section id="sources" aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <ul class="plain">
+      <li>At one hospital, 8% of patients who prefer another language got discharge instructions in it, against 100% of English speakers, 100 patients in each group. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11844009/">BMC Health Services Research, 2025</a></li>
+      <li>40 to 80% of medical information is forgotten at once, and almost half of what is remembered is wrong. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC539473/">Kessels, 2003</a></li>
+      <li>At one allergy clinic with 1,418 young patients, 52.3% of the families whose first language is not English had turned on the patient portal, against 81.8% of the others. <a href="https://doi.org/10.1371/journal.pone.0346248">PLOS One, 2026</a></li>
+      <li>After Hurricane Maria, more than 95% of the cell sites in Puerto Rico were out. <a href="https://docs.fcc.gov/public/attachments/DOC-353805A1.pdf">Federal Communications Commission, 2018</a></li>
+      <li>Health programs that take federal money in the United States must have a qualified human translator review machine translation of critical text. <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/subpart-C/section-92.201">45 CFR 92.201(c)(3)</a></li>
+      <li>The common pill directions in five languages are quoted from the <a href="https://www.pharmacy.ca.gov/publications/translations.shtml">California State Board of Pharmacy</a>.</li>
+    </ul>
+  </section>
+
+  <section id="licences" aria-labelledby="h-licences">
+    <h2 id="h-licences">Licences</h2>
+    <p>Works on Paper is open source under the Apache License 2.0. It builds on work by others:</p>
+    <ul class="plain">
+      <li>The agent runtime and the pizza example come from the <a href="https://github.com/cognizant-ai-labs/agentic-web">Open Agentic Web Challenge</a>, Apache License 2.0. We changed neither.</li>
+      <li>Reading codes: <a href="../scan/vendor/LICENSE.zxing-wasm.txt">zxing-wasm</a> by Ze-Zheng Wu, MIT, built from <a href="../scan/vendor/LICENSE.zxing-cpp.txt">zxing-cpp</a>, Apache License 2.0.</li>
+      <li>Drawing codes: QR Code generator by <a href="https://www.nayuki.io/page/qr-code-generator-library">Project Nayuki</a>, MIT.</li>
+      <li>Signatures: <a href="../ink/vendor/ed25519.LICENSE">noble-ed25519</a> by Paul Miller, MIT.</li>
+      <li>Type: <a href="../fonts/atkinson.LICENSE.txt">Atkinson Hyperlegible</a> by the Braille Institute and <a href="../fonts/noto-sans.LICENSE.txt">Noto Sans</a>, SIL Open Font License 1.1. We took the slash out of the zero and cut the files to the characters we use.</li>
+    </ul>
+    <p>Marrow Point, its hospital, its people and its phone numbers are made up.</p>
+  </section>
+</main>
+</div>
+<noscript><p class="noscript">The words are all here. The numbers and drawings are read from our own files by JavaScript, so they are missing now.</p></noscript>
+</body>
+</html>

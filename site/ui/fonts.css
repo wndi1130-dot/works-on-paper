@@ -1,0 +1,65 @@
+/* Written by tools/fonts.mjs. A browser fetches only the files whose characters are on the page. */
+@font-face {
+  font-family: "Hyperlegible Paper";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/atkinson-next.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Hyperlegible Paper";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/atkinson-next-ext.woff2") format("woff2");
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F;
+}
+@font-face {
+  font-family: "Hyperlegible Paper Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-mono-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hyperlegible Paper Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/atkinson-mono-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans Paper";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/noto-hangul.woff2") format("woff2");
+  unicode-range: U+3131-318E, U+AC00-D7A3;
+}
+@font-face {
+  font-family: "Noto Sans Paper";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/noto-han.woff2") format("woff2");
+  unicode-range: U+3001-301F, U+4E00-9FFF, U+FF01-FF5E;
+}
+@font-face {
+  font-family: "Noto Sans Paper";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  size-adjust: 94%;
+  src: url("../fonts/noto-cyrillic.woff2") format("woff2");
+  unicode-range: U+0401, U+0410-044F, U+0451, U+2116;
+}
+@font-face {
+  font-family: "Noto Sans Paper";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  size-adjust: 94%;
+  src: url("../fonts/noto-vietnamese.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00B0, U+00B7, U+00C0-00C3, U+00C8-00CA, U+00CC-00CD, U+00D2-00D5, U+00D7, U+00D9-00DA, U+00DD, U+00E0-00E3, U+00E8-00EA, U+00EC-00ED, U+00F2-00F5, U+00F9-00FA, U+00FD, U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+2013-2014, U+2018-2019, U+201C-201D, U+2026;
+}

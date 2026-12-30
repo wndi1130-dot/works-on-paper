@@ -1,0 +1,151 @@
+{
+  "kind": "storm",
+  "title": "Storm sheet",
+  "id": "MP-STORM-27",
+  "from": "Marrow Point Emergency Office",
+  "unit": null,
+  "printed": "2027-01-04",
+  "until": "2027-12-31",
+  "partner": null,
+  "lines": [
+    {
+      "n": 1,
+      "type": "do",
+      "group": "food-medicine",
+      "id": "keep-fridge-closed",
+      "values": [],
+      "text": "Keep the fridge and freezer closed."
+    },
+    {
+      "n": 2,
+      "type": "limit",
+      "group": "food-medicine",
+      "what": "power-out",
+      "dir": "at-least",
+      "amount": 4,
+      "unit": "hours",
+      "span": null,
+      "then": {
+        "do": "throw-out",
+        "what": [
+          "meat",
+          "fish",
+          "eggs",
+          "milk",
+          "leftovers"
+        ],
+        "from": "fridge"
+      },
+      "text": "Power out 4 hours or more: throw out meat, fish, eggs, milk and leftovers from the fridge."
+    },
+    {
+      "n": 3,
+      "type": "limit",
+      "group": "food-medicine",
+      "what": "power-out",
+      "dir": "at-least",
+      "amount": 24,
+      "unit": "hours",
+      "span": null,
+      "then": {
+        "do": "throw-out",
+        "what": [
+          "thawed-food"
+        ],
+        "from": "freezer"
+      },
+      "text": "Power out 24 hours or more: throw out thawed food from the freezer."
+    },
+    {
+      "n": 4,
+      "type": "cap",
+      "group": "food-medicine",
+      "what": "insulin-warm",
+      "amount": 28,
+      "unit": "days",
+      "per": null,
+      "text": "Insulin out of the fridge: no more than 28 days."
+    },
+    {
+      "n": 5,
+      "type": "do",
+      "group": "food-medicine",
+      "id": "keep-insulin-below",
+      "values": [
+        86
+      ],
+      "text": "Keep insulin below 86 F."
+    },
+    {
+      "n": 6,
+      "type": "do",
+      "group": "stay-safe",
+      "id": "boil-water",
+      "values": [
+        1
+      ],
+      "text": "Boil tap water for 1 minute before you drink it."
+    },
+    {
+      "n": 7,
+      "type": "do",
+      "group": "stay-safe",
+      "id": "generator-outside",
+      "values": [
+        20
+      ],
+      "text": "Run a generator outside only, 20 feet or more from doors, windows and vents."
+    },
+    {
+      "n": 8,
+      "type": "do",
+      "group": "stay-safe",
+      "id": "no-flood-water",
+      "values": [],
+      "text": "Do not walk or drive through flood water."
+    },
+    {
+      "n": 9,
+      "type": "urgent",
+      "group": "emergency",
+      "signs": [
+        "smell-gas"
+      ],
+      "then": {
+        "do": "leave-then-call",
+        "who": "911"
+      },
+      "text": "Smell gas: leave the house, then call 911."
+    },
+    {
+      "n": 10,
+      "type": "place",
+      "group": "where-to-go",
+      "kind": "shelter",
+      "name": "Marrow Point High School",
+      "address": "40 Harbor Road",
+      "extra": "pets-welcome",
+      "text": "Shelter: Marrow Point High School, 40 Harbor Road. Pets are welcome."
+    },
+    {
+      "n": 11,
+      "type": "call",
+      "group": "who-to-call",
+      "topic": "report-outage",
+      "hours": null,
+      "who": "Harbor Electric",
+      "tel": "555-0117",
+      "text": "Report an outage: Harbor Electric, 555-0117."
+    },
+    {
+      "n": 12,
+      "type": "call",
+      "group": "who-to-call",
+      "topic": "not-emergency",
+      "hours": null,
+      "who": "City Help Line",
+      "tel": "211",
+      "text": "Help that is not an emergency: City Help Line, 211."
+    }
+  ]
+}

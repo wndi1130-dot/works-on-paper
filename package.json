@@ -1,0 +1,28 @@
+{
+  "name": "works-on-paper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A printed sheet that is an AI agent. The agents, facts, limits and signature are in the ink.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "types": "node tools/types.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource-variable/noto-sans": "^5.3.1",
+    "@fontsource-variable/noto-sans-kr": "^5.3.2",
+    "@fontsource-variable/noto-sans-tc": "^5.3.2",
+    "@fontsource/atkinson-hyperlegible-mono": "^5.3.1",
+    "@fontsource/fredoka": "^5.3.1",
+    "@noble/ed25519": "^3.3.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "zxing-wasm": "^3.1.9"
+  }
+}

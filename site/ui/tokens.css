@@ -1,0 +1,74 @@
+/* Colours, type sizes and movement for every page. docs/ART.md says what each one is for. */
+:root {
+  color-scheme: light;
+
+  /* The door */
+  --enamel: #E8EDEB;
+  --enamel-hi: #F6F9F8;
+  --enamel-lo: #CFD8D6;
+  --on-enamel: #14191B;   /* words printed on the door */
+  --on-enamel-2: #414C50; /* quieter words on the door, 7:1 */
+
+  /* Paper and ink */
+  --paper: #FFFFFF;
+  --ink: #14191B;
+  --ink-2: #4A5559;
+  --rule: #B9C3C4;
+  --marker: #FFF04A;      /* only for "this line decided" */
+  --note: #FFE98A;
+
+  /* Rationed colour */
+  --pen: #1F46C8;         /* links, focus, handwriting */
+  --stop: #C8261B;
+  --leaf: #1E7A4C;
+  --sun: #F2B705;
+
+  /* Window light from the upper left: every shadow falls right and down */
+  --shade: rgb(38 52 58 / .22);
+  --shadow-sheet: 1px 2px 3px var(--shade), 5px 9px 18px rgb(38 52 58 / .13);
+  --shadow-low: 1px 1px 2px var(--shade);
+
+  /* Type */
+  --mono: "Hyperlegible Paper Mono", ui-monospace, Consolas, monospace;
+  --t-15: .9375rem;
+  --t-17: 1.0625rem;
+  --t-21: 1.3125rem;
+  --t-28: 1.75rem;
+  --t-44: 2.75rem;
+  --measure: 62ch;
+
+  /* Movement: what the object would do, then stillness */
+  --quick: 120ms;
+  --easy: 240ms;
+  --slow: 420ms;
+  --out: cubic-bezier(.2, .7, .2, 1);
+
+  /* Focus */
+  --focus: 3px solid var(--pen);
+  --focus-gap: 2px;
+}
+
+/* Set again at every change of language, so that a Russian sheet inside a Vietnamese page does not inherit its typeface.
+   Vietnamese needs one typeface for the whole word, marks and all. */
+:root, [lang] { --sans: "Hyperlegible Paper", "Noto Sans Paper", system-ui, sans-serif; }
+:lang(vi) { --sans: "Noto Sans Paper", "Hyperlegible Paper", system-ui, sans-serif; }
+
+/* The kitchen with the light off. Paper stays paper. */
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --enamel: #20282B;
+    --enamel-hi: #2A3437;
+    --enamel-lo: #151B1D;
+    --on-enamel: #EDF1EF;
+    --on-enamel-2: #B9C4C3;
+    --paper: #F3F1EA;
+    --focus: 3px solid #9DB2FF; /* the pen is too dark to see here */
+    --shade: rgb(0 0 0 / .45);
+    --shadow-sheet: 1px 2px 3px var(--shade), 5px 9px 18px rgb(0 0 0 / .3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --quick: 0ms; --easy: 0ms; --slow: 0ms; }
+}

@@ -1,0 +1,114 @@
+/* The manual: one long sheet of paper, numbered chapters, tables with thin rules. The list of chapters stays beside it. */
+.manual { display: grid; grid-template-columns: 14rem minmax(0, 60rem); gap: 0 clamp(2rem, 5vw, 5rem); padding-top: 1.7rem; }
+.contents { position: sticky; top: 1.7rem; align-self: start; padding-top: .3rem; counter-reset: chapter; }
+.contents li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); counter-increment: chapter; }
+.contents li::before { content: counter(chapter); padding-top: .32rem; color: var(--fg-2); }
+.contents a { padding: .32rem 0; color: var(--fg); text-decoration: none; line-height: 1.3; }
+.contents a:hover { text-decoration: underline; }
+.contents a[data-here] { font-weight: 700; }
+
+.sheet { padding: clamp(1.5rem, 5vw, 4.2rem) clamp(1.2rem, 6vw, 5.5rem) clamp(2.5rem, 6vw, 5rem); box-shadow: var(--shadow-sheet); counter-reset: chapter; }
+.sheet h1 { font-size: var(--t-44); letter-spacing: -.02em; line-height: 1.05; }
+.sheet .lead { max-width: 36rem; margin-top: .8rem; font-size: var(--t-21); line-height: 1.4; }
+.sheet section { margin-top: 3.6rem; padding-top: .9rem; border-top: 3px solid var(--ink); scroll-margin-top: 1rem; counter-increment: chapter; }
+.sheet h2 { font-size: var(--t-28); letter-spacing: -.01em; }
+.sheet h2::before { content: counter(chapter) "\2002"; }
+.sheet h3 { font-size: var(--t-17); }
+.sheet section > p, .sheet section > ul, .sheet section > ol { max-width: 40rem; }
+.sheet section > * + * { margin-top: .9rem; }
+.sheet section > h3 { margin-top: 2rem; scroll-margin-top: 1rem; }
+.aside { font-size: var(--t-15); color: var(--ink-2); }
+code, pre { font-family: var(--mono); font-size: .9em; }
+
+/* ---- 1. The sentence ---- */
+.big-line { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 .5em; max-width: none !important; margin-block: 2rem 2.2rem !important; font-size: clamp(1.75rem, 4.2vw, 2.75rem); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; text-wrap: balance; }
+.big-line .words span { background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 60% / 0 78%; padding-inline: .12em; margin-inline: -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size var(--slow) var(--out); }
+.big-line[data-decided] .words span { background-size: 100% 78%; }
+.readers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; }
+.readers > div { display: grid; grid-template-rows: subgrid; grid-row: span 3; gap: 0; border-top: 1px solid var(--ink); padding-top: .6rem; }
+.readers p { font-size: var(--t-15); line-height: 1.42; }
+.readers h3 + p { margin-top: .25rem; }
+.given { margin: .9rem 0 0; font-size: var(--t-15); line-height: 1.5; }
+.readers .given { padding: .7rem .8rem; border: 1px solid var(--rule); }
+.pairs { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 .9rem; font-family: var(--mono); align-content: start; }
+.pairs dt { color: var(--ink-2); }
+#told { white-space: pre-wrap; overflow-wrap: break-word; }
+.try { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .5rem; margin-top: 1.6rem !important; }
+.try .field { display: inline-block; width: 5rem; min-height: 2.6rem; padding: .3rem .6rem; font-weight: 700; }
+.try output { font-weight: 700; }
+
+/* ---- 2. The square ---- */
+.bars > p { font-size: var(--t-15); }
+.bars > * + p { margin-top: .9rem; }
+.bar { display: flex; height: 1.9rem; margin-top: .25rem; }
+.piece { flex: none; width: calc(var(--share) * 100%); min-width: 1px; }
+.text { background: repeating-linear-gradient(90deg, var(--ink-2) 0 1px, transparent 1px 4px); border: 1px solid var(--ink-2); }
+.ink, .stream { background: var(--ink); }
+.front { background: var(--stop); }
+.key { background: var(--pen); }
+.sign { background: repeating-linear-gradient(-45deg, var(--pen) 0 2px, #fff 2px 5px); box-shadow: inset 0 0 0 1px var(--pen); }
+ul.key { display: flex; flex-wrap: wrap; gap: .2rem 1.6rem; margin-top: .5rem; background: none; font-size: var(--t-15); }
+.chip { display: inline-block; width: .85rem; height: .85rem; margin-inline-end: .45rem; vertical-align: -.08em; }
+.dissect { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.5rem 2.6rem; align-items: start; margin-block: 2.2rem !important; }
+.code svg { width: 100%; height: auto; fill: var(--ink); shape-rendering: crispEdges; }
+
+/* ---- Tables ---- */
+table { width: 100%; border-collapse: collapse; font-size: var(--t-15); line-height: 1.35; font-variant-numeric: tabular-nums; }
+caption { padding-bottom: .35rem; color: var(--ink-2); text-align: start; }
+th, td { padding: .38rem .8rem .38rem 0; border-bottom: 1px solid var(--rule); text-align: start; vertical-align: baseline; font-weight: 400; }
+thead th { border-bottom: 1.5px solid var(--ink); font-weight: 700; vertical-align: bottom; }
+thead .figure { white-space: normal; }
+th:last-child, td:last-child { padding-inline-end: 0; }
+.figure { text-align: end; white-space: nowrap; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.6rem; align-items: start; }
+#parts, #ink { max-width: 40rem; }
+#ink > * + *, #scan > * + *, #qa > * + * { margin-top: .9rem; }
+#scan > p, #qa > p { max-width: 40rem; }
+
+/* ---- 4. The book ---- */
+.check { max-width: 40rem; }
+.check output { display: block; min-height: 3rem; margin-top: .4rem; font-size: var(--t-15); line-height: 1.45; }
+.check .text-button { min-height: 0; padding: 0; }
+.patterns { columns: 2; column-gap: 2.6rem; margin-top: 1rem !important; }
+.of-group + .of-group { margin-top: 1.3rem; }
+.of-group h3 { padding-bottom: .25rem; border-bottom: 1.5px solid var(--ink); break-after: avoid; }
+.of-group li { padding: .38rem 0; border-bottom: 1px solid var(--rule); font-size: var(--t-15); line-height: 1.35; break-inside: avoid; }
+
+/* ---- Lists of words ---- */
+.steps { padding-inline-start: 1.5rem; list-style: decimal; }
+.steps li { padding-inline-start: .3rem; }
+.steps li + li { margin-top: .55rem; }
+.plain li { padding: .5rem 0; border-bottom: 1px solid var(--rule); }
+.steps li::marker { font-weight: 700; }
+
+@media (max-width: 1099px) {
+  .manual { grid-template-columns: minmax(0, 1fr); padding-top: 1.1rem; }
+  .contents { position: static; padding-bottom: 1.2rem; }
+  .contents ol { columns: 2; }
+}
+@media (max-width: 759px) {
+  .manual { margin-inline: -1rem; }
+  .contents { padding-inline: 1rem; }
+  .contents ol { columns: 1; }
+  .contents a { display: block; padding: .5rem 0; }
+  .contents li::before { padding-top: .5rem; }
+  .sheet h1 { font-size: 2.1rem; }
+  .sheet .lead { font-size: 1.15rem; }
+  .sheet section { margin-top: 2.8rem; }
+  .readers { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
+  .readers > div { display: block; }
+  .dissect { grid-template-columns: minmax(0, 1fr); }
+  .code { width: 11rem; }
+  .pair { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .pair table + table thead { display: none; }
+  .patterns { columns: 1; }
+}
+
+@media print {
+  .contents, .try, .check { display: none; }
+  .manual { display: block; padding: 0; }
+  .sheet { padding: 0; box-shadow: none; }
+  .sheet section { break-inside: auto; }
+  h2, h3 { break-after: avoid; }
+  table, .readers, .dissect { break-inside: avoid; }
+}

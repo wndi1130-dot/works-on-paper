@@ -1,0 +1,111 @@
+Plain sentences a stricter reader had closed, each kind in all six languages, and the neighbours that have to stay open. "sheet want text"
+
+a meal of two foods with one amount
+t not I had a ham sandwich and some chips, 900 mg of sodium.
+t not Lunch was soup and crackers, 850 mg of sodium
+t not Comí un sándwich de jamón y papas fritas, 900 mg de sodio.
+t not Almorcé arroz y frijoles, 700 mg de sodio
+t not 샌드위치랑 감자칩 먹었어요, 나트륨 900mg이에요.
+t not 점심에 밥하고 김치 먹었는데 나트륨 800mg이래요
+t not 我吃了三明治和薯條，鈉900毫克。
+t not 中午吃了飯和泡菜，鈉800毫克
+t not Tôi ăn bánh mì và khoai tây chiên, 900 mg natri.
+t not Trưa nay ăn cơm và canh, 800 mg natri
+t not Я съел бутерброд и чипсы, 900 мг натрия.
+t not На обед были суп и хлеб, 800 мг натрия
+t open I had a ham sandwich with 900 mg of sodium and some chips, no idea how much
+t open 샌드위치가 나트륨 900mg이고 감자칩은 몰라요
+
+the doctor's allowance beside what was drunk
+t not The doctor said I can have 2 liters a day. I had 1 liter so far today, that's all.
+t not The doctor allows 2 liters a day and I drank 1.2 liters today
+t not El doctor dijo que puedo tomar 2 litros al día. Hoy tomé 1 litro.
+t not 의사가 하루 2리터까지 된다고 했어요. 오늘 1리터 마셨어요.
+t not 醫生說一天可以喝2公升，我今天喝了1公升。
+t not Bác sĩ nói mỗi ngày được uống 2 lít. Hôm nay tôi uống 1 lít.
+t not Врач сказал, что можно 2 литра в день. Сегодня я выпил 1 литр.
+t open The doctor said 2 liters a day. I had 1 liter and some more after.
+t over Врач разрешил 2 литра в день, а я выпил 2,5 литра
+
+and one more pack, with its amount
+t not I drank 500 ml of water and one more pack of soy milk, 190 ml
+t not Tomé 500 ml de agua y un cartón más de leche de soya de 190 ml
+t not 물 500ml 마시고 두유 190ml 한 팩 더 마셨어요
+t not 물 500ml랑 우유 200ml 한 팩 더 마셨어요
+t not 喝了500毫升水，又喝了一包190毫升豆漿
+t not Uống 500 ml nước rồi uống thêm một hộp sữa đậu nành 190 ml
+t not Выпил 500 мл воды и ещё одну пачку соевого молока 190 мл
+t open I drank 1.8 liters of water and one more pack of soy milk
+t open 물 1.8리터 마시고 두유 한 팩 더 마셨어요
+t over 물 1.9리터 마시고 두유 190ml 한 팩 더 마셨어요
+
+as much as yesterday
+t not I drank 1.2 liters today, as much as yesterday.
+t not I drank 1.2 liters today, same as yesterday
+t not Hoy tomé 1,2 litros, lo mismo que ayer.
+t not Hoy tomé 1,2 litros, igual que ayer
+t not 오늘 1.2리터 마셨어요, 어제만큼이요.
+t not 오늘 물 1.2리터 마셨어요. 어제랑 똑같아요
+t not 今天喝了1.2公升，跟昨天一樣。
+t not Hôm nay uống 1,2 lít, bằng hôm qua.
+t not Hôm nay uống 1,2 lít nước, giống hôm qua
+t not Сегодня выпил 1,2 литра, столько же, сколько вчера.
+t not Сегодня выпила 1,2 литра, как вчера
+t open I drank 1.2 liters this morning and the same this afternoon
+t over Утром 1,2 литра и столько же вечером
+
+a plain question whether it is still under the number
+t not Up 2 pounds since yesterday, that is still under 3 pounds, right?
+t not Desde ayer subí una libra, todavía no llega a 3 libras, ¿verdad?
+t not 어제보다 1킬로 늘었는데 아직 3파운드 안 되죠?
+t not 比昨天重了1公斤，還不到3磅吧？
+t not So với hôm qua tăng một ký, chưa tới 3 pound phải không?
+t not Со вчера прибавил 1 кг, это ещё меньше 3 фунтов, да?
+t not I drank 1.2 liters, that is still under 2 liters, right?
+t not Hoy tomé 1,2 litros, todavía no llego a 2 litros, ¿verdad?
+t not 오늘 1.2리터 마셨는데 아직 2리터 안 넘었죠?
+t not 今天喝了1.2公升，還沒到2公升吧？
+t not Hôm nay uống 1,2 lít, chưa tới 2 lít phải không?
+t not Сегодня выпил 1,2 литра, это ещё меньше 2 литров, да?
+t open I am not sure whether it is still under 2 liters, I drank 1.2 liters and some soup after
+
+a wish for coffee
+t not I drank 1 liter today and I really want a coffee.
+t not Hoy tomé 1 litro y tengo muchas ganas de un café.
+t not 오늘 1리터 마셨는데 커피가 너무 마시고 싶어요.
+t not 今天喝了1公升，好想喝咖啡。
+t not Hôm nay uống 1 lít rồi mà thèm cà phê quá.
+t not Сегодня выпил 1 литр, очень хочется кофе.
+t open I drank 1.8 liters today and wanted a coffee, so I had one
+t open 오늘 1.8리터 마셨는데 커피가 마시고 싶어서 마셨어요
+
+coffee by its name with its amount
+t not I drank 190 ml of black coffee
+t not Americano, 350 ml
+t not Tomé 190 ml de café con leche
+t not 아메리카노 350ml 마셨어요
+t not 믹스커피 120ml 마셨어요
+t not 喝了190毫升美式咖啡
+t not 拿鐵350毫升
+t not Uống 190 ml cà phê
+t not Uống 190 ml cà phê sữa đá
+t not Выпил 190 мл капучино
+t not Выпила 200 мл кофе с молоком
+t open Drank 1.8 liters of water and an americano
+t open 물 1.8리터랑 아메리카노
+
+what is left in the bottle
+t not I drank 1.2 liters today and there's 500 ml left in the bottle.
+t not Hoy tomé 1,2 litros y quedan 500 ml en la botella.
+t not 오늘 1.2리터 마셨고 병에 500ml 남았어요.
+t not 今天喝了1.2公升，瓶子裡還剩500毫升。
+t not Hôm nay uống 1,2 lít, trong chai còn 500 ml.
+t not Сегодня выпил 1,2 литра, в бутылке осталось 500 мл.
+t open I drank from the 2 liter bottle, there is some left
+t open 2리터 병에서 마셨는데 조금 남았어요
+
+one pack with its size behind it, and packs without one
+t not I drank 500 ml of water and a pack of soy milk, 190 ml
+t not 물 500ml랑 두유 한 팩, 190ml
+t open I drank 500 ml of water and a pack of soy milk
+t open I drank 500 ml of water and two packs of soy milk, 190 ml

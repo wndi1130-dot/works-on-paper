@@ -1,0 +1,7 @@
+{
+  "sentences": 2000,
+  "faults": 8772,
+  "stillOver": 4894,
+  "leftOpen": 3848,
+  "gotThrough": 30
+}

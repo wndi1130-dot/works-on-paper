@@ -1,0 +1,26 @@
+/* Made from site/ui/props/props.json by tests/screens/door/props-css.mjs. Do not edit. Inches; -l and -t from the top left corner of the thing itself, so the shadow of a picture may start left of it. */
+:root {
+  --magnet-red-l: -0.15; --magnet-red-t: -0.08; --magnet-red-w: 1.31; --magnet-red-h: 1.3;
+  --magnet-black-l: -0.17; --magnet-black-t: -0.09; --magnet-black-w: 1.34; --magnet-black-h: 1.31;
+  --magnet-steel-l: -0.22; --magnet-steel-t: -0.11; --magnet-steel-w: 1.5; --magnet-steel-h: 1.48;
+  --magnet-pizza-l: -0.115; --magnet-pizza-t: -0.06; --magnet-pizza-w: 1.68; --magnet-pizza-h: 1.67;
+  --sticky-l: -0.14; --sticky-t: -0.07; --sticky-w: 3.19; --sticky-h: 3.3;
+  --phone-l: -0.335; --phone-t: -0.18; --phone-w: 3.88; --phone-h: 6.86;
+  --paper-shadow-l: -0.12; --paper-shadow-t: -0.12; --paper-shadow-w: 9.04; --paper-shadow-h: 11.8;
+  --glass-l: 0.145; --glass-t: 0.12; --glass-w: 2.66; --glass-h: 5.76; --glass-r: 0.33;
+}
+.word:nth-child(1) { --wide: 5; }
+.letter[data-l="w"] { --l: -0.16; --t: -0.092; --w: 1.77; --h: 1.46; }
+.letter[data-l="o1"] { --l: 1.2; --t: -0.132; --w: 1.43; --h: 1.46; }
+.letter[data-l="r1"] { --l: 2.265; --t: -0.042; --w: 1.3; --h: 1.44; }
+.letter[data-l="k"] { --l: 3.16; --t: -0.123; --w: 1.26; --h: 1.47; }
+.letter[data-l="s"] { --l: 4.115; --t: -0.01; --w: 1.21; --h: 1.47; }
+.word:nth-child(2) { --wide: 2.035; }
+.letter[data-l="o2"] { --l: -0.18; --t: -0.028; --w: 1.48; --h: 1.47; }
+.letter[data-l="n"] { --l: 0.925; --t: -0.122; --w: 1.45; --h: 1.44; }
+.word:nth-child(3) { --wide: 4.605; }
+.letter[data-l="p1"] { --l: -0.16; --t: -0.055; --w: 1.24; --h: 1.37; }
+.letter[data-l="a"] { --l: 0.72; --t: -0.025; --w: 1.36; --h: 1.44; }
+.letter[data-l="p2"] { --l: 1.775; --t: -0.147; --w: 1.25; --h: 1.41; }
+.letter[data-l="e"] { --l: 2.69; --t: -0.052; --w: 1.23; --h: 1.51; }
+.letter[data-l="r2"] { --l: 3.585; --t: -0.122; --w: 1.33; --h: 1.44; }

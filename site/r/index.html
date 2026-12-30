@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Works on Paper: the reader</title>
+<meta name="description" content="Point your phone at the square on the paper. The helper is printed in it.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#E8EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#20282B" media="(prefers-color-scheme: dark)">
+<!-- What a phone is told that is too old for all the rest -->
+<script src="old.js" defer></script>
+<!-- First of all the worker that opens squares: it has the most to do -->
+<script type="module" src="opening.js" async></script>
+<link rel="icon" href="../door/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="../fonts/atkinson-next.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../ui/tokens.css">
+<link rel="stylesheet" href="../ui/fonts.css">
+<link rel="stylesheet" href="../paper/paper.css">
+<link rel="stylesheet" href="../ui/base.css">
+<link rel="stylesheet" href="r.css">
+<!-- Every module of the first screen, asked for at once; tests/screens/reader/logic.test.mjs knows when one is missing -->
+<link rel="modulepreload" href="../sheet/check.js">
+<link rel="modulepreload" href="../sheet/hear.js">
+<link rel="modulepreload" href="../sheet/medicines.js">
+<link rel="modulepreload" href="../sheet/recount.js">
+<link rel="modulepreload" href="../sheet/sway.js">
+<link rel="modulepreload" href="../sheet/gaps.js">
+<link rel="modulepreload" href="../sheet/elsewhere.js">
+<link rel="modulepreload" href="../sheet/ground.js">
+<link rel="modulepreload" href="../sheet/reply.js">
+<link rel="modulepreload" href="../sheet/foods.js">
+<link rel="modulepreload" href="../sheet/names.js">
+<link rel="modulepreload" href="../sheet/scale.js">
+<link rel="modulepreload" href="../sheet/numbers.js">
+<link rel="modulepreload" href="../sheet/units.js">
+<link rel="modulepreload" href="../sheet/book.js">
+<link rel="modulepreload" href="../sheet/words.js">
+<link rel="modulepreload" href="../sheet/lines.js">
+<link rel="modulepreload" href="../sheet/board-phrases.js">
+<link rel="modulepreload" href="../ui/answer.js">
+<link rel="modulepreload" href="../reader/steps.js">
+<link rel="modulepreload" href="../ui/dom.js">
+<link rel="modulepreload" href="../ui/speak.js">
+<link rel="modulepreload" href="../ui/words.js">
+<link rel="modulepreload" href="agent-view.js">
+<link rel="modulepreload" href="../paper/card.js">
+<link rel="modulepreload" href="../paper/paper.js">
+<link rel="modulepreload" href="../ink/code.js">
+<link rel="modulepreload" href="../ink/vendor/qrcode.js">
+<link rel="modulepreload" href="../paper/geometry.js">
+<link rel="modulepreload" href="../paper/layout.js">
+<link rel="modulepreload" href="../paper/parts.js">
+<link rel="modulepreload" href="../paper/words.js">
+<link rel="modulepreload" href="kept.js">
+<link rel="modulepreload" href="paper-code.js">
+<link rel="modulepreload" href="../config.js">
+<link rel="modulepreload" href="sheet-view.js">
+<link rel="modulepreload" href="state.js">
+<link rel="modulepreload" href="trouble.js">
+<script type="module" src="app.js"></script>
+</head>
+<body data-view="start">
+
+<nav id="languages" class="languages"></nav>
+
+<main id="main">
+  <!-- Nothing open yet -->
+  <section id="empty" class="empty" hidden>
+    <h1 data-t="point">Point your phone at the square on the paper</h1>
+    <div class="empty-do">
+      <button type="button" id="scan" class="button big">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg>
+        <span data-t="openCamera">Open the camera</span>
+      </button>
+      <button type="button" id="pick" class="button quiet" data-ui="openPicture">Open a picture</button>
+      <input type="file" id="file" accept="image/*" hidden>
+    </div>
+    <p class="empty-promise"><b data-t="stays">Nothing you scan leaves this device.</b> <span data-t="staysAsk">If you ask an online model, your question and the lines of the sheet are sent to it.</span></p>
+    <div id="kept" class="kept" hidden></div>
+    <div class="try">
+      <h2 data-t="tryTitle">No paper handy?</h2>
+      <p data-t="tryHow">Save a picture of a sheet, turn off your network, then open the picture here.</p>
+      <ul id="samples" class="samples"></ul>
+      <p class="quiet-words desk-only" data-t="drop">You can also drop or paste a picture.</p>
+    </div>
+  </section>
+
+  <!-- A sheet, a plain agent, or trouble is built here -->
+  <div id="view" hidden></div>
+</main>
+
+<footer class="settings-row">
+  <button type="button" id="open-settings" class="text-button" aria-haspopup="dialog" aria-controls="settings">Model settings</button>
+</footer>
+
+<!-- Always in reach of a thumb -->
+<div id="reach" class="reach">
+  <section id="rise" class="rise on-paper" tabindex="-1" hidden></section>
+  <div class="dock">
+    <ul id="notes" class="notes" role="list"></ul>
+    <form id="ask" class="ask">
+      <button type="button" id="danger" class="danger-key" hidden></button>
+      <label for="question" class="sr" id="question-label">Ask</label>
+      <textarea id="question" class="field" rows="1" autocomplete="off" enterkeyhint="send" data-agent-check="input"></textarea>
+      <button type="submit" class="button" data-agent-check="send" data-ui="ask">Ask</button>
+    </form>
+  </div>
+</div>
+
+<p id="live" class="sr" role="status"></p>
+<dialog id="settings" class="settings-sheet"></dialog>
+<div id="drop" class="drop" hidden><p data-t="dropHere">Drop it here</p></div>
+<noscript><p class="noscript">This page reads the square with a small program. Turn on JavaScript to use it.</p></noscript>
+</body>
+</html>

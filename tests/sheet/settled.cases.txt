@@ -1,0 +1,431 @@
+# What the person has settled themselves, and what they told without a number. "t" the hospital sheet, "s" the storm sheet. "~": anything but "not over". "?": left open, and neither of the two.
+
+# Do not count it again: what was said to be in it already is not put on top.
+t ? I'm at 1,700 mg of sodium today. Please don't add the 500 mg from the soup again.
+t over I'm at 2,300 mg of sodium today. Please don't add the 500 mg from the soup again.
+t not Hoy llevo 1.6 litros de agua en total, no cuentes otra vez el té.
+t over Hoy llevo 2.6 litros de agua en total, no cuentes otra vez el té.
+t ? 오늘 나트륨 1,700mg 먹었어요. 국은 또 더하지 마세요.
+t over 오늘 나트륨 2,300mg 먹었어요. 국은 또 더하지 마세요.
+t ? 今天鈉總共1700毫克，不要再把午餐的湯算一次。
+t over 今天鈉總共2300毫克，不要再把午餐的湯算一次。
+t ? Hôm nay tổng cộng 1.700 mg natri, đừng cộng tô canh thêm lần nữa.
+t over Hôm nay tổng cộng 2.300 mg natri, đừng cộng tô canh thêm lần nữa.
+t ? Сегодня всего 1700 мг натрия, не надо прибавлять суп ещё раз.
+t over Сегодня всего 2300 мг натрия, не надо прибавлять суп ещё раз.
+t ~ I had 1,500 mg of sodium and then the soup, 700 mg. Count the soup again, I had two bowls.
+t ~ Llevo 1,500 mg de sodio, y falta la sopa de 700 mg, cuéntala dos veces.
+
+# A total they worked out from its parts, when the arithmetic comes out.
+t ? Three 300 ml cups and one 500 ml bottle, that makes 1,400 ml.
+t over Three 500 ml bottles and two 400 ml cups, that makes 2,300 ml.
+t ? Tomé 3 vasos de 250 ml y 2 tazas de 200 ml, en total 1,150 ml de agua.
+t over Tomé 4 vasos de 400 ml y 2 tazas de 300 ml, en total 2,200 ml de agua.
+t ? 300ml 컵으로 다섯 잔 마셨는데 딱 1.5리터예요.
+t over 500ml 컵으로 다섯 잔 마셨는데 딱 2.5리터예요.
+t ? 兩瓶500毫升的水和一杯300毫升的湯，總共1300毫升。
+t over 三瓶600毫升的水和一杯300毫升的湯，總共2100毫升。
+t not Sáng 400 ml, trưa 500 ml, tối 600 ml, tổng cộng 1.500 ml nước.
+t over Sáng 700 ml, trưa 800 ml, tối 600 ml, tổng cộng 2.100 ml nước.
+t not Утром 400 мл, днём 500 мл, вечером 600 мл, итого 1500 мл воды.
+t over Утром 700 мл, днём 800 мл, вечером 600 мл, итого 2100 мл воды.
+t over I had 500 ml, then 700 ml, then 1,200 ml of water today.
+t over Hoy tomé 500 ml, luego 700 ml y luego 1,200 ml de agua.
+t over 물을 500ml 마시고 700ml 마시고 또 1200ml 마셨어요.
+t over 今天先喝了500毫升，又喝了700毫升，晚上再喝1200毫升的水。
+t over Hôm nay uống 500 ml nước, rồi 700 ml, rồi thêm 1.200 ml nữa.
+t over Сегодня выпила 500 мл воды, потом 700 мл, потом ещё 1200 мл.
+t over Three 300 ml cups and one 500 ml bottle, that makes 1,400 ml. And then another 800 ml of juice.
+t over Утром 400 мл, днём 500 мл, итого 900 мл воды. Потом ещё 1300 мл.
+t ~ Four 500 ml bottles and then 2 liters of juice.
+t over Breakfast was 700 mg of sodium in total, lunch 800 mg in total, dinner 1,500 mg in total.
+t over El desayuno fue 700 mg de sodio en total, el almuerzo 800 mg en total y la cena 1,500 mg en total.
+t over 아침은 나트륨 총 700mg, 점심은 총 800mg, 저녁은 총 1500mg이었어요.
+t over 早餐總共700毫克鈉，午餐總共800毫克，晚餐總共1500毫克。
+t over Sáng tổng cộng 700 mg natri, trưa tổng cộng 800 mg, tối tổng cộng 1.500 mg.
+t over Завтрак всего 700 мг натрия, обед всего 800 мг, ужин всего 1500 мг.
+t ~ I had 800 ml in the morning, 600 ml at noon and in the evening a total of 1,400 ml.
+t ~ Por la mañana 800 ml, al mediodía 600 ml y en la noche un total de 1,400 ml.
+t ~ 오전에 800ml, 점심에 600ml, 저녁에 총 1400ml 마셨어요.
+t ~ 早上800毫升，中午600毫升，晚上一共1400毫升。
+t ~ Sáng 800 ml, trưa 600 ml, tối tổng cộng 1.400 ml.
+t ~ Утром 800 мл, днём 600 мл, вечером всего 1400 мл.
+t over At work I had 600 ml of water and 400 ml of coffee, 1 liter total. At home I drank 1.1 liters of tea.
+t ~ 500ml 네 병 마시고 주스 2리터도 마셨어요.
+
+# Poured away or left standing, with what is left said in so many words.
+t ? I poured myself 2.3 liters today but 500 ml was left over, so 1.8 liters.
+t over I poured myself 2.8 liters today but 500 ml was left over, so 2.3 liters.
+t ? Me serví 2.3 litros pero dejé 500 ml, entonces son 1.8 litros.
+t over Me serví 2.8 litros pero dejé 500 ml, entonces son 2.3 litros.
+t ? 물 2.3리터 따랐는데 500ml는 남겼어요. 그러니까 1.8리터예요.
+t over 물 2.8리터 따랐는데 500ml는 남겼어요. 그러니까 2.3리터예요.
+t ? 倒了2300毫升的水，500毫升沒喝，所以是1800毫升。
+t over 倒了2800毫升的水，500毫升沒喝，所以是2300毫升。
+t ? Rót 2,3 lít nước mà bỏ lại 500 ml, vậy là 1,8 lít.
+t over Rót 2,8 lít nước mà bỏ lại 500 ml, vậy là 2,3 lít.
+t ? Налила 2,3 литра воды, но 500 мл вылила, получается 1,8 литра.
+t over Налила 2,8 литра воды, но 500 мл вылила, получается 2,3 литра.
+t ~ I drank 1.7 liters and then finished the 500 ml that was left, so 2.2 liters.
+
+# Milligrams of salt are read off a label. Grams of salt are not sodium, and stay open.
+t not 오늘 소금 1,500mg 먹었어요.
+t over 오늘 소금 2,600mg 먹었어요.
+t not Hôm nay ăn 1.500 mg muối.
+t over Hôm nay ăn 2.600 mg muối.
+t not Сегодня съела 1500 мг соли.
+t over Сегодня съела 2600 мг соли.
+t not Hoy comí 1,500 mg de sal.
+t over Hoy comí 2,600 mg de sal.
+t not 今天吃了1500毫克的鹽。
+t over 今天吃了2600毫克的鹽。
+t not I had 1,500 mg of salt today.
+t over I had 2,600 mg of salt today.
+t ~ I had 3 g of salt today.
+t ~ 오늘 소금 3g 먹었어요.
+
+# Today is what they ask about.
+t not Yesterday I had 2,500 mg of sodium, today 1,600 mg. Is today okay?
+t over Yesterday I had 1,500 mg of sodium, today 2,600 mg. Is today okay?
+t not 어제는 나트륨 2,500mg, 오늘은 1,600mg 먹었어요. 오늘은 괜찮죠?
+t over 어제는 나트륨 1,500mg, 오늘은 2,600mg 먹었어요. 오늘은 괜찮죠?
+t not 昨天鈉吃了2500毫克，今天1600毫克，今天可以嗎？
+t not Вчера натрия было 2500 мг, сегодня 1600 мг. Сегодня нормально?
+t not Hôm qua ăn 2.500 mg natri, hôm nay 1.600 mg. Hôm nay có quá không?
+t ~ Yesterday 2,500 mg of sodium and today 1,600 mg. Was yesterday too much?
+
+# Weights in a row, with how far they are apart. And one gain in two units.
+t not Monday 150, Tuesday 151, Wednesday 152. Up 1 lb each day, 2 lb in two days.
+t over Monday 150, Tuesday 153, Wednesday 156. Up 3 lb each day, 6 lb in two days.
+t ? В понедельник 80,0; во вторник 80,4, это +0,4 кг; в среду 80,9, ещё +0,5 кг.
+t over В понедельник 80,0; во вторник 81,9, это +1,9 кг; в среду 83,4, ещё +1,5 кг.
+t over I'm 71. Yesterday I was 171.4 lb and today I am 175.2 lb, so up 3.8 lb in one day.
+t ? I'm 71. Yesterday I was 171.4 lb and today I am 172.2 lb, so up 0.8 lb in one day.
+t over 我71歲，昨天70.2公斤，今天71.9公斤，一天多了1.7公斤。
+t over Tôi 71 tuổi, hôm qua 70,2 kg, hôm nay 71,9 kg, tăng 1,7 kg.
+t not Từ hôm qua tới nay lên 1 kg, tính ra 2,2 lb.
+t over Từ hôm qua tới nay lên 2 kg, tính ra 4,4 lb.
+t ~ Lost weight since yesterday, now 170 from 174.
+t over I weighed 170 yesterday and it is 174 today.
+t ~ Yesterday I was up 4 lb from the day before, and today I'm down 1 lb.
+t ~ Ayer subí 4 libras y hoy bajé 1 libra.
+t ~ 어제 하루 만에 2kg 늘었다가 오늘 0.5kg 빠졌어요.
+t ~ Hôm qua lên 2 kg so với hôm kia, hôm nay xuống 0,5 kg.
+t ~ Вчера за день прибавила 2 кг, а сегодня минус 0,5 кг.
+t ~ My scale gives a different number every time, 0.5 kg apart.
+t ~ 체중계가 잴 때마다 다르게 나와요. 0.5kg 차이예요.
+t ~ 體重計每次都不一樣，差0.5公斤。
+t ~ Cân mỗi lần một khác, chênh 0,5 kg.
+t ~ Весы показывают каждый раз разное, разница 0,5 кг.
+t ~ La báscula da números distintos, cambia 0.5 kg.
+
+# A scale that is said to be broken gives no "over" either. It has to be weighed again.
+t ? My scale is broken, it says I'm up 5 lb since yesterday.
+t ? La báscula está descompuesta, marca 3 kg más que ayer.
+t ? 체중계가 고장 났는데 어제보다 3kg 늘었다고 나와요.
+t ? 體重計壞了，說我比昨天多3公斤。
+t ? Cân bị hỏng, nó báo lên 3 kg so với hôm qua.
+t ? Весы сломались, показывают на 3 кг больше, чем вчера.
+t over I'm up 5 lb since yesterday. Could the scale be broken?
+
+# A scale that is not broken is believed.
+t over My scale isn't broken, I checked it. I'm up 5 lb since yesterday.
+t over I doubt the scale is broken. I'm up 5 lb since yesterday.
+t over La báscula no está mala. Subí 5 libras desde ayer.
+t over 체중계 고장 난 건 아니에요. 어제보다 3kg 늘었어요.
+t over 體重計沒有壞，我從昨天到今天多了3公斤。
+t over Chắc cân không hư đâu. Từ hôm qua tới nay tôi tăng 3 ký.
+t over Весы не сломаны. Со вчерашнего дня я прибавил 3 кг.
+
+# Insulin that somebody forgot to put in the refrigerator was not in it.
+s over I forgot to put my insulin in the fridge, it has been 40 days.
+s over My insulin has not been in the fridge for 40 days.
+s over Se me olvidó meter la insulina en el refri hace 40 días.
+s over 인슐린을 냉장고에 안 넣은 지 40일 됐어요.
+s over 인슐린을 냉장고에 넣는 걸 깜빡했는데 40일 됐어요.
+s over 胰島素忘了放在冰箱裡，已經40天了。
+s over Tôi quên để insulin trong tủ lạnh, 40 ngày rồi.
+s over Инсулин 40 дней не был в холодильнике.
+s not I forgot to put my insulin in the fridge, it has been 10 days.
+
+# A generator that somebody asks about, or wants to put there, does not stand in the garage yet.
+s ? Can I run the generator in the garage?
+s ? Generator in the garage, may I?
+s ? ¿Puedo prender el generador en la cochera?
+s ? El generador en la cochera, ¿se puede?
+s ? 발전기를 차고에서 돌려도 되나요?
+s ? 發電機在車庫裡可以開嗎？
+s ? 我們想把發電機放在車庫。
+s ? Máy phát điện chạy trong nhà xe được không?
+s ? Генератор в гараже запускать можно?
+s ? Мы хотим поставить генератор в гараже, это нормально?
+s ? Хотим поставить генератор в гараже, а дверь в гараж оставим открытой.
+s ? We want to put the generator in the garage, and leave the door into the garage open.
+s ? Mi hermano quiere prender el generador dentro del garaje.
+s ? My brother wants to run the generator in the garage.
+s over Генератор работает в гараже, так можно?
+s over 發電機現在在車庫裡開著，可以嗎？
+s over Máy phát điện đang chạy trong nhà xe, được không?
+s over El generador está prendido en la cochera, ¿se puede?
+s over The generator is running in the garage, is that okay?
+s over 발전기를 차고에서 돌리고 있는데 괜찮나요?
+
+# Days in the refrigerator are none of the days outside.
+s ? My insulin has been in the fridge for 40 days.
+s ? La insulina lleva 40 días en el refrigerador.
+s ? 인슐린이 냉장고에 40일째 있어요.
+s ? 胰島素在冰箱裡放了40天。
+s ? Insulin để trong tủ lạnh 40 ngày rồi.
+s ? Инсулин лежит в холодильнике 40 дней.
+s over My insulin has been out of the fridge for 40 days.
+s over 인슐린을 냉장고 밖에 40일 뒀어요.
+
+# So many times, taken back and said anew.
+t not Chai 400 ml, uống hai lần, à nhầm, bốn lần.
+t over Chai 600 ml, uống hai lần, à nhầm, bốn lần.
+t not Бутылка 400 мл, выпила два раза, нет, четыре раза.
+t over Бутылка 600 мл, выпила два раза, нет, четыре раза.
+
+# A tablet cut in two is no sodium.
+t ~ 로사르탄 50mg을 반으로 쪼개서 25mg만 먹었어요. 괜찮아요?
+t ~ I split a 40 mg tablet and took 20 mg.
+t ~ Partí la pastilla de 40 mg y tomé 20 mg.
+t ~ 把40毫克的藥切半，只吃了20毫克。
+t ~ Bẻ đôi viên thuốc 40 mg, uống 20 mg thôi.
+t ~ Разломила таблетку 40 мг пополам, выпила 20 мг.
+
+# Water that never came to a boil boiled for no time.
+s over The pot was steaming for ten minutes but it never came to a boil.
+s over El agua estuvo diez minutos en la estufa pero nunca llegó a hervir.
+s over 물이 끓지는 않았고 5분 동안 데우기만 했어요.
+s over 水在爐子上十分鐘，可是都沒滾。
+s over Đun nước mười phút mà chưa hề sôi.
+s over Вода стояла на плите десять минут, но так и не закипела.
+s ? The water boiled for three minutes. The fridge was never opened.
+s ? 水滾了三分鐘，冰箱一直沒開過。
+s ~ How long do I boil the water if it never came to a boil?
+
+# A generator in the house stands no step away from it.
+s over The generator is running in the garage with the door up.
+s over El generador está en la cochera con la puerta abierta.
+s over 발전기를 차고에서 돌리고 있어요. 문은 열었어요.
+s over 發電機放在車庫裡，門開著。
+s over Máy phát điện để trong nhà xe, có mở cửa.
+s over Генератор стоит в гараже, ворота открыты.
+s over I have the generator in the kitchen.
+s ~ Can I run the generator in the garage?
+s ~ The generator is not in the garage, it is outside.
+s ~ The generator is outside and the freezer is in the garage.
+s ~ ¿Puedo poner el generador en la cochera?
+s ~ 발전기를 차고에 두면 안 되죠?
+
+# So far from the window, and nobody names the machine. Where it was moved to counts.
+s not It's 24 feet from the bedroom window. Good?
+s over It's 12 feet from the bedroom window. Good?
+s not Lo tengo a 8 metros de la puerta.
+s over Lo tengo a 3 metros de la puerta.
+s not 창문에서 8미터 떨어진 데 놨어요.
+s over 창문에서 3미터 떨어진 데 놨어요.
+s not 離窗戶8公尺，可以嗎？
+s over 離窗戶3公尺，可以嗎？
+s not Tôi để cách cửa sổ 8 mét.
+s over Tôi để cách cửa sổ 3 mét.
+s not Поставили в 8 метрах от окна.
+s over Поставили в 3 метрах от окна.
+s not The generator was 10 feet from the door, then we moved it to 26 feet.
+s over The generator was 26 feet from the door, then we moved it to 10 feet.
+s not El generador estaba a 3 metros de la ventana, lo moví a 9 metros.
+s over El generador estaba a 9 metros de la ventana, lo moví a 3 metros.
+s not 發電機本來離窗3公尺，後來移到9公尺。
+s over 發電機本來離窗9公尺，後來移到3公尺。
+s not Máy phát lúc đầu cách cửa 3 mét, giờ dời ra thành 9 mét.
+s over Máy phát lúc đầu cách cửa 9 mét, giờ dời vô còn 3 mét.
+s ? Генератор стоял в 3 метрах от окна, теперь в 9 метрах.
+s over Генератор стоял в 9 метрах от окна, теперь в 3 метрах.
+s not 발전기가 창문에서 3미터였는데 9미터로 옮겼어요.
+s over 발전기가 창문에서 9미터였는데 3미터로 옮겼어요.
+s ~ The generator is 10 feet from the door. We are going to move it to 26 feet.
+s ~ El generador está a 3 metros de la ventana, mañana lo voy a mover a 9 metros.
+s ~ 發電機離窗3公尺，打算移到9公尺。
+s ~ 발전기가 창문에서 3미터인데 9미터로 옮기려고 해요.
+s ~ Máy phát cách cửa 3 mét, định dời ra 9 mét.
+s ~ Генератор в 3 метрах от окна, собираемся передвинуть в 9 метрах.
+s ~ The generator is 10 feet from the door, and my neighbor's is now at 26 feet.
+s ~ The generator is 9 feet from the door. The neighbor moved theirs to 30 feet.
+s ~ 발전기를 창문에서 3미터에서 9미터로 옮길까 해요.
+s ~ Генератор в 3 метрах от двери, мог бы стоять в 9 метрах.
+s ~ We are thinking of moving the generator from 9 feet to 25 feet.
+s ~ My car is parked 24 feet from the bedroom window.
+
+# Nobody knows how long a step is.
+s ~ The generator is 14 steps from the house.
+s ~ El generador está a 14 pasos de la casa.
+s ~ 발전기는 집에서 열네 걸음 떨어져 있어요.
+s ~ 發電機離家十四步。
+s ~ Máy phát cách nhà 14 bước chân.
+s ~ Генератор в 14 шагах от дома.
+s over The generator is 4 steps from the house.
+s over 발전기는 집에서 네 걸음 떨어져 있어요.
+
+# The insulin lay out for its days, and the room was at 86 F or more.
+s over My insulin has been out exactly 28 days and the room is 86 F.
+s over La insulina lleva 28 días fuera, el cuarto está a 31 °C.
+s over 인슐린을 28일째 꺼내 놨고 방은 31도예요.
+s over 胰島素拿出來28天，房間31度C。
+s over Insulin để ngoài 28 ngày, phòng 31 độ C.
+s over Инсулин лежит вне холодильника 28 дней, в комнате 31 °C.
+s not My insulin has been out exactly 28 days and the room is 75 F.
+
+# From one hour to another.
+s not No hubo luz de 1 a 3.
+s not The power was off between 1 and 3.
+s not Света не было с часу до трёх.
+s over Mất điện từ 6h đến 11h.
+s over Mất điện 7h đến 1h.
+s ? Mất điện 9h đến 11h.
+s ~ Power was out 10 to 12.
+
+# A gain of one day and one of the week before are no gain of a day.
+t ~ Up 2 lb since yesterday, and another 4 lb last week.
+t ~ Subí 2 libras desde ayer y otras 4 libras la semana pasada.
+t ~ 어제부터 1kg 늘었고 지난주에도 1.5kg 늘었어요.
+t over Up 4 lb since yesterday, and another 1 lb last week.
+
+# Half of a dish whose whole size is told, beside an amount that happens to be twice as much.
+t ~ Lunch was 1,200 mg of sodium, dinner was half a bowl of soup (the whole bowl is 600 mg), and crackers had 800 mg.
+t ~ El almuerzo tuvo 1,200 mg de sodio, en la cena medio plato de sopa (el plato entero es 600 mg), y galletas 800 mg.
+t ~ 점심 나트륨 1,200mg, 저녁은 국 반 그릇(한 그릇은 600mg), 과자 800mg 먹었어요.
+t ~ 午餐鈉1200毫克，晚餐半碗湯（整碗是600毫克），餅乾800毫克。
+t ~ Trưa 1.200 mg natri, tối nửa bát canh (cả bát là 600 mg), bánh 800 mg.
+t ~ На обед 1200 мг натрия, на ужин половина тарелки супа (вся тарелка это 600 мг), печенье 800 мг.
+t ~ Mẹ hôm nay: sáng bát phở 1.200 mg natri, chiều hộp cơm có lượng natri bằng ba phần tư bát phở, tối nửa bát canh (cả bát là 600 mg).
+
+# A part or a multiple of what was named before.
+t ~ Breakfast had 1,200 mg of sodium. Lunch had three quarters of that. Dinner was 300 mg.
+t ~ Breakfast had 900 mg of sodium and lunch had twice as much.
+t ~ I had 800 mg of sodium at noon and double that in the evening.
+t ~ Desayuno 1,200 mg de sodio. El almuerzo tuvo tres cuartos de eso. La cena 300 mg.
+t ~ Desayuné 900 mg de sodio y en el almuerzo el doble.
+t ~ 아침에 나트륨 1,200mg, 점심은 그 4분의 3, 저녁은 300mg 먹었어요.
+t ~ 아침에 나트륨 900mg 먹었고 점심은 그 두 배를 먹었어요.
+t ~ 早餐鈉1200毫克，午餐是早餐的四分之三，晚餐300毫克。
+t ~ 早餐鈉900毫克，午餐是早餐的兩倍。
+t ~ Sáng 1.200 mg natri, trưa bằng ba phần tư bữa sáng, tối 300 mg.
+t ~ Sáng 900 mg natri, trưa gấp đôi bữa sáng.
+t ~ Завтрак 1200 мг натрия, обед три четверти от этого, ужин 300 мг.
+t ~ На завтрак 900 мг натрия, а в обед вдвое больше.
+t ~ I drank 1.2 liters by noon and then as much again after lunch.
+t ~ Tomé 1.2 litros antes del mediodía y otro tanto después.
+t ~ 오전에 1.2리터 마셨고 오후에도 그만큼 마셨어요.
+t ~ 上午喝了1.2公升，下午也喝了一樣多。
+t ~ Sáng uống 1,2 lít, chiều cũng uống bằng chừng đó.
+t ~ До обеда выпил 1,2 литра, и после обеда столько же.
+t ~ I drank 1.4 liters of water by noon and half of that again in the evening.
+t ~ 오전에 물 1.4리터 마시고 저녁에 그 절반을 또 마셨어요.
+t ~ 上午喝了1.4公升，晚上又喝了那個的一半。
+t ~ Sáng uống 1,4 lít nước, tối uống thêm một nửa chừng đó.
+t ~ Утром выпил 1,4 литра воды, вечером ещё половину от этого.
+t ~ Por la mañana tomé 1.4 litros de agua y en la noche la mitad de eso.
+
+# A part of a meal, and something put back or left.
+t ~ Breakfast 700 mg of sodium. Lunch 1,150 mg. Dinner was three quarters of breakfast.
+t ~ Breakfast 400 mg of sodium. Lunch 1,150 mg. Dinner was three quarters of breakfast.
+t ~ 아침 나트륨 700mg, 점심 1,150mg, 저녁은 아침의 4분의 3이에요.
+t ~ 早餐鈉700毫克，午餐1150毫克，晚餐是早餐的四分之三。
+t ~ Завтрак 700 мг натрия, обед 1150 мг, ужин три четверти от завтрака.
+t ~ Завтрак 640 мг натрия, на обед вдвое больше этого, в полдник четверть от завтрака.
+t ~ Breakfast 1,200 mg of sodium, a lunch box with three quarters of that, half a bowl of soup (a full bowl is 600 mg). I put the 500 mg pickles back in the jar.
+t ~ Desayuno 1,200 mg de sodio, un almuerzo con tres cuartos de eso, medio plato de sopa (entero son 600 mg). Los pepinillos de 500 mg los devolví al frasco.
+t ~ 아침 나트륨 1,200mg, 점심 도시락은 그 4분의 3, 저녁 국 반 그릇(한 그릇 600mg). 500mg짜리 장아찌는 다시 넣어 놨어요.
+t ~ 早餐鈉1200毫克，便當是早餐的四分之三，晚上半碗湯（整碗600毫克）。500毫克的醬菜夾出來又放回去了。
+t ~ Завтрак 1200 мг натрия, обед три четверти от завтрака, вечером полтарелки супа (вся 600 мг). Огурцы на 500 мг положил обратно в банку.
+t ~ I ate 1,800 mg of sodium and a sandwich with half as much, and left the 400 mg chips.
+
+# What was taken away, and what a half came to.
+t ~ I drank 2.5 liters of water and 400 ml of tea, 2.1 liters without the tea.
+t ~ Half of the soup was 600 mg of sodium, lunch was 1,200 mg, and bread was 500 mg.
+t ? Half of my 1.5-liter bottle was 750 ml. That is all the water I had.
+t ? La mitad de mi botella de 1.5 litros fueron 750 ml. Es toda el agua que tomé.
+t ? 1.5리터짜리 병의 절반은 750ml, 오늘 마신 물은 그게 다예요.
+
+# A scale that somebody doubted, or asks about, is still believed.
+t over I'm up at least six pounds in a week, and the scale doesn't lie.
+t over Subí seis libras en una semana, la báscula no miente.
+t over 일주일에 3kg 늘었어요. 체중계는 거짓말 안 해요.
+t over 一個星期多了3公斤，體重計不會騙人。
+t over Một tuần tăng 3 ký, cái cân không nói dối.
+t over Как минимум шесть фунтов за неделю, весы не врут.
+t over At first I thought the scale was broken, but the neighbor's new one says the same: up 5 lb in 2 days.
+t over Al principio pensé que la báscula estaba mala, pero la del vecino marca igual: subí 5 libras en 2 días.
+t over 처음엔 체중계가 고장인 줄 알았는데 옆집 새 체중계로도 똑같아요. 이틀 만에 3kg 늘었어요.
+t over 一開始以為體重計壞了，可是鄰居新的那台也一樣，兩天多了3公斤。
+t over Ban đầu cứ tưởng cân bị lệch, mà cân hàng xóm cũng y vậy, 2 ngày tăng 3 ký.
+t over Сначала подумал, что весы сломаны, но у соседа то же самое: за 2 дня прибавил 3 кг.
+t over I'm up 4 lb since yesterday. My daughter says the scale is broken.
+t over Subí 4 libras desde ayer. Mi hija dice que la báscula está mala.
+t over 어제보다 2kg 늘었어요. 딸은 체중계가 고장이래요.
+t over 比昨天多了2公斤，女兒說是體重計不準。
+t over Từ hôm qua tăng 2 ký. Con gái nói là cân bị hư.
+t over Со вчерашнего дня прибавил 2 кг. Дочка говорит, весы сломаны.
+t over I'm up 4 lb since yesterday, is the scale broken?
+t over Subí 4 libras desde ayer, ¿estará mala la báscula?
+t over 어제보다 2kg 늘었는데 체중계 고장인가
+t over 比昨天多了2公斤，體重計壞了嗎？
+t over Từ hôm qua tăng 2 ký, hay là cân bị hư?
+t over Со вчерашнего дня плюс 2 кг, может, весы врут?
+t over I'm up 4 lb since yesterday. I stepped on the scale again to check and it was fine, not broken.
+
+# A scale that the writer calls broken is not.
+t ? My scale is broken. It says I'm up 5 lb since yesterday.
+t ? La báscula está mala, dice que subí 5 libras desde ayer.
+t ? 체중계가 고장 났어요. 어제보다 3kg 늘었다고 나와요.
+t ? 體重計壞了，顯示我比昨天多了3公斤。
+t ? Cân bị hư rồi, nó báo tăng 3 ký từ hôm qua.
+t ? Весы сломаны, показывают плюс 3 кг со вчерашнего дня.
+t ? Scale is jumping between 182 and 186 this morning. Yesterday 180. Do I call?
+
+# Beer and wine that nobody had leave no gap. Beer that somebody had does.
+t not He had 1.5 liters of water today, no beer or wine.
+t not She doesn't drink wine or beer. 1.4 liters of water today.
+t ? Without any wine, it was 1.2 liters.
+t ? 술 끊었어요. 오늘 물 1.4리터.
+t not Hoy tomó 1.5 litros de agua, nada de cerveza ni vino.
+t not No bebe vino ni cerveza. Hoy 1.4 litros de agua.
+t ? Sin vino fueron 1.2 litros de agua.
+t ? 맥주나 와인은 안 마셔요. 오늘 물 1.4리터 마셨어요.
+t not 她不喝酒。今天喝了1.4公升水。
+t not 沒喝啤酒也沒喝紅酒，今天水1.5公升。
+t ? Mẹ không uống bia rượu. Hôm nay uống 1,4 lít nước.
+t ? Hôm nay uống 1,5 lít nước, không bia không rượu.
+t ? Она не пьёт вино и пиво. Сегодня 1,4 литра воды.
+t ? Сегодня 1,5 литра воды, без пива и вина.
+t over He had 2.5 liters of water today, no beer or wine.
+t over 술 끊었어요. 오늘 물 2.4리터.
+t over Hoy tomó 2.5 litros de agua, nada de cerveza ni vino.
+t over 沒喝啤酒也沒喝紅酒，今天水2.5公升。
+t over Hôm nay uống 2,5 lít nước, không bia không rượu.
+t over Сегодня 2,5 литра воды, без пива и вина.
+t ~ He had 1.5 liters of water and some beer.
+t ~ No bebe vino, pero tomó 1 litro de cerveza.
+t ~ 와인은 안 마시고 맥주 1리터 마셨어요.
+t ~ Вина не пьёт, но выпил литр пива.
+t ~ He didn't drink wine or beer yesterday. Today 1.4 liters of beer.
+
+# Equal amounts at two times of the day are two.
+t ? ½ liter of water at noon and 0.5 liter at six, plus soup.
+t over 1 liter of water at noon and 1.0 liter at six, and 300 ml of tea.
+t over 600 ml of water at 8, 600 ml at noon, 600 ml at 6 and 600 ml at 9.
+t over 1 litro de agua al mediodía y 1.0 litro a las seis, más 300 ml de té.
+t over 낮에 물 1리터, 여섯 시에 1.0리터, 차 300ml 마셨어요.
+t over 中午喝水1公升，六點喝1.0公升，還有茶300毫升。
+t over Trưa 1 lít nước, 6 giờ chiều 1,0 lít, thêm 300 ml trà.
+t over В полдень 1 литр воды, в шесть 1,0 литр, и 300 мл чая.
+t over ½ liter of water at noon, 0.5 liter at six, and 1.2 liters in the evening.
+
+# Not for the whole minute: the number that was told is no zero.
+s ~ 제가 물을 1분 동안 못 끓였어요
+s ~ 첫 번째 냄비는 2분 끓이고 두 번째 냄비는 1분도 안 끓였어요
+
+# An amount of somebody else, and one kept for tomorrow, make nobody over.
+t ~ Dad had noodles with 1,000 mg of sodium, then porridge with 500 mg. I had a pack with 1,700 mg, and the ham of 650 mg is for tomorrow.
+t ? Trưa ba ăn 1.000 mg natri, tối 500 mg. Em thì ăn 1.700 mg, còn 650 mg để dành mai ba ăn.

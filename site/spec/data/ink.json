@@ -1,0 +1,166 @@
+{
+  "networks": {
+    "count": 269,
+    "failures": 0,
+    "medianBytes": {
+      "rows": 6024,
+      "brotli": 2027,
+      "ink": 930
+    },
+    "totalBytes": {
+      "rows": 1710035,
+      "brotli": 550118,
+      "ink": 269990
+    },
+    "fit": [
+      {
+        "bytes": 700,
+        "brotli": 12,
+        "ink": 81
+      },
+      {
+        "bytes": 1300,
+        "brotli": 45,
+        "ink": 207
+      },
+      {
+        "bytes": 2300,
+        "brotli": 176,
+        "ink": 261
+      }
+    ],
+    "fitOneCode": 265,
+    "fitVersion26": 206,
+    "note": "ink is the whole unsealed frame; a seal adds 94 bytes"
+  },
+  "milliseconds": {
+    "warm": 128.8,
+    "press": 41.7,
+    "unpack": 31.6,
+    "note": "Node, 3 threads at once; press includes drawing the code"
+  },
+  "seconds": 26.9,
+  "samples": [
+    {
+      "name": "take_home_sheet",
+      "rows": 4326,
+      "brotli": 1419,
+      "primed": {
+        "stream": 278,
+        "inkWithSeal": 377,
+        "version": "16-M"
+      },
+      "cold": {
+        "stream": 956,
+        "inkWithSeal": 1055,
+        "version": "24-L"
+      },
+      "streamBytesByPart": {
+        "primed": {
+          "instructions": {
+            "text": 1784,
+            "stream": 4.1
+          },
+          "lines": {
+            "text": 854,
+            "stream": 268.6
+          },
+          "wiring": {
+            "text": 1403,
+            "stream": 2
+          },
+          "rest": {
+            "text": 285,
+            "stream": 2.4
+          }
+        },
+        "cold": {
+          "instructions": {
+            "text": 1784,
+            "stream": 470.7
+          },
+          "lines": {
+            "text": 854,
+            "stream": 279.8
+          },
+          "wiring": {
+            "text": 1403,
+            "stream": 140
+          },
+          "rest": {
+            "text": 285,
+            "stream": 64.8
+          }
+        }
+      }
+    },
+    {
+      "name": "storm_sheet",
+      "rows": 3399,
+      "brotli": 1194,
+      "primed": {
+        "stream": 305,
+        "inkWithSeal": 404,
+        "version": "17-M"
+      },
+      "cold": {
+        "stream": 822,
+        "inkWithSeal": 921,
+        "version": "25-M"
+      },
+      "streamBytesByPart": {
+        "primed": {
+          "instructions": {
+            "text": 1407,
+            "stream": 4.2
+          },
+          "lines": {
+            "text": 820,
+            "stream": 292.6
+          },
+          "wiring": {
+            "text": 865,
+            "stream": 2.4
+          },
+          "rest": {
+            "text": 307,
+            "stream": 5.3
+          }
+        },
+        "cold": {
+          "instructions": {
+            "text": 1407,
+            "stream": 377.3
+          },
+          "lines": {
+            "text": 820,
+            "stream": 299.6
+          },
+          "wiring": {
+            "text": 865,
+            "stream": 72.2
+          },
+          "rest": {
+            "text": 307,
+            "stream": 72.9
+          }
+        }
+      }
+    },
+    {
+      "name": "little_oven_pizza",
+      "rows": 8213,
+      "brotli": 2861,
+      "primed": {
+        "stream": 584,
+        "inkWithSeal": 683,
+        "version": "22-M"
+      },
+      "cold": {
+        "stream": 599,
+        "inkWithSeal": 698,
+        "version": "22-M"
+      }
+    }
+  ]
+}

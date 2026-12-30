@@ -1,0 +1,813 @@
+{
+  "level_choice": {
+    "codes": [
+      {
+        "sheet": "take_home_sheet",
+        "M": 16,
+        "Q": 19
+      },
+      {
+        "sheet": "storm_sheet",
+        "M": 17,
+        "Q": 20
+      }
+    ],
+    "frame": "1440 x 2560, the whole page in view and filling 94% of the frame unless said otherwise, as turned; tilt 20 degrees about a random axis, blur 1 px, noise 8 grey levels unless said otherwise",
+    "readers": {
+      "ours": "site/scan decode()",
+      "once": "one pass of zxing-cpp over the frame as it is"
+    },
+    "winner": "M",
+    "total": {
+      "of": 416,
+      "ours": {
+        "M": 360,
+        "Q": 359,
+        "onlyM": 17,
+        "onlyQ": 16
+      },
+      "once": {
+        "M": 209,
+        "Q": 168,
+        "onlyM": 59,
+        "onlyQ": 18
+      }
+    },
+    "table": [
+      {
+        "name": "tilt 0",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 16,
+          "Q": 15,
+          "onlyM": 1,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "tilt 15",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 15,
+          "Q": 15,
+          "onlyM": 0,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "tilt 30",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 12,
+          "Q": 9,
+          "onlyM": 3,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "tilt 45",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 7,
+          "Q": 3,
+          "onlyM": 4,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "tilt 55",
+        "of": 16,
+        "ours": {
+          "M": 15,
+          "Q": 12,
+          "onlyM": 3,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 5,
+          "Q": 1,
+          "onlyM": 4,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "blur 1.5 px",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 8,
+          "Q": 1,
+          "onlyM": 7,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "blur 2 px",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 14,
+          "onlyM": 2,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 1,
+          "Q": 0,
+          "onlyM": 1,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "blur 2.5 px",
+        "of": 16,
+        "ours": {
+          "M": 7,
+          "Q": 4,
+          "onlyM": 3,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 0,
+          "Q": 0,
+          "onlyM": 0,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "page fills 80% of the frame",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 13,
+          "Q": 5,
+          "onlyM": 8,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "page fills 65% of the frame",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 8,
+          "Q": 2,
+          "onlyM": 6,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "page fills 50% of the frame",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 11,
+          "onlyM": 5,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 0,
+          "Q": 0,
+          "onlyM": 0,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "crease 10 degrees",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 15,
+          "onlyM": 1,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 13,
+          "Q": 10,
+          "onlyM": 3,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "crease 20 degrees",
+        "of": 16,
+        "ours": {
+          "M": 11,
+          "Q": 9,
+          "onlyM": 2,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 7,
+          "Q": 8,
+          "onlyM": 0,
+          "onlyQ": 1
+        }
+      },
+      {
+        "name": "crease 35 degrees",
+        "of": 16,
+        "ours": {
+          "M": 7,
+          "Q": 6,
+          "onlyM": 1,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 2,
+          "Q": 2,
+          "onlyM": 1,
+          "onlyQ": 1
+        }
+      },
+      {
+        "name": "thumb 5%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 16,
+          "Q": 13,
+          "onlyM": 3,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "thumb 10%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 16,
+          "Q": 13,
+          "onlyM": 3,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "thumb 15%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 11,
+          "Q": 13,
+          "onlyM": 0,
+          "onlyQ": 2
+        }
+      },
+      {
+        "name": "thumb 20%",
+        "of": 16,
+        "ours": {
+          "M": 0,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 16
+        },
+        "once": {
+          "M": 0,
+          "Q": 10,
+          "onlyM": 0,
+          "onlyQ": 10
+        }
+      },
+      {
+        "name": "thumb 25%",
+        "of": 16,
+        "ours": {
+          "M": 0,
+          "Q": 0,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 0,
+          "Q": 0,
+          "onlyM": 0,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "coffee ring 5%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 6,
+          "Q": 6,
+          "onlyM": 1,
+          "onlyQ": 1
+        }
+      },
+      {
+        "name": "coffee ring 10%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 4,
+          "Q": 4,
+          "onlyM": 0,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "coffee ring 15%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 7,
+          "Q": 5,
+          "onlyM": 2,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "coffee ring 20%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 10,
+          "Q": 8,
+          "onlyM": 3,
+          "onlyQ": 1
+        }
+      },
+      {
+        "name": "coffee ring 25%",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 6,
+          "Q": 6,
+          "onlyM": 2,
+          "onlyQ": 2
+        }
+      },
+      {
+        "name": "bad photocopy",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 15,
+          "Q": 13,
+          "onlyM": 2,
+          "onlyQ": 0
+        }
+      },
+      {
+        "name": "uneven light",
+        "of": 16,
+        "ours": {
+          "M": 16,
+          "Q": 16,
+          "onlyM": 0,
+          "onlyQ": 0
+        },
+        "once": {
+          "M": 11,
+          "Q": 6,
+          "onlyM": 5,
+          "onlyQ": 0
+        }
+      }
+    ],
+    "seconds": 400,
+    "threads": 10
+  },
+  "frame": "1440 x 2560, the whole page in view and filling 94% of the frame, random tilt axis and up to 20 degrees of roll; tilt 20 degrees, blur 1 px (sigma), noise 8 grey levels unless said otherwise",
+  "codes": {
+    "sheet": "the take-home sheet as pressed (level M)",
+    "v20": "a full version 20-M code",
+    "v26": "a full version 26-M code"
+  },
+  "reading": [
+    {
+      "name": "version 20, tilt 45, blur 1 px, noise 8",
+      "code": "v20",
+      "read": 100,
+      "plain": 26,
+      "of": 100,
+      "module_px": 2.29,
+      "ms": 1084
+    },
+    {
+      "name": "version 26, tilt 30, blur 1 px, noise 8",
+      "code": "v26",
+      "read": 8,
+      "plain": 2,
+      "of": 8,
+      "module_px": 2.73,
+      "ms": 884
+    },
+    {
+      "name": "tilt 0 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 8,
+      "of": 8,
+      "module_px": 3.24,
+      "ms": 47
+    },
+    {
+      "name": "tilt 15 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 6,
+      "of": 8,
+      "module_px": 2.95,
+      "ms": 59
+    },
+    {
+      "name": "tilt 30 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 4,
+      "of": 8,
+      "module_px": 2.94,
+      "ms": 744
+    },
+    {
+      "name": "tilt 45 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 2,
+      "of": 8,
+      "module_px": 2.69,
+      "ms": 1022
+    },
+    {
+      "name": "tilt 55 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 1,
+      "of": 8,
+      "module_px": 2.57,
+      "ms": 1272
+    },
+    {
+      "name": "tilt 60 degrees",
+      "code": "v20",
+      "read": 3,
+      "plain": 0,
+      "of": 8,
+      "module_px": 1.92,
+      "ms": 2552
+    },
+    {
+      "name": "tilt 65 degrees",
+      "code": "v20",
+      "read": 2,
+      "plain": 1,
+      "of": 8,
+      "module_px": 2.22,
+      "ms": 1970
+    },
+    {
+      "name": "blur 1.5 px",
+      "code": "v20",
+      "read": 8,
+      "plain": 2,
+      "of": 8,
+      "module_px": 3.28,
+      "ms": 730
+    },
+    {
+      "name": "blur 2 px",
+      "code": "v20",
+      "read": 6,
+      "plain": 0,
+      "of": 8,
+      "module_px": 3.01,
+      "ms": 2356
+    },
+    {
+      "name": "blur 2.5 px",
+      "code": "v20",
+      "read": 1,
+      "plain": 0,
+      "of": 8,
+      "module_px": 3.15,
+      "ms": 2964
+    },
+    {
+      "name": "blur 3 px",
+      "code": "v20",
+      "read": 0,
+      "plain": 0,
+      "of": 8,
+      "module_px": 2.97,
+      "ms": 2343
+    },
+    {
+      "name": "page fills 80% of the frame",
+      "code": "v20",
+      "read": 8,
+      "plain": 4,
+      "of": 8,
+      "module_px": 2.71,
+      "ms": 737
+    },
+    {
+      "name": "page fills 65% of the frame",
+      "code": "v20",
+      "read": 8,
+      "plain": 0,
+      "of": 8,
+      "module_px": 2.28,
+      "ms": 1175
+    },
+    {
+      "name": "page fills 50% of the frame",
+      "code": "v20",
+      "read": 7,
+      "plain": 0,
+      "of": 8,
+      "module_px": 1.76,
+      "ms": 2182
+    },
+    {
+      "name": "page fills 40% of the frame",
+      "code": "v20",
+      "read": 1,
+      "plain": 0,
+      "of": 8,
+      "module_px": 1.23,
+      "ms": 2758
+    },
+    {
+      "name": "noise 16 grey levels",
+      "code": "v20",
+      "read": 8,
+      "plain": 5,
+      "of": 8,
+      "module_px": 3.16,
+      "ms": 713
+    },
+    {
+      "name": "noise 30 grey levels",
+      "code": "v20",
+      "read": 8,
+      "plain": 0,
+      "of": 8,
+      "module_px": 2.95,
+      "ms": 1167
+    },
+    {
+      "name": "thumb over 5%, free corner",
+      "code": "v20",
+      "read": 8,
+      "plain": 5,
+      "of": 8,
+      "module_px": 3.05,
+      "ms": 63
+    },
+    {
+      "name": "thumb over 10%, free corner",
+      "code": "v20",
+      "read": 8,
+      "plain": 5,
+      "of": 8,
+      "module_px": 3.07,
+      "ms": 118
+    },
+    {
+      "name": "thumb over 15%, free corner",
+      "code": "v20",
+      "read": 1,
+      "plain": 0,
+      "of": 8,
+      "module_px": 3.02,
+      "ms": 3758
+    },
+    {
+      "name": "thumb over 20%, free corner",
+      "code": "v20",
+      "read": 0,
+      "plain": 0,
+      "of": 8,
+      "module_px": 2.7,
+      "ms": 5223
+    },
+    {
+      "name": "thumb over 5%, anywhere on the edge",
+      "code": "v20",
+      "read": 4,
+      "plain": 4,
+      "of": 8,
+      "module_px": 2.93,
+      "ms": 2220
+    },
+    {
+      "name": "coffee ring over 10%",
+      "code": "v20",
+      "read": 8,
+      "plain": 4,
+      "of": 8,
+      "module_px": 3.02,
+      "ms": 1213
+    },
+    {
+      "name": "folded in three, 25 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 5,
+      "of": 8,
+      "module_px": 2.7,
+      "ms": 272
+    },
+    {
+      "name": "crease through the code, 10 degrees",
+      "code": "v20",
+      "read": 8,
+      "plain": 6,
+      "of": 8,
+      "module_px": 3.42,
+      "ms": 69
+    },
+    {
+      "name": "crease through the code, 20 degrees",
+      "code": "v20",
+      "read": 3,
+      "plain": 1,
+      "of": 8,
+      "module_px": 2.99,
+      "ms": 8978
+    },
+    {
+      "name": "crease through the code, 35 degrees",
+      "code": "v20",
+      "read": 3,
+      "plain": 0,
+      "of": 8,
+      "module_px": 3.19,
+      "ms": 6673
+    },
+    {
+      "name": "bad photocopy",
+      "code": "v20",
+      "read": 8,
+      "plain": 5,
+      "of": 8,
+      "module_px": 3.07,
+      "ms": 136
+    },
+    {
+      "name": "uneven light",
+      "code": "v20",
+      "read": 8,
+      "plain": 3,
+      "of": 8,
+      "module_px": 3.08,
+      "ms": 876
+    }
+  ],
+  "flattening": [
+    {
+      "name": "four marks",
+      "of": 8,
+      "placed": 8,
+      "marks": 4,
+      "middle_mm": 0.02,
+      "worst_mm": 0.02,
+      "said_mm": 0.04
+    },
+    {
+      "name": "three, the name corner folded back",
+      "of": 8,
+      "placed": 8,
+      "marks": 3,
+      "middle_mm": 0.07,
+      "worst_mm": 0.14,
+      "said_mm": 0.32
+    },
+    {
+      "name": "two, the lower ones",
+      "of": 8,
+      "placed": 8,
+      "marks": 2,
+      "middle_mm": 0.37,
+      "worst_mm": 0.87,
+      "said_mm": 1.42
+    },
+    {
+      "name": "two, the left ones",
+      "of": 8,
+      "placed": 8,
+      "marks": 2,
+      "middle_mm": 0.08,
+      "worst_mm": 0.15,
+      "said_mm": 0.34
+    },
+    {
+      "name": "none, the code alone",
+      "of": 8,
+      "placed": 8,
+      "marks": 0,
+      "middle_mm": 0.95,
+      "worst_mm": 1.27,
+      "said_mm": 2.89
+    },
+    {
+      "name": "four marks, tilt 45",
+      "of": 8,
+      "placed": 8,
+      "marks": 4,
+      "middle_mm": 0.03,
+      "worst_mm": 0.04,
+      "said_mm": 0.04
+    },
+    {
+      "name": "four marks, folded in three, 10 degrees",
+      "of": 8,
+      "placed": 8,
+      "marks": 3,
+      "middle_mm": 10.14,
+      "worst_mm": 12.87,
+      "said_mm": 9.68
+    }
+  ],
+  "seconds": 191,
+  "threads": 8,
+  "pictures": 396,
+  "processor_seconds": 353
+}

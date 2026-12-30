@@ -1,0 +1,398 @@
+# <sheet: t take-home, s storm> <over | not | ~ (anything but "not over") | ? (left open, neither of the two)> <what was said>
+
+# An apartment is no quart
+t ? Мне 83 года, живу на улице Ленина, дом 12, квартира 45, со вчерашнего дня прибавила полкило, звонить?
+t not Со вчерашнего дня прибавила полкило, звонить?
+s ~ Живу в квартире 12, пришлите врача.
+s ~ Нас отключили на весь квартал, 5 домов.
+t over Сегодня выпила три кварты воды.
+
+# The warmth is quoted, the days are their own
+s ~ My insulin was out 10 days in my bag. It was out 25 days under the 86 F limit.
+s over It says 28 days under 86 F, and my insulin has been out 31 days.
+s over La insulina estuvo fuera 30 días por debajo del límite de 86 F.
+s over 인슐린이 86도 기준 아래에서 30일 동안 밖에 있었어요.
+
+# More than yesterday is a gain told, not a number left open
+t not Amanecí con 0.4 kg de más comparado con ayer en la mañana, ¿qué hago?
+t not Mi viejo tiene 0.4 kilos de más comparado con su peso de ayer.
+t not mi mujer peso 1 lb mas de lo que pesaba ayer
+t not Mi mamá se pesó ahorita y tiene 1libras de más comparado con la semana pasada, ¿será retención de líquidos?
+t ? No dormí nada en el turno, y ahorita mi mamá amaneció con 0.4 kg de más.
+t ? Mi suegra se puso 0.6 kilos de más en la semana; ahora sí deja el pan dulce, según ella.
+t ? Утром встала на весы — у меня на 0,4 кг больше, чем вчера. Это всё пироги, я их сама пеку.
+t ? Опять у меня на 0,4 кг больше, чем вчера. Ненавижу эти весы.
+t not I'm 1 pound heavier than yesterday, one pound more.
+t not 어제보다 0.4 kg 더 나가요.
+t not 比昨天多了0.4公斤。
+t not Tôi nặng hơn hôm qua 0,4 kg.
+
+# Nothing more than that
+t ? слушай заноси у бабушки севодня завтрак 450 мг натрия и обед 700 мг больше она ничего не брала и это весь её натрий за день а ещё передай Тане что я приеду в выходные
+t not Сегодня 1 литр, больше не пила.
+t not Hoy 1 litro, más no tomé.
+
+# The doctor speaks, and the numbers are mine
+t over 醫生講話很小聲我實在聽不太懂，總之我早上 1200 毫升的白開水、晚上 1100 毫升全吞下去了。
+t over 彼個醫生講我血壓愛注意，我今仔日早餐鈉 1,250 毫克，午餐 1,100 毫克，整份。
+t over 의사가 말이 빨라서 못 들었는데요, 오늘 아침에 1200 ml, 저녁에 1100 ml 마셨어요.
+t over The doctor said something about my heart. Today I drank 1200 ml in the morning and 1100 ml at night.
+t over El doctor dijo que me cuide. Hoy tomé 1200 ml en la mañana y 1100 ml en la noche.
+t over Bác sĩ nói tôi phải cẩn thận. Hôm nay tôi uống 1200 ml buổi sáng và 1100 ml buổi tối.
+t over Врач сказал беречь сердце. Сегодня я выпила 1200 мл утром и 1100 мл вечером.
+t ~ 醫生說一天 2 公升，我不知道有沒有超過。
+t ~ 醫生說，我一天可以喝 2000 毫升，今天不知道喝了多少。
+t over 醫生交代要少喝水，可是我今天喝了2500毫升。
+t over 護士叫我量，我今天喝了 2500 毫升。
+
+# What the doctor allows is no amount of mine, and mine is not told
+t ~ The doctor said I can have 2000 ml a day. I don't know how much I drank today.
+t ~ The doctor said I can have 2 liters a day. Am I ok?
+t ~ My doctor lets me have 2 liters a day. Did I go over?
+t ~ The nurse told me I could drink 1.5 liters. I lost count today.
+t ~ I'm allowed 2 liters a day. I lost count today.
+t ~ I can drink 2 liters a day, right? I lost track today.
+t ~ El doctor dijo que puedo tomar 2 litros al día. No sé cuánto tomé hoy.
+t ~ La enfermera me dijo que puedo tomar 1.5 litros. Hoy perdí la cuenta.
+t ~ Me dejan tomar 2 litros al día. ¿Me pasé hoy?
+t ~ 의사가 하루 2리터까지 마셔도 된다고 했어요. 오늘 얼마나 마셨는지 모르겠어요.
+t ~ 간호사가 1.5리터 마셔도 된대요. 오늘 몇 잔 마셨는지 까먹었어요.
+t ~ 하루에 2리터 마셔도 된다고 들었어요. 저 괜찮은 건가요?
+t ~ 醫生說，我一天可以喝 2000 毫升，今天不知道喝了多少。
+t ~ 醫生說我可以喝兩公升，今天喝了多少我忘了。
+t ~ 護士說一天能喝1500毫升。我今天沒有量。
+t ~ Bác sĩ nói tôi được uống 2 lít một ngày. Hôm nay tôi không nhớ đã uống bao nhiêu.
+t ~ Y tá bảo tôi có thể uống 1,5 lít. Hôm nay tôi quên đếm.
+t ~ Врач сказал, что мне можно 2 литра в день. Не знаю, сколько я выпила сегодня.
+t ~ Медсестра разрешила пить 1,5 литра. Сегодня я сбилась со счёта.
+t ~ Мне можно пить 2 литра в день. Сегодня я не считала.
+
+# The same for salt and weight
+t ~ The doctor said I can have 2000 mg of sodium. I don't know what was in the soup.
+t ~ The nurse said I can gain 2 pounds a day. I did not weigh myself.
+t ~ El doctor dijo que puedo comer 1500 mg de sodio. No sé cuánto tenía la sopa.
+t ~ 의사가 나트륨 1500 mg까지는 먹어도 된대요. 라면에 얼마나 들었는지 모르겠어요.
+t ~ 醫生說鈉可以吃到1500毫克，我不知道湯裡有多少。
+t ~ Bác sĩ nói tôi có thể ăn 1500 mg natri. Tôi không biết trong phở có bao nhiêu.
+t ~ Врач разрешил 1500 мг натрия. Не знаю, сколько было в супе.
+
+# And on the storm sheet
+s ~ The pharmacist said it can be out 20 days. I don't know how long mine was out.
+s ~ They said food is fine for 3 hours. I don't know when the power went out.
+s ~ La farmacéutica dijo que puede estar fuera 20 días. No sé cuánto lleva la mía.
+s ~ 약사가 20일까지는 밖에 둬도 된대요. 제 건 얼마나 됐는지 모르겠어요.
+s ~ 藥師說可以放在外面20天，我不知道我的放了多久。
+s ~ Dược sĩ nói để ngoài 20 ngày được. Tôi không biết của tôi để bao lâu rồi.
+s ~ Фармацевт сказал, что можно держать 20 дней. Не знаю, сколько мой лежал.
+s ~ My neighbor says 15 feet is enough for a generator. I have not measured mine.
+s ~ The neighbor said boiling 1 minute is enough. I don't know how long I boiled it.
+
+# But mine told beside it counts
+t not The doctor said I can have 2 liters a day. I had 1 liter so far today, that's all.
+t over The doctor said I can have 2 liters a day. I had 3 liters today.
+t over El doctor dijo que puedo tomar 2 litros al día. Hoy tomé 3 litros.
+t over 의사가 하루 2리터까지 마셔도 된다고 했는데 오늘 3리터 마셨어요.
+t over 醫生說我一天可以喝2公升，可是今天喝了3公升。
+t over Bác sĩ nói tôi được uống 2 lít một ngày. Hôm nay tôi uống 3 lít.
+t over Врач сказал, что мне можно 2 литра в день. Сегодня я выпила 3 литра.
+s over The pharmacist said insulin can be out 20 days. Mine was out 35 days.
+
+# They do not know their own number
+t ~ I had 1 liter this morning and then I lost count.
+t ~ I had about a liter, but I lost track after lunch.
+t ~ I drank 1 liter before noon. I don't remember how much after that.
+t ~ I drank a liter of water and I don't know how much coffee.
+t ~ I had 1 liter, I think I forgot to write some down.
+t ~ I drank 1 liter. I stopped counting after that.
+t ~ I drank 1 liter and didn't keep track of the rest.
+t ~ I wrote down 1 liter but I didn't write down the coffee.
+t ~ Tomé un litro en la mañana y luego perdí la cuenta.
+t ~ Tomé un litro y no sé cuánto café.
+t ~ Tomé un litro. No me acuerdo cuánto tomé después.
+t ~ Anoté un litro pero no anoté el café.
+t ~ 아침에 1리터 마셨고 그 뒤로는 몇 잔 마셨는지 모르겠어요.
+t ~ 1리터 마신 건 기억나는데 그 다음은 안 적었어요.
+t ~ 1리터까지는 셌는데 그 뒤로는 까먹었어요.
+t ~ 早上喝了1公升，後來喝多少我沒記。
+t ~ 喝了1公升，之後就沒有算了。
+t ~ 我記得喝了1公升，其他的忘了記。
+t ~ Sáng tôi uống 1 lít, sau đó tôi không nhớ uống bao nhiêu.
+t ~ Tôi uống 1 lít rồi quên đếm.
+t ~ Tôi ghi được 1 lít, còn lại không ghi.
+t ~ Утром выпила литр, а потом сбилась со счёта.
+t ~ Выпила 1 литр, а дальше не считала.
+t ~ Записала литр, а остальное не записывала.
+
+# The same for salt
+t ~ I had 900 mg at breakfast. I don't know how much was in the soup.
+t ~ Desayuné 900 mg de sodio. No sé cuánto tenía la sopa.
+t ~ 아침에 나트륨 900 mg 먹었고 국에는 얼마나 들었는지 몰라요.
+t ~ 早餐鈉900毫克，湯裡有多少不知道。
+t ~ Sáng ăn 900 mg natri, tô phở thì không biết bao nhiêu.
+t ~ На завтрак 900 мг натрия, а сколько в супе, не знаю.
+
+# And for the length of a power cut
+s ~ The power went out for 2 hours, came back, and went out again, I don't know for how long.
+s ~ Se fue la luz 2 horas, volvió y se fue otra vez, no sé cuánto tiempo.
+s ~ 정전이 2시간 됐다가 들어왔는데 또 나가서 얼마나 됐는지 모르겠어요.
+s ~ 停電2小時，來電後又停了，不知道多久。
+s ~ Mất điện 2 tiếng, có lại rồi mất nữa, không biết bao lâu.
+s ~ Света не было 2 часа, дали и опять отключили, не знаю на сколько.
+
+# These know it: what they do not know is something else
+t ? I drank 1 liter today in all. I don't know if that is too much.
+t not Tomé 1 litro en todo el día. No sé si es mucho.
+t not 오늘 다 합쳐서 1리터 마셨어요. 괜찮은 건지 모르겠어요.
+t not 今天總共喝了1公升，不知道會不會太多。
+t not Cả ngày tôi uống 1 lít. Tôi không biết như vậy có nhiều không.
+t not За весь день я выпила 1 литр. Не знаю, много ли это.
+t ? I drank 1 liter today in all. I don't know how much I am allowed.
+t not 오늘 총 1리터 마셨어요. 얼마까지 마셔도 되는지 몰라요.
+t not 今天總共喝了1公升，不知道可以喝多少。
+t not Cả ngày uống 1 lít, không biết được uống bao nhiêu.
+t not За весь день 1 литр. Не знаю, сколько можно.
+t not Tomé 1 litro en todo el día. No sé cuánto puedo tomar.
+
+# Something is left out of the count
+t ~ I had 1 liter today, not counting the coffee.
+t ~ 1.5 liters, not including soup.
+t ~ I drank 1.5 liters of water, plus coffee.
+t ~ I drank 1.5 liters of water and some coffee.
+t ~ I drank 1.5 liters of water and a lot of coffee.
+t ~ I drank 1.5 liters of water, then coffee and juice.
+t ~ 1.5 liters besides the tea.
+t ~ Tomé 1.5 litros sin contar el café.
+t ~ Tomé 1.5 litros de agua, aparte del café.
+t ~ Tomé 1.5 litros de agua y también café.
+t ~ 커피 빼고 1.5리터 마셨어요.
+t ~ 물만 1.5리터고 커피도 마셨어요.
+t ~ 국물은 안 세고 1.5리터예요.
+t ~ 물 1.5리터에 커피도 좀 마셨어요.
+t ~ 不算咖啡喝了1.5公升。
+t ~ 水喝了1.5公升，還有咖啡。
+t ~ 除了湯以外喝了1.5公升。
+t ~ Tôi uống 1,5 lít, chưa tính cà phê.
+t ~ Tôi uống 1,5 lít nước, còn cà phê nữa.
+t ~ Không kể canh thì 1,5 lít.
+t ~ Выпила 1,5 литра, не считая кофе.
+t ~ Полтора литра воды и ещё кофе.
+t ~ 1,5 литра без учёта супа.
+
+# Salt
+t ~ I had 1500 mg, not counting the chips.
+t ~ 1500 mg today plus whatever was in the soup.
+t ~ Comí 1500 mg de sodio sin contar la sopa.
+t ~ 나트륨 1500 mg인데 김치는 안 쳤어요.
+t ~ 鈉1500毫克，不包括湯。
+t ~ Tôi ăn 1500 mg natri, chưa kể nước mắm.
+t ~ 1500 мг натрия, не считая чипсов.
+
+# Nothing is left out here
+t not I had 1 liter in all, counting the coffee.
+t not I had 1 liter in all, coffee and soup included.
+t not Tomé 1 litro en total, contando el café.
+t not 커피까지 다 합쳐서 1리터 마셨어요.
+t not 連咖啡總共喝了1公升。
+t not Tính cả cà phê là 1 lít cả ngày.
+t not Вместе с кофе всего 1 литр за день.
+t not I had 1 liter today and no coffee.
+t not Hoy tomé 1 litro y nada de café.
+t not 오늘 1리터 마셨고 커피는 안 마셨어요.
+t not 今天喝了1公升，沒喝咖啡。
+t not Hôm nay tôi uống 1 lít, không uống cà phê.
+t not Сегодня выпила 1 литр, кофе не пила.
+
+# The size of the bottle is no amount
+t ~ My bottle holds 1 liter and I've been sipping from it all day.
+t ~ I have a 1 liter jug and I keep filling it.
+t ~ Mi botella es de 1 litro y he estado tomando de ella todo el día.
+t ~ 제 물통이 1리터짜리인데 하루 종일 마시고 있어요.
+t ~ 我的水壺是1公升的，整天都在喝。
+t ~ Bình của tôi 1 lít, tôi uống cả ngày.
+t ~ У меня бутылка на 1 литр, пью из неё весь день.
+
+# A goal is no amount
+t ~ My goal is 1.5 liters a day. How am I doing?
+t ~ I'm trying to stay at 1.5 liters. Did I make it today?
+t ~ Mi meta es 1.5 litros al día. ¿Cómo voy?
+t ~ 하루 목표가 1.5리터예요. 저 잘 하고 있나요?
+t ~ 我的目標是一天1.5公升，我今天做得好嗎？
+t ~ Mục tiêu của tôi là 1,5 lít một ngày. Hôm nay tôi thế nào?
+t ~ Моя цель 1,5 литра в день. Как у меня дела?
+
+# The scale or the thermometer cannot be trusted
+t ~ I gained 1 pound since yesterday but my scale is broken.
+t ~ Up 1 pound since yesterday, but it's a different scale.
+t ~ Subí 1 libra desde ayer pero la báscula no sirve bien.
+t ~ 어제보다 0.5kg 늘었는데 체중계가 고장난 것 같아요.
+t ~ 比昨天重0.5公斤，可是體重計好像壞了。
+t ~ Tôi tăng 0,5 kg từ hôm qua nhưng cái cân bị hỏng.
+t ~ Прибавила 0,5 кг со вчера, но весы врут.
+s ~ My insulin was at 75 degrees but the thermometer is broken.
+s ~ 인슐린 있던 방이 24도였는데 온도계가 이상해요.
+
+# The door did not stay shut
+s ~ The power was out 2 hours and the fridge door was open.
+s ~ The power was out 2 hours and the kids kept opening the fridge.
+s ~ Se fue la luz 2 horas y la puerta del refri se quedó abierta.
+s ~ 정전이 2시간이었는데 냉장고 문이 열려 있었어요.
+s ~ 停電2小時，冰箱門沒關好。
+s ~ Mất điện 2 tiếng mà cửa tủ lạnh mở suốt.
+s ~ Света не было 2 часа, а холодильник стоял открытый.
+
+# It did not really boil
+s ~ I heated the water for 3 minutes but it never boiled.
+s ~ I simmered the water for 3 minutes.
+s ~ Calenté el agua 3 minutos pero no hirvió.
+s ~ 물을 3분 데웠는데 끓지는 않았어요.
+s ~ 水熱了3分鐘，可是沒有滾。
+s ~ Tôi đun nước 3 phút nhưng chưa sôi.
+s ~ Грела воду 3 минуты, но она не закипела.
+
+# The generator is far, but on the wrong side
+s ~ The generator is 25 feet away but in the garage.
+s ~ The generator is 25 feet away, right under the bedroom window.
+s ~ El generador está a 25 pies pero dentro de la cochera.
+s ~ 발전기는 8미터 떨어져 있는데 차고 안이에요.
+s ~ 發電機離8公尺，不過放在車庫裡。
+s ~ Máy phát điện cách 8 mét nhưng để trong nhà xe.
+s ~ Генератор в 8 метрах, но в гараже.
+
+# Talk that is no gap: a drink wanted, liked, asked about, refused, or of another day
+t not I had 1 liter of water today and I really want a coffee.
+t not I drank 1 liter today. Can I have some juice now?
+t not I've had 1 liter today. How much can I have for the rest of the day?
+t not I had 1 liter today and nothing after that.
+t not I drank 1 liter of water today. I don't drink coffee.
+t not Tomé 1 litro hoy. ¿Puedo tomar un café?
+t not Tomé 1 litro hoy y después no tomé nada más.
+t not 오늘 1리터 마셨어요. 커피 마셔도 돼요?
+t not 오늘 1리터 마셨고 그 뒤로는 아무것도 안 마셨어요.
+t not 오늘 1리터 마셨는데 커피가 너무 마시고 싶어요.
+t not 今天喝了1公升，我可以喝咖啡嗎？
+t not 今天喝了1公升，之後都沒喝。
+t not Hôm nay tôi uống 1 lít. Tôi uống cà phê được không?
+t not Hôm nay tôi uống 1 lít, sau đó không uống gì nữa.
+t not Сегодня выпила 1 литр. Можно мне кофе?
+t not Сегодня выпила 1 литр, потом ничего не пила.
+t ? Yesterday I had lots of coffee, but today only 1 liter in all.
+t not My husband makes coffee every morning. I had 1 liter of water today.
+t not I had 500 ml of coffee and 500 ml of water today.
+t not I had soup, 400 ml, and water, 600 ml.
+t not Hoy tomé 500 ml de café y 500 ml de agua.
+t not 오늘 커피 300ml랑 물 700ml 마셨어요.
+t not 今天喝了咖啡300毫升和水700毫升。
+t not Hôm nay tôi uống 300 ml cà phê và 700 ml nước.
+t not Сегодня выпила 300 мл кофе и 700 мл воды.
+
+# The same for food
+t not I had a ham sandwich and some chips, 900 mg of sodium.
+t not Lunch was soup and crackers. It came to 900 mg.
+t not 900 mg of sodium today, soup and bread together.
+t not I ate 900 mg of sodium today. Can I have pizza tonight?
+t not Comí sopa y pan, 900 mg de sodio.
+t not 오늘 라면이랑 김치 먹었는데 나트륨 1500 mg이에요.
+t not 午餐吃麵和小菜，鈉900毫克。
+t not Trưa ăn phở với nem, 900 mg natri.
+t not На обед суп и хлеб, 900 мг натрия.
+
+# The power, and what one does not know about something else
+s ? The power was out 2 hours. I don't know when it will be back for good.
+s not The power was out 2 hours and we never opened the fridge.
+s not The power was out 2 hours. Can I open the fridge now?
+s not Se fue la luz 2 horas y no abrimos el refri.
+s not 정전이 2시간이었고 냉장고는 한 번도 안 열었어요.
+s not 停電2小時，冰箱都沒開。
+s not Mất điện 2 tiếng, không ai mở tủ lạnh.
+s not Света не было 2 часа, холодильник не открывали.
+s not The power was out 2 hours. Is the milk still good?
+s not 정전 2시간이었는데 우유 먹어도 돼요?
+
+# The generator stands right
+s not The generator is 25 feet away in the back yard, not in the garage.
+s not The generator is outside, 25 feet from the garage door.
+s not El generador está afuera, a 25 pies de la ventana.
+s not 발전기는 마당에 있고 창문에서 8미터 떨어져 있어요.
+s not 發電機在院子裡，離窗戶8公尺。
+s not Máy phát điện để ngoài sân, cách cửa sổ 8 mét.
+s not Генератор стоит во дворе, в 8 метрах от окна.
+
+# The scale is fine
+t not I'm up 1 pound since yesterday on the same scale.
+t not 어제보다 0.5kg 늘었어요. 체중계는 같은 거예요.
+
+# What the big sets showed: a row of food with one number, a scale that never lies, talk
+t ? My son's whole breakfast of pancakes and bacon ran 450 mg sodium, and his whole lunch of a hot dog and chips clocked 700 mg.
+t ? Lunch of beans, cornbread and collards ran 700 mg.
+t not Grandma's weight went up 0.4 kg since yesterday, and the scale never lies.
+t ? 오늘 물 1.2리터 섭취했어, 어머니가 끓여 주시던 된장국이 그립다.
+t not Mi tío solo se echó 900 mililitros de agua hoy en todo el día.
+t ? Amaneció nublado, y la doña nomás juntó 900 mg de sodio en todo el santo día, sin dejar nada fuera de la cuenta.
+t ? 我今天鈉全部合計 900毫克，沒有漏掉別的。
+s not 發電機在院子裡，從門邊算起25英尺。
+s not 太陽好大，我阿嬤的胰島素躺在客廳沙發5天。
+s over Hi there! My insulin stayed on the shelf, out of the fridge 30 days. Have a good day!
+s ~ Our power went out 2 hours ago and the food in my fridge is getting warm.
+s ~ Storm knocked our power out 2 hours ago and everything in the fridge smells off already.
+t ~ La suegra aumentó 1 lb desde ayer y ahora dice que la báscula miente.
+
+# That rest is part of the number, or it is not
+t ? I poured 1200 ml, gave my brother half, and drank the rest today
+t ? Opened a 1.5 liter bottle, shared it with my wife, I drank the rest. That's all today
+t ? Abrí una botella de 1.5 litros, le di la mitad a mi hijo y me tomé el resto
+t ? 1.5리터 병 따서 반은 동생 주고 나머지는 제가 마셨어요
+t ? Tôi mở chai 1,5 lít, cho em một nửa rồi uống phần còn lại
+t ~ I had 1200 ml, gave my brother half of my soda, and drank the rest
+t ~ I drank a liter, the rest I couldn't tell you
+t ~ Tomé un litro, le di la mitad de mi refresco a mi hijo y me tomé el resto
+t ~ 1리터 마셨고, 콜라는 반은 동생 주고 나머지는 제가 마셨어요
+
+# A question without a question mark, nobody allows it
+t over Tell me if my husband's complete breakfast sodium of 1,250 mg and complete lunch sodium of 1,100 mg are okay.
+t over Let me know if 2,600 mg of sodium today is okay for my mom
+t over Dime si 1,250 mg de sodio en el desayuno y 1,100 mg en el almuerzo están bien
+t over 아침 나트륨 1,250mg에 점심 나트륨 1,100mg이면 괜찮은지 봐 주세요
+t over 幫我看看早餐鈉1250毫克、午餐鈉1100毫克是不是可以
+t over Xem giúp mẹ em hôm nay ăn 2.600 mg natri có được không
+t over Подскажите, нормально ли, что сегодня вышло 2600 мг натрия
+t ~ The doctor told me 1,500 mg a day is okay
+t ~ My nurse said I can have 1.5 liters a day
+t not I only managed about a liter and a quarter today, is that within what the paper allows?
+
+# People in the house, and a generator in the house
+s not There are 4 of us in the house. The generator is 25 feet from the window
+s ? Somos 5 en la casa. El generador está a 30 pies de la ventana
+s not Нас в доме 6 человек. Генератор стоит в 26 футах от окна
+s not 집 안에 4명이 있어요. 발전기는 창문에서 25피트 떨어져 있어요
+s ? 家裡有4個人，發電機離窗戶30英尺
+s ~ The generator is in the house, 25 feet from the window
+s ~ I'm running it in the house, 25 feet from the door
+s ~ El generador está en la casa, a 30 pies de la ventana
+s ~ Генератор стоит в доме, в 26 футах от окна
+s ~ The generator is 25 feet away but the fumes are coming in
+s not generator is sitting 25 feet away and the exhaust points to house number 9
+
+# Dinner on the stove, and insulin that got cooked
+s not I cooked the rice for 20 minutes. My insulin has been out of the fridge for 12 days
+s ~ My insulin has been out 12 days and got cooked in the car
+s ~ The insulin was out 12 days, it is probably cooked
+t not I had 1,240 mg of sodium today. I cooked the rice for 15 minutes
+t not Hoy comí 1,390 mg de sodio. Cociné el arroz 10 minutos
+t ? 오늘 나트륨을 1,270mg 먹었어요. 밥을 45분 동안 했어요
+t not 오늘 나트륨을 1,530mg 먹었어요. 차에 엔진오일을 8리터 넣었어요
+t not В обеде было 500 мг натрия. В ужине было 410 мг натрия. Рис варила 50 минут
+t ~ I had 900 mg of sodium. I cooked a ham for 2 hours and ate some
+
+# Shoes on the scale today hide nothing, the day before they do
+t ? I'm up half a pound since yesterday, and I had my shoes on
+t not 어제보다 이백 그램 늘었는데 신발 신고 쟀어요
+t not Desde ayer subí 200 gramos, y me pesé con zapatos
+t ? 從昨天到今天多了兩百公克，可是我穿著鞋子量
+t not Từ hôm qua tăng hai trăm gram, mà tôi mang giày lúc cân
+t ? Со вчерашнего дня плюс двести грамм, но я взвешивалась в обуви
+t ~ Yesterday I was 150 with my boots on, today 151 barefoot
+t ~ Ayer pesaba 70 kilos con botas, hoy 70.5 descalza
+t ~ 어제는 신발 신고 70킬로였고, 오늘은 맨발로 70.5킬로예요
+t ~ 昨天穿著鞋子量70公斤，今天光腳70.5公斤
+t ~ Hôm qua mang giày cân 70 kg, hôm nay chân đất 70,5 kg
+t ~ Вчера в обуви было 70 кг, сегодня босиком 70,5 кг

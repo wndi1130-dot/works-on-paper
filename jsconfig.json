@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "target": "ES2023", "module": "NodeNext", "moduleResolution": "NodeNext", "lib": ["ES2023", "DOM", "DOM.Iterable"], "allowJs": true, "checkJs": true, "strict": true, "noEmit": true, "skipLibCheck": true, "types": [] },
+  "include": ["site/ink/**/*.js", "site/scan/**/*.js", "site/sheet/**/*.js", "site/reader/**/*.js", "site/paper/**/*.js", "site/ui/**/*.js", "site/door/**/*.js", "site/r/**/*.js", "site/press/**/*.js", "site/any/**/*.js", "site/spec/**/*.js", "site/*.js"],
+  "exclude": ["site/runtime", "site/**/vendor", "node_modules"]
+}

@@ -1,0 +1,135 @@
+/* The printed sheet and the magnet card. Every length is in --in, one printed inch.
+   Set --in on the paper or on anything around it: 1in for a print, calc(100cqw / 8.5) to fill a box. */
+@property --in { syntax: "<length>"; inherits: true; initial-value: 96px; }
+
+.paper {
+  position: relative;
+  box-sizing: border-box;
+  width: calc(8.5 * var(--in));
+  height: calc(11 * var(--in));
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--paper, #fff);
+  color: var(--ink, #14191B);
+  font-family: var(--sans);
+  font-size: calc(13 / 72 * var(--in));
+  font-weight: 450; /* a little more than regular, so that thin strokes survive a copy of a copy */
+  line-height: 1.24;
+  text-align: left;
+  text-rendering: geometricPrecision;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  hyphens: manual;
+}
+.paper :is(h1, h2, p, ul, ol, li) { margin: 0; padding: 0; font-weight: inherit; list-style: none; }
+.paper b { font-weight: 700; }
+
+.paper .box {
+  position: absolute;
+  box-sizing: border-box;
+  left: calc(var(--x) * var(--in));
+  top: calc(var(--y) * var(--in));
+  width: calc(var(--w) * var(--in));
+  height: calc(var(--h) * var(--in));
+}
+.paper .fit { font-size: calc(var(--pt) / 72 * var(--in)); }
+.paper svg { display: block; fill: currentColor; overflow: visible; }
+.paper .code { shape-rendering: crispEdges; }
+.paper .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Head: one row each, smaller when it must be */
+.paper :is(.title, .from, .dates, h2) { white-space: nowrap; }
+.paper .title { display: flex; align-items: flex-end; font-weight: 700; line-height: 1; letter-spacing: -.018em; }
+.paper .title:is(:lang(ko), :lang(zh-Hant)) { font-size: calc(var(--pt) * .84 / 72 * var(--in)); letter-spacing: 0; padding-bottom: calc(.05 * var(--in)); }
+
+/* Still too long at the smallest size: the end is left out, and one can see that. */
+.paper :is(.from.cut, .name.cut, .foot.cut > :first-child) { min-width: 0; overflow-x: clip; text-overflow: ellipsis; }
+
+/* The name corner */
+.paper .corner .name { text-align: center; white-space: nowrap; }
+.paper .fold { fill: none; stroke: currentColor; stroke-width: .014; stroke-dasharray: .08 .05; }
+.paper .hint {
+  position: absolute;
+  left: calc((8.5 - var(--fold)) * var(--in));
+  top: 0;
+  width: calc(3.2 * var(--in));
+  padding-top: calc(.05 * var(--in));
+  font-size: calc(9.5 / 72 * var(--in));
+  font-weight: 550;
+  text-align: center;
+  transform: rotate(45deg);
+  transform-origin: 0 0;
+}
+
+/* Groups: space, one heavy rule, a short heading */
+.paper h2 {
+  border-top: calc(.03 * var(--in)) solid currentColor;
+  padding-top: .36em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.paper .slots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: end; font-weight: 600; text-align: center; line-height: 1.1; }
+
+/* Lines: a number everyone can point at, and one sentence */
+.paper .line { display: grid; grid-template-columns: calc(var(--text) * var(--in)) minmax(0, 1fr); align-items: baseline; align-content: start; padding-top: calc(var(--pad) * var(--in)); }
+.paper .n { font-weight: 800; font-size: 1.5em; line-height: calc(1em * 1.24 / 1.5); font-feature-settings: "tnum"; letter-spacing: -.02em; }
+.paper .said { display: block; position: relative; text-wrap: pretty; }
+.paper .whole { white-space: nowrap; }
+.paper .act { display: inline-block; } /* what to do goes to the next row as a whole when it does not fit beside the condition */
+.paper:lang(ko) { word-break: keep-all; }
+.paper .med .name, .paper .med .take { display: block; }
+.paper .med .said { width: calc(3.92 * var(--in)); line-height: 1.17; }
+.paper .med { align-content: center; padding: 0 0 calc(var(--pad) * .28 * var(--in)); }
+.paper .medicines .line:not(:first-child) { border-top: calc(.0095 * var(--in)) solid currentColor; }
+.paper .pills { position: absolute; top: 0; left: calc(var(--from) * var(--in)); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: calc(2.62 * var(--in)); height: 100%; }
+.paper .pills .slot { display: flex; align-items: center; justify-content: center; gap: calc(.045 * var(--in)); }
+.paper .pill { width: calc(.17 * var(--in)); height: calc(.17 * var(--in)); border-radius: 50%; background: currentColor; }
+.paper .none { width: calc(.12 * var(--in)); height: calc(.02 * var(--in)); background: currentColor; }
+
+/* The emergency stands alone */
+.paper .urgent { align-content: center; padding-right: calc(.17 * var(--in)); background: var(--ink, #14191B); color: var(--paper, #fff); }
+.paper .urgent .n { padding-left: calc(.17 * var(--in)); font-size: 1.2em; line-height: calc(1em * 1.24 / 1.2); }
+
+/* Beside the square */
+.paper .promise { display: flex; flex-direction: column; justify-content: flex-end; gap: .3em; }
+.paper .promise p { text-wrap: pretty; }
+.paper .what { font-weight: 700; font-size: 1.24em; line-height: 1.2; }
+.paper .tongues { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 1.6em; font-weight: 700; }
+.paper .tongues span { font-family: var(--sans); white-space: nowrap; }
+.paper .address { text-align: center; white-space: nowrap; }
+.paper .promise, .paper .address, .paper .foot { font-weight: 500; }
+.paper .foot { display: flex; justify-content: space-between; gap: 2em; white-space: nowrap; }
+
+/* The magnet card */
+.paper.card { width: calc(3.5 * var(--in)); height: calc(5 * var(--in)); }
+.card .band { background: var(--card, color-mix(in srgb, var(--stop, #C8261B) 84%, #000)); color: #fff; }
+.card h1 { display: flex; align-items: center; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+.card .site { font-weight: 500; white-space: nowrap; }
+.card .about { text-wrap: pretty; line-height: 1.22; }
+.card .asks { margin: 0; display: flex; flex-direction: column; gap: .34em; font-weight: 600; line-height: 1.15; overflow-wrap: anywhere; }
+.card .asks li { text-indent: -.45em; text-wrap: balance; }
+.card .facts { display: flex; flex-direction: column; justify-content: flex-end; gap: .5em; line-height: 1.18; overflow-wrap: anywhere; }
+.card .what { font-size: 1.14em; margin-bottom: auto; }
+
+/* The highlighter: under the words, darker where it meets something, left to right */
+.paper .stroke { z-index: -1; fill: var(--marker, #FFF04A); opacity: .88; mix-blend-mode: multiply; clip-path: inset(0 100% 0 0); }
+.paper .urgent .stroke { z-index: 1; opacity: 1; }
+.paper .marked .stroke {
+  clip-path: inset(0 -1% 0 0);
+  transition: clip-path calc(var(--slow, 420ms) * var(--share)) linear calc(var(--slow, 420ms) * var(--after));
+}
+@media (prefers-reduced-motion: reduce) { .paper .marked .stroke { transition: none; } }
+
+/* Where text is measured before it is shown */
+.paper-bench { --in: 96px; position: fixed; left: -100in; top: 0; visibility: hidden; pointer-events: none; }
+
+/* A page of its own when printed. On A4 the sheet shrinks by 3% to the width of the paper, so nothing is cut off. */
+@page { margin: 0; }
+@media print {
+  .paper.sheet { --in: calc(min(100vw / 8.5, 100vh / 11)) !important; margin: 0 auto; }
+  .paper { --paper: #fff; --ink: #000; break-inside: avoid; }
+}
+/* A hair narrower than the real box, so that a rounding in another size never turns a full row into two. */
+.paper-bench .fit { width: calc(var(--w) * var(--in) - 2px); }

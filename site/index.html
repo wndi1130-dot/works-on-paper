@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Works on Paper: a sheet of paper that is an AI agent</title>
+<meta name="description" content="A hospital sheet whose AI agents, facts, limits and signature are printed in one square. A phone reads the square and the sheet answers in your language, offline after one visit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://works-on-paper.vercel.app/">
+<meta property="og:title" content="Works on Paper: a sheet of paper that is an AI agent">
+<meta property="og:description" content="Its agents, facts, limits and signature are printed in one square. A phone reads the square and the sheet answers in your language, offline after one visit.">
+<meta property="og:image" content="https://works-on-paper.vercel.app/door/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A white fridge door. A phone held over a printed hospital sheet shows the same lines in Korean, one of them marked in yellow.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#E8EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#20282B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="door/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="samples/take_home_sheet.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="font" href="fonts/atkinson-next.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="ui/tokens.css">
+<link rel="stylesheet" href="ui/fonts.css">
+<link rel="stylesheet" href="ui/base.css">
+<link rel="stylesheet" href="paper/paper.css">
+<link rel="stylesheet" href="door/props.css">
+<link rel="stylesheet" href="door/door.css">
+<link rel="stylesheet" href="door/lower.css">
+<link rel="modulepreload" href="door/app.js">
+<link rel="modulepreload" href="r/state.js">
+<link rel="modulepreload" href="sheet/words.js">
+<link rel="modulepreload" href="ui/dom.js">
+<link rel="modulepreload" href="ui/words.js">
+<link rel="modulepreload" href="door/door.js">
+<link rel="modulepreload" href="sheet/book.js">
+<link rel="modulepreload" href="sheet/lines.js">
+<link rel="modulepreload" href="sheet/units.js">
+<link rel="modulepreload" href="sheet/hear.js">
+<link rel="modulepreload" href="reader/open.js">
+<link rel="modulepreload" href="ink/ink.js">
+<link rel="modulepreload" href="scan/scan.js">
+<link rel="modulepreload" href="ui/answer.js">
+<link rel="modulepreload" href="ui/dialogs.js">
+<link rel="modulepreload" href="ui/receipt.js">
+<link rel="modulepreload" href="ui/speak.js">
+<link rel="modulepreload" href="door/glass.js">
+<link rel="modulepreload" href="door/lens.js">
+<link rel="modulepreload" href="door/look.js">
+<link rel="modulepreload" href="door/papers.js">
+<link rel="modulepreload" href="door/place.js">
+<link rel="modulepreload" href="door/words.js">
+<link rel="modulepreload" href="sheet/board-phrases.js">
+<link rel="modulepreload" href="sheet/gaps.js">
+<link rel="modulepreload" href="sheet/medicines.js">
+<link rel="modulepreload" href="sheet/names.js">
+<link rel="modulepreload" href="sheet/foods.js">
+<link rel="modulepreload" href="sheet/elsewhere.js">
+<link rel="modulepreload" href="sheet/numbers.js">
+<link rel="modulepreload" href="sheet/sheet.js">
+<link rel="modulepreload" href="ink/code.js">
+<link rel="modulepreload" href="ink/coder.js">
+<link rel="modulepreload" href="ink/errors.js">
+<link rel="modulepreload" href="ink/primer.js">
+<link rel="modulepreload" href="ink/seal.js">
+<link rel="modulepreload" href="ink/text.js">
+<link rel="modulepreload" href="scan/errors.js">
+<link rel="modulepreload" href="scan/math.js">
+<link rel="modulepreload" href="scan/raster.js">
+<link rel="modulepreload" href="scan/camera.js">
+<link rel="modulepreload" href="reader/steps.js">
+<link rel="modulepreload" href="sheet/check.js">
+<link rel="modulepreload" href="paper/words.js">
+<link rel="modulepreload" href="paper/geometry.js">
+<link rel="modulepreload" href="paper/paper.js">
+<link rel="modulepreload" href="sheet/ground.js">
+<link rel="modulepreload" href="ink/vendor/qrcode.js">
+<link rel="modulepreload" href="ink/guesser.js">
+<link rel="modulepreload" href="ink/vendor/ed25519.js">
+<link rel="modulepreload" href="sheet/recount.js">
+<link rel="modulepreload" href="sheet/reply.js">
+<link rel="modulepreload" href="sheet/scale.js">
+<link rel="modulepreload" href="config.js">
+<link rel="modulepreload" href="paper/layout.js">
+<link rel="modulepreload" href="paper/parts.js">
+<link rel="modulepreload" href="sheet/sway.js">
+<script type="module" src="door/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#question">Go to the question</a>
+<main>
+
+<section class="door" id="door" aria-label="A fridge door with papers on it">
+  <span id="origin" aria-hidden="true"></span>
+  <div class="beside">
+    <h1 class="letters" aria-label="Works on Paper">
+      <span class="word"><img class="letter" data-l="w" src="ui/props/letter-w.webp" alt="" draggable="false"><img class="letter" data-l="o1" src="ui/props/letter-o1.webp" alt="" draggable="false"><img class="letter" data-l="r1" src="ui/props/letter-r1.webp" alt="" draggable="false"><img class="letter" data-l="k" src="ui/props/letter-k.webp" alt="" draggable="false"><img class="letter" data-l="s" src="ui/props/letter-s.webp" alt="" draggable="false"></span>
+      <span class="word"><img class="letter" data-l="o2" src="ui/props/letter-o2.webp" alt="" draggable="false"><img class="letter" data-l="n" src="ui/props/letter-n.webp" alt="" draggable="false"></span>
+      <span class="word"><img class="letter" data-l="p1" src="ui/props/letter-p1.webp" alt="" draggable="false"><img class="letter" data-l="a" src="ui/props/letter-a.webp" alt="" draggable="false"><img class="letter" data-l="p2" src="ui/props/letter-p2.webp" alt="" draggable="false"><img class="letter" data-l="e" src="ui/props/letter-e.webp" alt="" draggable="false"><img class="letter" data-l="r2" src="ui/props/letter-r2.webp" alt="" draggable="false"></span>
+    </h1>
+    <p class="what">This sheet of paper is an AI&nbsp;agent. It answers your family in their own language.</p>
+    <p class="how" id="how" role="status">Drag the phone over the paper, or ask a question on a note.</p>
+    <div class="notes" id="notes" role="group" aria-label="Ask the paper">
+      <button type="button" class="note"><span>He gained 1.5&nbsp;kg since yesterday</span></button>
+      <button type="button" class="note"><span lang="es">¿Puede tomar ibuprofeno?</span></button>
+      <button type="button" class="note"><span>What does he take now?</span></button>
+      <form class="note write" id="ask" method="dialog">
+        <label for="question">Ask your own question</label>
+        <textarea id="question" rows="2" placeholder=" " autocomplete="off" enterkeyhint="send" data-agent-check="input"></textarea>
+        <button type="submit" class="send" data-agent-check="send">Ask</button>
+      </form>
+    </div>
+    <button type="button" id="open-settings" class="text-button" aria-haspopup="dialog" aria-controls="settings">Model settings</button>
+  </div>
+
+  <div class="papers" id="papers">
+    <div class="thing sheet" data-paper="take_home_sheet" data-place="front">
+      <div class="as-text"></div>
+      <img class="print" src="samples/take_home_sheet.webp" width="1700" height="2200" alt="" fetchpriority="high" draggable="false">
+      <div class="marks" aria-hidden="true"></div>
+      <button type="button" class="corner" aria-pressed="false">Fold the name corner back</button>
+      <button type="button" class="bring">Going home, the hospital sheet</button>
+    </div>
+    <div class="thing sheet" data-paper="storm_sheet" data-place="side">
+      <div class="as-text"></div>
+      <img class="print" src="samples/storm_sheet.webp" width="1700" height="2200" alt="" fetchpriority="low" draggable="false">
+      <div class="marks" aria-hidden="true"></div>
+      <button type="button" class="bring">Storm sheet, from the city</button>
+    </div>
+    <div class="thing card" data-paper="little_oven_pizza" data-place="side">
+      <div class="as-text"></div>
+      <img class="print" src="samples/little_oven_pizza.webp" width="700" height="1000" alt="" fetchpriority="low" draggable="false">
+      <span class="magnet pizza" aria-hidden="true"></span>
+      <button type="button" class="bring">Little Oven Pizza, a fridge magnet</button>
+    </div>
+    <span class="magnet red" aria-hidden="true"></span>
+    <span class="magnet black" aria-hidden="true"></span>
+  </div>
+
+  <div class="phone" id="phone" role="group" aria-label="The phone">
+    <button type="button" class="grip" id="grip" aria-label="Move the phone" aria-describedby="grip-how"></button>
+    <p class="sr" id="grip-how">Arrow keys move it. J and K go from line to line. S goes to the square and reads it.</p>
+    <div class="pane" id="pane">
+      <div class="lens-host" id="lens-host"></div>
+      <img class="shine" src="ui/props/phone-glass.webp" width="532" height="1152" alt="" draggable="false">
+      <svg class="brackets" id="brackets" aria-hidden="true" focusable="false"><path/><path/><path/><path/></svg>
+      <section class="panel on-paper" id="panel" data-scrolls hidden></section>
+      <nav class="tongues" id="tongues"></nav>
+    </div>
+    <img class="body" src="ui/props/phone.webp" width="776" height="1372" alt="" draggable="false">
+  </div>
+
+  <div class="strip-of-paper" id="receipt"><i class="roll" aria-hidden="true"></i><span class="magnet steel" aria-hidden="true"></span></div>
+  <div class="rise" id="rise"></div>
+</section>
+
+<div class="lower" id="lower"></div>
+
+</main>
+<p id="live" class="sr" role="status"></p>
+<dialog id="settings" class="settings-sheet" aria-labelledby="settings-title"></dialog>
+<noscript><p class="noscript">The phone on this page needs JavaScript to read the square. The printed sheet can be read without it.</p></noscript>
+</body>
+</html>

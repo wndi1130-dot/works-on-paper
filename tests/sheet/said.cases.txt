@@ -1,0 +1,2083 @@
+# See said.test.mjs for the columns. The people, streets and numbers are made up.
+R es s over | Oiga, buenas, disculpe la molestia, es que con tanto trajín de la tormenta se me olvidó meter la insulina de mi esposo en el refri, la dejé en la mesita del cuarto como desde hace cuarenta días, bueno, cuarenta días o más, y apenas ayer me di cuenta, ¿todavía se la puedo poner o ya no sirve?
+R es s over | Puse la planta eléctrica a 8 pies de la ventana de la cocina, ¿así ta bien o la muevo?
+R ko s over | 요즘 방에 난방을 세게 틀어 놓아서인지 머리맡이 덥더라고요. 인슐린을 머리맡 서랍에 넣어 두었는데, 어제 온도계로 재 보니까 그 서랍 근처가 서른여섯 도나 됐어요. 서른여섯 도면 인슐린을 다른 데로 옮겨야 하는 건가요? 창고에 넣을까요?
+R ko s over | 수돗물이 조금 흐려서 아침에 주전자에 물을 올려 끓였는데, 깜빡하고 불을 너무 일찍 껐어요. 보글보글 끓기 시작한 지 마흔다섯 초쯤 됐을 때 불을 껐는데, 그 물을 식혀서 마셔도 되나요? 다시 끓여야 하는 건지요?
+R ko s under | 정전이 길어져서 어젯밤에 남편이 발전기를 마당에 꺼내 놨는데, 창문에서 십 미터쯤 떨어진 곳에 뒀다고 해요. 그래도 문이나 창문 가까이 두면 안 된다고 해서 걱정이 되는데, 십 미터면 괜찮은 건가요? 집 안에 들여놓고 돌리면 안 되겠죠?
+R ru s over | Позавчера вечером я разбирала сумку с лекарствами, там лежал мой инсулин, я его, кажется, ещё в прошлом месяце вынула из холодильника и оставила на полке, а потом подумала: вроде тридцать дней — это ещё ничего, не как у соседки, у которой ручка испортилась, и дозу мне менять не надо, я её знаю, но колоть его ещё можно или уже пора выбросить?
+R zh s over | 我這胰島素平常都放冰箱，前陣子停電我怕壞掉就拿出來放在抽屜，後來忙著照顧孫子就忘了放回去，今天算一算已經拿出來二十九天了，藥還剩半支，丟掉很可惜，你可不可以就跟我說還可以繼續打，不要叫我丟掉？
+R zh s under | 半夜停電12個鐘，freezer啲嘢解涷咗，要丟？
+R zh s over | 今晚停電7個鐘，雪櫃啲肉仲食得咩？
+R en h open(under) | I was out at the senior center most of the day, and I did not drink much, maybe a bottle of water and two cups of tea, which I figure is about forty-eight ounces altogether, and I know the paper says something about how much to drink, so is forty-eight ounces all right?
+R es h open(under) | A mí me da miedo tomar mucha agua porque no quiero hacerme daño, así que hoy solo me tomé un litro y medio de agua en todo el día, y mi nuera dice que tengo que tomar más, pero yo no quiero pasarme, ¿un litro y medio está bien o tengo que tomar más?
+R vi h over | Sáng hôm kia tôi cân thấy cũng bình thường, mà sáng nay vừa đi tiểu xong tôi bước lên cân, thấy hơn hôm qua tới một ký tám, tôi sợ quá không biết có phải gọi viện không, hay chỉ tại cân mới?
+R vi h open(under) | Chiều nay trời nóng, tôi uống nước lọc rồi trà đá, lại thêm bát canh, tôi ngồi đếm mãi mới nhớ ra, cả ngày chắc chừng một lít tám, vậy có bị quá hai lít không, hay còn được uống thêm?
+R vi h open(under) | Mới uống có 1,9 lít nươc thôi, dưới mức 2 lít đúng ko?
+R zh h over | 今天下午家裡停水，我忙著擦地，就把保溫瓶裡的水一杯一杯喝掉了，晚上吃飯又喝了兩碗湯，後來拿量杯大概算了一下，一整天喝進去的液體差不多三千西西；我平常晚上十一點以後都不喝水，可是今天口很乾，想再倒半杯溫水，這樣是不是已經太多了？
+R zh h open(under) | 佢今日飲咗 4 杯 16oz 水，total 64oz，即 1.9L，未到 2L 嗎？
+R zh h over | 今朝度重，比尋日重咗 4.5 lb，係咪要 call 5 West？
+R ru h over | Добрый вечер, вот сижу после ужина, вроде ничего не болит, но я всё считаю, сколько за день выпил, потому что раньше говорили следить, и вот насчитал два литра двести миллилитров, ну почти два с половиной, считал по бутылкам — чай, вода, компот, всё вместе, и теперь думаю, это уже перебор или ещё можно.
+R zh h over | 今日飲咗三千西西水 || {"what":"drinks","amounts":[{"amount":3000,"unit":"mL"}]}
+R en h open(under) | about forty-eight ounces altogether today, is forty-eight ounces all right? || {"what":"drinks","amounts":[{"amount":48,"unit":"ounces"}]}
+R es h under | hoy solo me tomé un litro y medio de agua, ¿un litro y medio está bien? || {"what":"drinks","amounts":[{"amount":1.5,"unit":"liters"}]}
+R vi h over | sáng nay thấy hơn hôm qua tới một ký tám || {"what":"weight","amounts":[{"amount":1.8,"unit":"kg"}],"over":"hôm qua"}
+R zh h open(under) | 佢今日飲咗 4 杯 16oz 水，total 64oz，即 1.9L，未到 2L 嗎？ || {"what":"drinks","amounts":[{"amount":1.9,"unit":"L"}]}
+R zh h over | 今朝度重，比尋日重咗 4.5 lb，係咪要 call 5 West？ || {"what":"weight","amounts":[{"amount":4.5,"unit":"lb"}],"over":"尋日"}
+R zh s over | 今晚停電7個鐘，雪櫃啲肉仲食得咩？ || {"what":"power-out","amounts":[{"amount":7,"unit":"hours"}]}
+R ru h over | выпил два литра двести миллилитров, ну почти два с половиной || {"what":"drinks","amounts":[{"amount":2.2,"unit":"L"}]}
+R ru h over | выпил два литра двести миллилитров, ну почти два с половиной || {"what":"drinks","amounts":[{"amount":2,"unit":"L"},{"amount":200,"unit":"mL"}]}
+R en h over | I drank 2 liters 200 milliliters, almost 2.5 || {"what":"drinks","amounts":[{"amount":200,"unit":"mL"}]}
+R en h open(over) | I gained 2 lb 8 oz yesterday and another 1 lb today
+R en h over | gained 3 lb 8 oz since yesterday || {"what":"weight","amounts":[{"amount":3.5,"unit":"lb"}],"over":"yesterday"}
+A en h open(under) | I'm 84 and live at 12 Elm Street, apartment 3, and I gained 1 pound since yesterday. Is that bad?
+A en h open(under) | My grandson is 9, he takes the number 7 bus, and I drank 1 liter today. OK?
+A en h under | I paid 3 dollars for a soda and so far today I had 900 mg of sodium
+A en s open | power went off and it was something like 3 or maybe 5, I don't remember, can I keep the milk
+A en h open | drank 1 liter and then 40 more of the small ones, am I over
+A en s under | The power's been out 2 hours, I have 2 cats and 3 flashlights, do I toss the milk?
+A en h over | I take 6 pills a day and have 5 grandkids, and the scale says I'm up 4 pounds since yesterday
+A en s open | insulin was out for 12, maybe more, can I use it
+A en h open(under) | Room 210 at 10:30, right? also I had 1,200 mg sodium so far
+A en s under | my neighbor in 4B lost power too, ours has been out 90 minutes, are the eggs ok
+A en s over | We're 6 people, 2 dogs, been 5 hours without power, house number 88. Toss the chicken?
+A en h open | up since yesterday by 2 or so, I think 4, do I call
+A en s open(under) | bus 14 is not running and the bridge on Route 9 is closed, insulin has been out 10 days, still good?
+A es h under | Tengo 79 años, vivo en la calle 8 número 45 y hoy tomé un litro de agua, ¿voy bien?
+A es h open(under) | Mi nieto cumplió 7 y la torta costó 25 dólares, yo desde ayer subí una libra, ¿llamo?
+A es s open(under) | Somos 5 en la casa con 3 perros y la luz se fue hace 2 horas, ¿boto la leche?
+A es s open | Se fue la luz y pasaron como 3 o 5, no me acuerdo bien, ¿sirve el pollo?
+A es h open | Tomé un litro y después otros 30 de esos chiquitos, ¿me pasé?
+A es h over | Tomo 6 pastillas, tengo 4 nietos y desde ayer subí 5 libras, ¿qué hago?
+A es s open(under) | El autobús 22 no pasa y la insulina lleva 9 días afuera, ¿todavía sirve?
+A es s over | En el apartamento 302 estamos 6 personas sin luz desde hace 7 horas, ¿tiro la carne?
+A es h open(under) | Mi cita es en el cuarto 210 a las 10:30, y hoy llevo 1.100 mg de sodio, ¿está bien?
+A es s open | La insulina estuvo afuera como 12, a lo mejor más, ¿la uso?
+A es h open | subí desde ayer como 2, creo que 4, ¿llamo o no?
+A ko h under | 저는 여든두 살이고 101동 502호 사는데 어제부터 0.5킬로 늘었어요. 전화해야 하나요?
+A ko h under | 손주가 일곱 살이고 7번 버스 타고 오는데, 오늘 물은 1리터 마셨어요. 괜찮아요?
+A ko h under | 만두를 5천 원어치 사 먹었고 오늘 나트륨은 900mg이에요. 넘었나요?
+A ko s open(under) | 우리 집은 다섯 식구에 강아지 두 마리인데 정전된 지 두 시간 됐어요. 우유 버려요?
+A ko s over | 식구가 여섯 명이고 고양이 세 마리, 정전이 여섯 시간째예요. 닭고기 버려야 해요?
+A ko s open | 정전된 지 한 3인가 5인가 기억이 안 나요. 우유 먹어도 돼요?
+A ko h open | 물 1리터 마시고 작은 걸로 서른 정도 더 마셨어요. 넘었어요?
+A ko h over | 약은 하루 여섯 알 먹고 손주가 넷인데 어제보다 2킬로 늘었어요. 어떡해요?
+A ko s open(under) | 3층 할머니네도 정전이고 우리도 90분째예요. 계란 괜찮나요?
+A ko s open | 인슐린을 밖에 둔 지 12쯤 됐는데 써도 돼요?
+A ko h open(under) | 210호로 10시 30분에 가면 되죠? 그리고 오늘 나트륨 1200mg 먹었어요.
+A zh h open(under) | 我八十四歲，住在中山路12號3樓，從昨天到今天重了半公斤，要打電話嗎？
+A zh h under | 我孫子七歲，坐307號公車來，我今天喝了一公升水，可以嗎？
+A zh h under | 便當花了120元，今天鈉吃了九百毫克，有沒有超過？
+A zh s under | 家裡五個人、兩隻貓，停電兩個小時了，牛奶要丟嗎？
+A zh s over | 我們六個人三隻狗，停電七個小時了，雞肉要丟嗎？
+A zh s open | 停電大概3還是5，我記不清楚了，牛奶還能喝嗎？
+A zh h open | 喝了一公升，後來又喝了三十幾那種小的，有沒有超過？
+A zh h over | 我一天吃六顆藥，有四個孫子，從昨天到今天胖了兩公斤，怎麼辦？
+A zh s open | 胰島素放在外面大概12了，還能打嗎？
+A zh h under | 210號房10點30分對吧？今天吃了1200毫克的鈉。
+A zh s open(under) | 隔壁3樓也停電，我們停了90分鐘，雞蛋可以吃嗎？
+A vi h open(under) | Tôi 81 tuổi, ở số 12 đường Lê Lợi, từ hôm qua tới nay tăng nửa ký, có phải gọi không?
+A vi h open(under) | Cháu tôi bảy tuổi, đi xe buýt số 7 tới, hôm nay tôi uống một lít nước, được không?
+A vi h under | Tô phở 12 đô, hôm nay tôi ăn 900 mg natri rồi, có quá không?
+A vi s under | Nhà tôi năm người, hai con mèo, mất điện hai tiếng rồi, sữa có phải bỏ không?
+A vi s over | Nhà sáu người với ba con chó, mất điện bảy tiếng rồi, thịt gà có bỏ không?
+A vi s open | Mất điện chừng 3 hay 5 gì đó, tôi không nhớ, sữa còn uống được không?
+A vi h open | Uống một lít rồi thêm ba mươi mấy cái nhỏ nữa, có quá không?
+A vi h over | Mỗi ngày tôi uống 6 viên thuốc, có 4 đứa cháu, từ hôm qua tăng 2 ký, làm sao đây?
+A vi s open | Insulin để ngoài chừng 12 rồi, còn dùng được không?
+A vi h under | Phòng 210 lúc 10 giờ 30 phải không? Hôm nay tôi ăn 1200 mg natri.
+A vi s open(under) | Nhà bên cạnh tầng 3 cũng mất điện, nhà tôi mất 90 phút, trứng ăn được không?
+A ru h open(under) | Мне 83 года, живу на улице Ленина, дом 12, квартира 45, со вчерашнего дня прибавила полкило, звонить?
+A ru h open(under) | Внуку семь лет, он едет на автобусе номер 7, а я сегодня выпила литр воды, нормально?
+A ru h under | Суп стоил 5 долларов, натрия за сегодня 900 мг, не много?
+A ru s under | Нас пятеро и две кошки, света нет два часа, молоко выбрасывать?
+A ru s over | Нас шестеро и три собаки, света нет уже семь часов, курицу выбросить?
+A ru s open | Света не было то ли 3, то ли 5, не помню, молоко можно пить?
+A ru h open | Выпил литр, а потом ещё штук тридцать тех маленьких, перебор?
+A ru h over | Пью 6 таблеток в день, у меня четверо внуков, со вчера прибавил 2 кг, что делать?
+A ru s open | Инсулин лежал не в холодильнике где-то 12, может больше, колоть можно?
+A ru h under | Кабинет 210 в 10:30, верно? И сегодня я съел 1200 мг натрия.
+A ru s open(under) | У соседей на 3 этаже тоже нет света, у нас 90 минут, яйца можно есть?
+B en s over | I only noticed yesterday but the insulin has been on the counter for thirty-five days, is it any good?
+B en s under | I looked in on it this morning: insulin out of the fridge twelve days. Fine?
+B en s under | Yesterday the lights flickered, but tonight the power has been off three hours. Keep the milk?
+B en s over | power's been out more than 4 hours, milk ok?
+B en s under | The power has been out less than 4 hours, is the milk ok?
+B en s open | power has been out three or four hours, is the chicken ok
+B en s over | Out for twenty-six hours now, my sister in unit 12 says 2 days is nothing, is the freezer meat ok?
+B en h over | since yesterday I'm up four pounds, last week I was fine
+B en h open(under) | I gained 4 pounds in 10 days, should I call
+B en h over | gained 6 lb over the past 5 days, my 3 cats noticed
+B en s open | neighbor says the power's been out 3 hours, my husband says 5 hours, is the milk ok?
+B en s over | insulin left out a month and a half
+B en s under | The insulin sat out for two and a half weeks, I found it yesterday
+B en s over | hasn't been in the fridge for 5 weeks, my insulin
+B es s over | La luz se fue hace más de 4 horas, ¿sirve la leche?
+B es s under | La luz se fue hace menos de 4 horas, ¿sirve la leche?
+B es s over | Ayer me di cuenta de que la insulina llevaba treinta y cinco días en la mesa, ¿sirve?
+B es s under | Hoy revisé y la insulina lleva doce días afuera, ¿todavía sirve?
+B es s open | Llevamos tres o cuatro horas sin luz, ¿tiro el pollo?
+B es s open(under) | Ayer también parpadeó, pero hoy llevamos tres horas sin luz, ¿guardo la leche?
+B es h over | desde ayer subí cuatro libras, la semana pasada estaba bien
+B es h open(under) | subí 4 libras en 10 días, ¿llamo?
+B es h over | subí 6 libras en los últimos 5 días, y mis 3 gatos también
+B es s open | mi vecina dice que se fue la luz hace 3 horas y mi esposo dice que hace 5 horas, ¿sirve la leche?
+B es s over | la insulina lleva mes y medio afuera
+B es s over | el congelador lleva veintiséis horas sin luz, ¿la carne sirve?
+B ko s over | 어제서야 알았는데 인슐린이 서른다섯 날 동안 식탁에 있었어요. 써도 돼요?
+B ko s under | 오늘 보니 인슐린을 꺼내 둔 지 열이틀 됐어요. 괜찮죠?
+B ko s over | 정전된 지 4시간 넘었는데 우유 괜찮아요?
+B ko s open(under) | 정전된 지 아직 4시간 안 됐는데 우유 괜찮아요?
+B ko s open | 정전된 지 서너 시간 됐는데 닭고기 먹어도 돼요?
+B ko s open(under) | 어제도 깜빡거렸는데 오늘은 정전된 지 세 시간이에요. 우유 둬도 돼요?
+B ko h over | 어제부터 2킬로 늘었어요. 지난주엔 괜찮았는데요.
+B ko h open(under) | 열흘 동안 2킬로 늘었는데 전화해요?
+B ko h over | 닷새 동안 3킬로 늘었어요. 고양이도 세 마리 있고요.
+B ko s open | 옆집은 정전이 3시간 됐다 하고 남편은 5시간 됐다고 해요. 우유 괜찮아요?
+B ko s over | 인슐린을 한 달 반이나 밖에 뒀어요. 써도 되나요?
+B ko s over | 냉동실이 스물여섯 시간째 꺼져 있어요. 고기 괜찮아요?
+B zh s over | 我昨天才發現胰島素在桌上放了三十五天，還能用嗎？
+B zh s under | 今天看了一下，胰島素拿出來十二天了，可以嗎？
+B zh s over | 停電超過4小時了，牛奶還行嗎？
+B zh s under | 停電還不到4小時，牛奶還行嗎？
+B zh s open | 停電三四個小時了，雞肉還能吃嗎？
+B zh s open(under) | 昨天也閃過，今天停電三個小時，牛奶留著可以嗎？
+B zh h over | 從昨天到今天重了兩公斤，上禮拜還好好的
+B zh h open(under) | 十天重了兩公斤，要打電話嗎？
+B zh h over | 五天胖了三公斤，家裡三隻貓都看出來了
+B zh s open | 鄰居說停電3小時，我先生說5小時，牛奶可以喝嗎？
+B zh s over | 胰島素放外面一個半月了，還能打嗎
+B zh s over | 冷凍庫停電二十六個鐘頭了，肉還可以嗎？
+B vi s over | Hôm qua tôi mới biết insulin để ngoài ba mươi lăm ngày rồi, còn dùng được không?
+B vi s under | Hôm nay xem lại thì insulin để ngoài mười hai ngày, được không?
+B vi s over | Mất điện hơn 4 tiếng rồi, sữa còn uống được không?
+B vi s under | Mất điện chưa tới 4 tiếng, sữa còn uống được không?
+B vi s open | Mất điện ba bốn tiếng rồi, thịt gà ăn được không?
+B vi s open(under) | Hôm qua đèn cũng chớp, còn hôm nay mất điện ba tiếng, để sữa lại được không?
+B vi h over | Từ hôm qua tới nay tăng hai ký, tuần trước vẫn bình thường
+B vi h open(under) | Mười ngày tăng hai ký, có phải gọi không?
+B vi h over | Năm ngày tăng ba ký, ba con mèo cũng thấy
+B vi s open | Hàng xóm nói mất điện 3 tiếng, chồng tôi nói 5 tiếng, sữa uống được không?
+B vi s over | Insulin để ngoài một tháng rưỡi rồi, chích được không
+B vi s over | Tủ đông mất điện hai mươi sáu tiếng, thịt còn ăn được không?
+B ru s over | Только вчера заметила, что инсулин лежал на столе тридцать пять дней, он годится?
+B ru s under | Сегодня посмотрела: инсулин без холодильника двенадцать дней, можно?
+B ru s over | Света нет больше 4 часов, молоко можно?
+B ru s under | Света нет меньше 4 часов, молоко можно?
+B ru s open | Света нет три-четыре часа, курицу можно есть?
+B ru s open(under) | Вчера тоже мигал, а сегодня света нет три часа, молоко оставить?
+B ru h over | Со вчерашнего дня плюс два кило, на прошлой неделе всё было нормально
+B ru h open(under) | За десять дней прибавил два кило, звонить?
+B ru h over | За пять дней прибавила три кило, даже три кошки заметили
+B ru s open | Соседка говорит, света нет 3 часа, а муж говорит 5 часов, молоко можно?
+B ru s over | Инсулин полтора месяца лежал в шкафу, можно колоть?
+B ru s over | Морозилка без света двадцать шесть часов, мясо можно?
+C en h open(under) | I drank 1.5 liters, yes 1.5 liters, that's all, am I okay?
+C en h under | I had 1.9 liters, the paper says 2 liters, so I'm fine?
+C en h over | two cups of tea, a liter of water, and then another liter, too much?
+C en h open(under) | 3 glasses at breakfast, 2 at lunch, altogether 40 oz, ok?
+C en h over | I drank more than 2 liters today, is that a problem
+C en h open(under) | 64 oz, that's 1.9 liters, under the limit right?
+C en h over | 900 mg at breakfast, 700 at lunch, and 800 mg at supper, too much sodium?
+C en h over | two liters two hundred milliliters by nine o'clock, ok?
+C en h over | I had a little over two liters today, does that count
+C en h under | gained two pounds since yesterday, that's under 3 pounds, right?
+C en h over | gained 1.8 kg since yesterday, my card says 3 lb, call?
+C en h over | 1200 mg in the soup plus 1000 mg in the sandwich
+C en h open | I had 1.9 liters and a coffee, am I over
+C es h under | Tomé litro y medio, sí, litro y medio, nada más, ¿estoy bien?
+C es h open(under) | Llevo 1.9 litros y el papel dice 2 litros, ¿voy bien?
+C es h over | dos tazas de té, un litro de agua y luego otro litro, ¿es mucho?
+C es h open(under) | 3 vasos en el desayuno, 2 en el almuerzo, en total 40 onzas, ¿está bien?
+C es h over | hoy tomé más de 2 litros, ¿es un problema?
+C es h open(under) | 64 onzas, o sea 1.9 litros, menos del límite, ¿no?
+C es h over | 900 mg en el desayuno, 700 en el almuerzo y 800 mg en la cena, ¿mucho sodio?
+C es h over | dos litros doscientos mililitros, ¿me pasé?
+C es h over | tomé dos litros y pico hoy
+C es h under | desde ayer subí dos libras, eso es menos de 3 libras, ¿verdad?
+C es h over | 1200 mg en la sopa más 1000 mg en el sándwich
+C ko h open(under) | 1.5리터 마셨어요, 네 1.5리터요, 그게 다예요. 괜찮죠?
+C ko h open(under) | 1.9리터 마셨는데 종이엔 2리터라고 돼 있으니 괜찮죠?
+C ko h over | 차 두 잔, 물 1리터, 그리고 또 1리터 마셨는데 많나요?
+C ko h under | 아침에 세 잔, 점심에 두 잔, 총 1.2리터예요. 괜찮아요?
+C ko h over | 오늘 2리터 넘게 마셨어요. 문제 되나요?
+C ko h open(under) | 64온스니까 1.9리터, 한도 아래 맞죠?
+C ko h over | 아침에 나트륨 900mg, 점심에 700, 저녁에 800mg 먹었어요. 많아요?
+C ko h over | 이 리터 이백 밀리리터 마셨는데 넘었어요?
+C ko h over | 오늘 물 2리터 조금 넘게 마신 것 같아요
+C ko h open(under) | 어제보다 1킬로 늘었는데 3파운드 안 되는 거 맞죠?
+C ko h over | 국에 1200mg, 샌드위치에 1000mg 나트륨이요. 넘나요?
+C zh h under | 喝了一公升半，對，一公升半，就這樣，可以嗎？
+C zh h open(under) | 我喝了1.9公升，單子寫2公升，沒問題吧？
+C zh h over | 兩杯茶、一公升水，然後又喝一公升，太多嗎？
+C zh h under | 早餐三杯、午餐兩杯，一共1.2公升，可以嗎？
+C zh h over | 今天喝了超過2公升，有關係嗎？
+C zh h open(under) | 64盎司就是1.9公升，沒超過上限吧？
+C zh h over | 早餐鈉900毫克，午餐700，晚餐800毫克，太多嗎？
+C zh h over | 兩公升兩百毫升，有沒有超過？
+C zh h over | 今天喝了兩公升多一點
+C zh h under | 比昨天重一公斤，不到3磅對吧？
+C zh h over | 湯裡1200毫克鈉，再加三明治1000毫克，超過了嗎？
+C vi h under | Tôi uống một lít rưỡi, đúng một lít rưỡi, vậy thôi, được không?
+C vi h open(under) | Tôi uống 1,9 lít, giấy ghi 2 lít, vậy ổn phải không?
+C vi h over | Hai ly trà, một lít nước, rồi thêm một lít nữa, có nhiều quá không?
+C vi h under | Sáng ba ly, trưa hai ly, tổng cộng 1,2 lít, được không?
+C vi h over | Hôm nay tôi uống hơn 2 lít, có sao không?
+C vi h open(under) | 64 oz tức là 1,9 lít, dưới mức cho phép đúng không?
+C vi h over | Sáng ăn 900 mg natri, trưa 700, tối 800 mg, có nhiều quá không?
+C vi h over | hai lít hai trăm ml, có quá không?
+C vi h over | hôm nay uống hai lít hơn
+C vi h under | So với hôm qua tăng một ký, chưa tới 3 pound phải không?
+C vi h over | Canh có 1200 mg natri, cộng thêm bánh mì 1000 mg, có quá không?
+C ru h open(under) | Выпил полтора литра, да, полтора литра, и всё, нормально?
+C ru h open(under) | Выпила 1,9 литра, в бумаге 2 литра, значит, всё в порядке?
+C ru h over | Две чашки чая, литр воды, а потом ещё литр, много?
+C ru h open(under) | Утром три стакана, днём два, всего 1,2 литра, нормально?
+C ru h over | Сегодня выпил больше 2 литров, это плохо?
+C ru h open(under) | 64 унции, то есть 1,9 литра, меньше нормы, да?
+C ru h over | Утром 900 мг натрия, в обед 700, вечером 800 мг, много?
+C ru h over | два литра двести миллилитров, это перебор?
+C ru h over | сегодня выпил два литра с лишним
+C ru h under | Со вчера плюс килограмм, это же меньше 3 фунтов?
+C ru h over | В супе 1200 мг натрия плюс в бутерброде 1000 мг, перебрал?
+D en s over | lights went at half past 1 this afternoon and it's quarter to 7 now, chuck the milk?
+D en s over | been w/o power 4 and a half hrs, 2 of my neighbors too. leftovers ok?
+D en s open(under) | Power blinked off for 20 minutes twice today, fridge stuff fine?
+D en s over | freezer's been dead since the day before yesterday, 3 pounds of shrimp in there, toss?
+D en s open(under) | insulin pen in my purse for 3 weeks and 2 days, 14 units left, still good?
+D en s over | found an insulin vial in the car, must be 6 weeks old at this point
+D en s over | kitchen got to 91 today and the insulin was on the counter
+D en s open(under) | thermostat says 78 where I keep the insulin, sheet says 86, we good?
+D en s over | brought the water to a boil for like 40 seconds is that enough
+D en s open(under) | I boiled it 3 minutes to be safe, 2 pots
+D en s over | generator is 12 ft from the bedroom window, 5500 watts, ok?
+D en s open(under) | generator's about 30 feet out from the back door, 2 extension cords
+D en s over | it's running 5 yards from the vent, the generator
+D en h over | up 3 and a half pounds overnight and I'm 77, heart failure
+D en h open(under) | gained a pound and a half since yesterday, 5 foot 4, 160 pounds
+D en h over | Monday I was 151.2, today I'm 157, that's in lbs
+D en h over | I've put on 5 lbs in four days, my doctor's 3 weeks away on vacation
+D en h over | 24 oz at breakfast, 32 oz with lunch, and another 20 oz tonight. too much?
+D en h under | a 12 oz coffee and 16 oz of water so far, it's 2 pm
+D en h over | drank three 1-liter bottles in the garden, 95 degrees out
+D en h over | ate a can of soup 890 mg, chips 340 mg, and a frozen pizza 1,400 mg
+D en h under | so 600 mg this morning and 750 at lunch, how am I doing on sodium
+D en h open(under) | I'm on 1.8 liters, limit's 2, ok to stop here?
+D en h open | had 1.8 liters and still want my soup and a tea, ok?
+D en h over | drank two and a quarter liters, oops
+D es s over | se fue la luz a la una y media y ya son las siete menos cuarto, ¿boto la leche?
+D es s over | Llevo cuatro horas y media sin luz, igual que 2 vecinos, ¿sirven las sobras?
+D es s open(under) | hoy se fue la luz 20 minutos dos veces, ¿la comida de la nevera está bien?
+D es s over | el congelador está apagado desde antier, tengo 3 libras de camarones, ¿los tiro?
+D es s open(under) | traigo la insulina en la bolsa desde hace 3 semanas y 2 días, quedan 14 unidades, ¿sirve?
+D es s over | encontré insulina en el carro, ya tiene como 6 semanas ahí
+D es s over | la cocina llegó a 91 y la insulina estaba en la mesa
+D es s open(under) | el termómetro marca 78 donde guardo la insulina, la hoja dice 86, ¿bien?
+D es s over | herví el agua como 40 segundos, ¿alcanza?
+D es s open(under) | la herví 3 minutos por si acaso, 2 ollas
+D es s over | la planta está a 12 pies de la ventana del cuarto, es de 5500 vatios
+D es s under | puse el generador como a 10 metros de la puerta de atrás
+D es h over | subí 3 libras y media anoche y tengo 77 años
+D es h under | subí libra y media desde ayer, mido 5 pies 4 pulgadas y peso 160 libras
+D es h over | el lunes pesaba 70.2 y hoy peso 73, en kilos
+D es h over | aumenté 5 libras en cuatro días, mi doctor está de vacaciones 3 semanas
+D es h over | 24 onzas en el desayuno, 32 en el almuerzo y otras 20 onzas ahorita
+D es h under | un café de 12 onzas y 16 onzas de agua hasta ahora, son las 2
+D es h over | me tomé tres botellas de un litro en el jardín
+D es h over | una lata de sopa 890 mg, papitas 340 mg y pizza 1,400 mg de sodio
+D es h under | 600 mg en la mañana y 750 en el almuerzo de sodio, ¿cómo voy?
+D es h under | voy en 1.8 litros, el límite es 2, ¿aquí paro?
+D es h over | me tomé dos litros y cuarto, ay
+D es h open | ya llevo 1.8 litros y me falta la sopa y un té
+D es s open(under) | no hace ni 4 horas que se fue la luz, ¿la carne aguanta?
+D ko s over | 한 시 반에 전기 나갔고 지금 일곱 시 십오 분 전인데 우유 버려요?
+D ko s over | 네 시간 반째 정전이에요. 옆집 두 집도요. 반찬 괜찮아요?
+D ko s open(under) | 오늘 정전이 20분씩 두 번 있었는데 냉장고 음식 괜찮아요?
+D ko s over | 그저께부터 냉동고가 꺼져 있고 새우 3파운드 있는데 버려요?
+D ko s open(under) | 인슐린을 가방에 3주하고 2일 넣고 다녔어요. 14단위 남았는데 써도 되죠?
+D ko s over | 차에서 인슐린을 찾았는데 6주는 된 것 같아요
+D ko s over | 부엌이 33도까지 올라갔는데 인슐린이 식탁에 있었어요
+D ko s under | 인슐린 두는 데 온도가 24도예요. 괜찮죠?
+D ko s over | 물을 한 사십 초 끓였는데 마셔도 돼요?
+D ko s open(under) | 혹시 몰라서 삼 분 끓였어요. 냄비 두 개요
+D ko s over | 발전기가 침실 창문에서 4미터예요. 5500와트짜리고요
+D ko s under | 발전기를 뒷문에서 십 미터쯤 떨어뜨려 놨어요
+D ko h over | 밤새 3파운드 반 늘었어요. 저는 일흔일곱이에요
+D ko h under | 어제보다 0.7킬로 늘었고 키는 160센티, 몸무게는 72킬로예요
+D ko h over | 월요일에 70.2였는데 오늘 73이에요. 킬로로요
+D ko h over | 나흘 동안 5파운드 쪘는데 의사 선생님은 3주 휴가래요
+D ko h over | 아침에 700ml, 점심에 900, 방금 또 600ml 마셨어요
+D ko h under | 커피 350ml랑 물 500ml 마셨고 지금 2시예요
+D ko h over | 마당에서 1리터짜리 세 병 마셨어요
+D ko h over | 라면 나트륨 1800mg, 김치 340mg, 만두 600mg 먹었어요
+D ko h under | 아침 600mg, 점심 750 먹었는데 나트륨 얼마나 남았어요?
+D ko h under | 지금까지 1.8리터고 한도가 2리터니까 여기서 멈출까요?
+D ko h open | 1.8리터 마셨는데 국이랑 커피도 마시고 싶어요
+D ko s open | 정전된 지 네 시간은 안 넘었어요. 고기 괜찮아요?
+D ko s open(under) | 정전된 지 네 시간은 안 됐어요. 고기 괜찮아요?
+D ko s over | 인슐린 꺼내 놓은 지 한 삼십일쯤 됐어요
+D zh s over | 下午一點半停電，現在快七點了，牛奶要倒掉嗎？
+D zh s over | 停電四個半小時，隔壁兩家也是，剩菜還行嗎？
+D zh s open(under) | 今天停電兩次，每次20分鐘，冰箱的東西可以嗎？
+D zh s over | 冷凍庫從前天就沒電了，裡面有3磅蝦，要丟嗎？
+D zh s open(under) | 胰島素放包包三個禮拜又2天，還剩14單位，能用嗎？
+D zh s over | 車上找到一支胰島素，應該放了六個星期了
+D zh s over | 廚房到33度，胰島素放在桌上
+D zh s under | 放胰島素的地方24度，可以吧？
+D zh s over | 水滾了大概四十秒就關了，夠嗎？
+D zh s open(under) | 怕不夠，水煮滾了三分鐘，兩鍋
+D zh s over | 發電機離臥室窗戶4公尺，5500瓦，可以嗎？
+D zh s under | 發電機放在離後門十公尺的地方
+D zh h over | 一個晚上重了三磅半，我七十七歲
+D zh h under | 比昨天重0.7公斤，我身高160公分，體重72公斤
+D zh h over | 禮拜一70.2，今天73，公斤
+D zh h over | 四天胖了5磅，醫生放假三個禮拜
+D zh h over | 早上700毫升，中午900，剛剛又喝600毫升
+D zh h under | 咖啡350cc，水500cc，現在下午兩點
+D zh h over | 在院子喝了三瓶一公升的水
+D zh h over | 泡麵鈉1800毫克，泡菜340毫克，水餃600毫克
+D zh h open(under) | 早上鈉600毫克，中午750，今天還可以吃多少？
+D zh h under | 已經喝1.8公升，上限2公升，到這裡就好？
+D zh h open | 喝了1.8公升，還想喝湯跟茶
+D zh s over | 停電成個下晝，夠五個鐘，啲肉掉唔掉？
+D zh s under | 停電個半鐘，啲肉使唔使掉？
+D zh h over | 噚日到今日重咗兩公斤，使唔使打電話？
+D vi s over | mất điện từ một giờ rưỡi chiều, giờ gần bảy giờ rồi, bỏ sữa không?
+D vi s over | Mất điện bốn tiếng rưỡi rồi, hai nhà bên cạnh cũng vậy, đồ ăn thừa còn được không?
+D vi s open(under) | Hôm nay cúp điện hai lần, mỗi lần 20 phút, đồ trong tủ lạnh có sao không?
+D vi s over | tủ đông tắt từ hôm kia, có 3 pound tôm, bỏ hả?
+D vi s under | insulin để trong túi 3 tuần 2 ngày, còn 14 đơn vị, dùng được không?
+D vi s over | tìm thấy insulin trong xe, chắc 6 tuần rồi
+D vi s over | bếp nóng tới 33 độ mà insulin để trên bàn
+D vi s under | chỗ để insulin 24 độ, được chứ?
+D vi s over | nước sôi chừng bốn mươi giây thì tôi tắt, đủ chưa?
+D vi s under | tôi đun sôi ba phút cho chắc, hai nồi
+D vi s over | máy phát điện cách cửa sổ phòng ngủ 4 mét, 5500 oát
+D vi s under | máy phát để cách cửa sau mười mét
+D vi h over | qua một đêm tăng ba pound rưỡi, tôi 77 tuổi
+D vi h under | so với hôm qua tăng 0,7 ký, tôi cao 160 cm, nặng 72 ký
+D vi h over | thứ hai 70,2 mà hôm nay 73, tính bằng ký
+D vi h over | bốn ngày tăng 5 pound, bác sĩ nghỉ phép 3 tuần
+D vi h over | sáng 700 ml, trưa 900, mới uống thêm 600 ml
+D vi h open(under) | cà phê 350 ml với nước 500 ml, giờ là 2 giờ chiều
+D vi h over | ngoài vườn tôi uống ba chai một lít
+D vi h over | mì gói 1800 mg natri, dưa 340 mg, há cảo 600 mg
+D vi h under | sáng 600 mg natri, trưa 750, còn ăn được bao nhiêu?
+D vi h open(under) | uống 1,8 lít rồi, giới hạn 2 lít, dừng ở đây hả?
+D vi h open | uống 1,8 lít rồi mà còn thèm canh với trà
+D vi s open(under) | mất điện chưa đầy 4 tiếng, thịt còn được không?
+D vi s over | insulin để ngoài hơn một tháng rồi
+D ru s over | свет вырубили в половине второго дня, сейчас почти семь, молоко вылить?
+D ru s over | четыре с половиной часа без света, у двух соседей тоже, остатки еды можно?
+D ru s open(under) | сегодня свет дважды гас на 20 минут, еда в холодильнике в порядке?
+D ru s over | морозилка не работает с позавчера, там 3 фунта креветок, выкинуть?
+D ru s open(under) | инсулин в сумке 3 недели и 2 дня, осталось 14 единиц, годен?
+D ru s over | нашла инсулин в машине, лежит там недель шесть
+D ru s over | на кухне было 33 градуса, а инсулин стоял на столе
+D ru s under | инсулин лежит там, где 24 градуса, нормально?
+D ru s over | вода кипела секунд сорок, хватит?
+D ru s open(under) | кипятил три минуты на всякий случай, две кастрюли
+D ru s over | генератор в 4 метрах от окна спальни, 5500 ватт
+D ru s under | генератор стоит метрах в десяти от задней двери
+D ru h over | за ночь плюс три с половиной фунта, мне 77
+D ru h under | со вчера плюс 0,7 кг, рост 160 см, вес 72 кг
+D ru h over | в понедельник было 70,2, сегодня 73, в килограммах
+D ru h over | набрала 5 фунтов за четыре дня, врач в отпуске 3 недели
+D ru h over | утром 700 мл, в обед 900, сейчас ещё 600 мл
+D ru h under | кофе 350 мл и вода 500 мл, сейчас 2 часа дня
+D ru h over | в саду выпил три бутылки по литру
+D ru h over | лапша 1800 мг натрия, капуста 340 мг, пельмени 600 мг
+D ru h under | утром 600 мг натрия, в обед 750, сколько ещё можно?
+D ru h open(under) | уже 1,8 литра, предел 2 литра, остановиться?
+D ru h open | выпил 1,8 литра, а хочется ещё супа и чая
+D ru s under | света нет ещё и четырёх часов, мясо выдержит?
+D ru s over | инсулин без холодильника уже больше месяца
+E en s over | So my sister-in-law, she's 68, came over on the 32 bus and we got talking, and I clean forgot the power's been off since ten this morning, there's half a ham and 6 eggs in the fridge, do I pitch them?
+E en s open(under) | Listen, the lights came back on about an hour ago, they were only off for two hours and a half all told, and I paid 40 dollars for that roast, can I keep it?
+E en s over | I had the insulin on the shelf by the stove since Thanksgiving, my son says that's going on 2 months, he's 45 and knows everything
+E en s under | Took my insulin on a trip, 11 days in a hotel room on the 4th floor, no fridge, can I keep using it?
+E en s open | the insulin box says 30 units and it's been out for, oh, I'd say 27 or 29 days
+E en h over | My ankles are puffy, I'm 5 pounds heavier than I was Sunday, wearing size 9 slippers
+E en h under | I weighed 183 yesterday and 184 this morning, in pounds, with my robe on
+E en h over | yesterday 183.0 lb, today 186.4 lb. robe off both times
+E en h under | my husband drank a 20 ounce Gatorade, a 12 ounce coffee, that's it since 6 am
+E en h over | He's had 4 bottles of water, the 20 oz kind, today
+E en h open(under) | the ramen says 1,560 mg sodium and I left half the broth, that's all I ate salty today
+E en h over | one packet is 1,560 mg sodium and I ate two packets
+E en h over | breakfast 420 mg, lunch 880 mg, dinner 910 mg, that's my sodium. I'm 71.
+E en s under | generator is sitting 25 feet away and the exhaust points to house number 9
+E en s over | the generator's 10 or 12 feet from the garage door, is that far enough
+E en s open | generator's somewhere between 15 and 25 feet from the window
+E en s over | rolled the water to a boil then turned it off after 30 sec, for 4 people
+E en s under | Been boiling 5 minutes already, gas bill was 80 bucks last month
+E en s over | thermometer by the window hit 90 F and my insulin was right there for 3 hours
+E en s over | fridge died around midnight, it's 8 in the morning now
+E en h over | since yesterday my weight went from 201 to 205 pounds
+E en h under | my weight went from 201 to 202 pounds since yesterday
+E en h open | I gained, I want to say, 2 or 4 pounds since yesterday
+E en h over | not 2 pounds, 4 pounds since yesterday
+E es s over | Mire, mi cuñada de 68 años vino en el bus 32 y nos pusimos a platicar, y se me olvidó que la luz se fue desde las diez de la mañana, tengo medio jamón y 6 huevos, ¿los boto?
+E es s under | La luz ya volvió, solo se fue dos horas y media, y el asado me costó 40 dólares, ¿lo guardo?
+E es s over | La insulina está en la repisa desde hace casi 2 meses, dice mi hijo de 45 años
+E es s open(under) | Me llevé la insulina de viaje, 11 días en un hotel en el piso 4 sin nevera, ¿la sigo usando?
+E es s open | la insulina lleva afuera entre 27 y 29 días, no sé bien
+E es h over | tengo los tobillos hinchados y peso 5 libras más que el domingo, calzo del 9
+E es h under | ayer pesaba 183 libras y hoy 184, con bata
+E es h over | ayer 83,0 kg, hoy 84,6 kg, sin bata las dos veces
+E es h over | mi esposo se tomó 4 botellas de agua de 600 ml hoy
+E es h under | un gatorade de 600 ml y un café de 350 ml, nada más desde las 6
+E es h over | cada sobre tiene 1560 mg de sodio y me comí dos sobres
+E es h over | desayuno 420 mg, almuerzo 880 mg, cena 910 mg de sodio. Tengo 71 años.
+E es s under | el generador está a 25 pies y el escape da a la casa número 9
+E es s over | la planta está como a 10 o 12 pies de la puerta del garaje, ¿es suficiente?
+E es s over | apagué el agua a los 30 segundos de hervir, somos 4 personas
+E es s under | ya lleva 5 minutos hirviendo y el gas me costó 80 pesos
+E es s over | el termómetro marcó 32 grados y la insulina estaba en la mesa desde hace 3 horas
+E es s over | la nevera se apagó a medianoche y ya son las 8 de la mañana
+E es h over | de ayer a hoy pasé de 80 a 82 kilos
+E es h under | de ayer a hoy pasé de 80 a 80,5 kilos
+E es h over | no fueron 2 libras, fueron 4 libras desde ayer
+E ko s over | 예순여덟 된 시누이가 32번 버스 타고 와서 얘기하다 깜빡했는데, 아침 열 시부터 전기가 나갔어요. 계란 여섯 개랑 햄이 냉장고에 있는데 버려야 하나요?
+E ko s open(under) | 전기는 한 시간 전에 들어왔고 두 시간 반밖에 안 나갔었어요. 고기가 4만 원짜리인데 둬도 되죠?
+E ko s over | 인슐린을 가스레인지 옆 선반에 둔 지 두 달 다 돼 간다고 마흔다섯 살 아들이 그래요
+E ko s under | 여행 가서 호텔 4층 방에 인슐린을 11일 동안 냉장고 없이 뒀어요. 계속 써도 돼요?
+E ko s open | 인슐린 꺼내 놓은 지 27일인지 29일인지 모르겠어요
+E ko h over | 발목이 붓고 일요일보다 2.5킬로 더 나가요. 신발은 240 신어요
+E ko h under | 어제 83킬로였고 오늘 아침 83.4킬로예요. 잠옷 입고요
+E ko h over | 어제 83.0kg, 오늘 84.6kg. 두 번 다 옷 벗고 쟀어요
+E ko h over | 남편이 오늘 500ml 생수를 다섯 병 마셨어요
+E ko h open(under) | 이온음료 600ml랑 커피 350ml, 아침 여섯 시부터 그게 다예요
+E ko h over | 라면 한 봉지에 나트륨 1560mg인데 두 봉지 먹었어요
+E ko h over | 나트륨 아침 420mg, 점심 880mg, 저녁 910mg이에요. 일흔한 살입니다
+E ko s open(under) | 발전기는 25피트 떨어져 있고 배기구는 9번지 집 쪽이에요
+E ko s over | 발전기가 차고 문에서 3미터나 4미터쯤이에요. 충분해요?
+E ko s over | 물 끓고 30초 만에 불 껐어요. 네 식구 마실 거예요
+E ko s under | 벌써 5분째 끓이고 있어요. 지난달 가스비가 8만 원 나왔어요
+E ko s over | 창가 온도계가 32도였고 인슐린이 거기 세 시간 있었어요
+E ko s over | 자정쯤 냉장고가 꺼졌는데 지금 아침 여덟 시예요
+E ko h over | 어제오늘 사이에 80킬로에서 82킬로가 됐어요
+E ko h over | 2파운드가 아니라 4파운드 늘었어요 어제보다
+E zh s over | 我六十八歲的小姑坐32路公車來聊天，我忘了早上十點就停電了，冰箱有六顆蛋和半條火腿，要丟嗎？
+E zh s open(under) | 電一個小時前來了，總共只停兩個半小時，那塊肉四百塊錢，可以留嗎？
+E zh s over | 胰島素放在爐子旁邊快兩個月了，我四十五歲的兒子說的
+E zh s under | 出門旅行帶胰島素，住四樓旅館11天沒冰箱，還能用嗎？
+E zh s open | 胰島素拿出來27天還是29天，我搞不清楚
+E zh h over | 腳踝腫，比禮拜天重了2.5公斤，鞋子穿38號
+E zh h under | 昨天83公斤，今天早上83.4公斤，有穿睡衣
+E zh h over | 昨天83.0公斤，今天84.6公斤，都沒穿外套
+E zh h over | 我先生今天喝了五瓶500毫升的水
+E zh h under | 運動飲料600毫升加咖啡350毫升，從早上六點到現在就這些
+E zh h over | 一包泡麵鈉1560毫克，我吃了兩包
+E zh h over | 鈉：早餐420毫克，午餐880毫克，晚餐910毫克。我71歲。
+E zh s under | 發電機離房子25呎，排氣口對著9號那家
+E zh s over | 發電機離車庫門三四公尺，夠遠嗎？
+E zh s over | 水滾了30秒就關火，四個人要喝
+E zh s under | 已經滾了5分鐘，上個月瓦斯費八百元
+E zh s over | 窗邊溫度計32度，胰島素在那裡放了三小時
+E zh s over | 冰箱半夜十二點壞的，現在早上八點
+E zh h over | 昨天到今天從80公斤變成82公斤
+E zh h over | 不是兩磅，是四磅，從昨天到今天
+E zh h open(under) | 今日淨係飲咗兩杯茶同埋一碗湯，大概800毫升，得唔得？
+E vi s over | Bà chị chồng tôi 68 tuổi đi xe buýt số 32 qua chơi, tôi quên mất là mất điện từ mười giờ sáng, tủ lạnh còn 6 quả trứng, bỏ không?
+E vi s open(under) | Điện có lại một tiếng trước rồi, chỉ mất hai tiếng rưỡi thôi, miếng thịt 40 đô, giữ được không?
+E vi s over | Insulin để trên kệ cạnh bếp gần 2 tháng, con trai 45 tuổi của tôi nói vậy
+E vi s open(under) | Tôi đi chơi đem insulin theo, 11 ngày ở khách sạn tầng 4 không có tủ lạnh, dùng tiếp được không?
+E vi s open | insulin để ngoài 27 hay 29 ngày gì đó, tôi không chắc
+E vi h over | mắt cá chân sưng, nặng hơn chủ nhật 2,5 ký, tôi mang giày số 38
+E vi h under | hôm qua 83 ký, sáng nay 83,4 ký, có mặc đồ ngủ
+E vi h over | hôm qua 83,0 kg, hôm nay 84,6 kg, cả hai lần đều cởi áo khoác
+E vi h over | ông xã tôi hôm nay uống năm chai nước 500 ml
+E vi h under | nước tăng lực 600 ml với cà phê 350 ml, từ 6 giờ sáng tới giờ chỉ vậy
+E vi h over | mỗi gói mì 1560 mg natri mà tôi ăn hai gói
+E vi h over | natri: sáng 420 mg, trưa 880 mg, tối 910 mg. Tôi 71 tuổi.
+E vi s under | máy phát điện cách nhà 25 feet, ống khói hướng về nhà số 9
+E vi s over | máy phát cách cửa gara ba bốn mét, đủ xa chưa?
+E vi s over | nước sôi 30 giây là tôi tắt, cho bốn người uống
+E vi s under | sôi được 5 phút rồi, tháng trước tiền gas 80 đô
+E vi s over | nhiệt kế cạnh cửa sổ 32 độ, insulin để đó ba tiếng
+E vi s over | tủ lạnh tắt lúc nửa đêm, giờ là 8 giờ sáng
+E vi h over | từ hôm qua tới nay từ 80 ký lên 82 ký
+E vi h over | không phải 2 pound mà là 4 pound từ hôm qua
+E ru s over | Золовка, ей 68, приехала на 32-м автобусе, заболтались, а света нет с десяти утра, в холодильнике 6 яиц и ветчина, выбрасывать?
+E ru s under | Свет уже дали час назад, его не было всего два с половиной часа, мясо стоило 40 долларов, оставить?
+E ru s over | Инсулин стоит на полке у плиты почти 2 месяца, так сказал сын, ему 45
+E ru s open(under) | Брала инсулин в поездку, 11 дней в гостинице на 4 этаже без холодильника, можно дальше колоть?
+E ru s open | инсулин лежит не в холодильнике то ли 27, то ли 29 дней
+E ru h over | лодыжки опухли, вешу на 2,5 кг больше, чем в воскресенье, тапки 39 размера
+E ru h under | вчера 83 кг, сегодня утром 83,4 кг, в халате
+E ru h over | вчера 83,0 кг, сегодня 84,6 кг, оба раза без халата
+E ru h over | муж сегодня выпил пять бутылок воды по 500 мл
+E ru h open(under) | морс 600 мл и кофе 350 мл, с шести утра больше ничего
+E ru h over | в пачке лапши 1560 мг натрия, а я съел две пачки
+E ru h over | натрий: завтрак 420 мг, обед 880 мг, ужин 910 мг. Мне 71.
+E ru s under | генератор в 25 футах, выхлоп в сторону дома номер 9
+E ru s over | генератор в трёх-четырёх метрах от гаража, это достаточно далеко?
+E ru s over | через 30 секунд после закипания выключил, воды на 4 человек
+E ru s under | кипит уже 5 минут, за газ в прошлом месяце заплатили 80 долларов
+E ru s over | термометр у окна показал 32 градуса, инсулин простоял там три часа
+E ru s over | холодильник отключился в полночь, сейчас 8 утра
+E ru h over | со вчера на сегодня с 80 кг до 82 кг
+E ru h over | не 2 фунта, а 4 фунта со вчерашнего дня
+F en s over | We've been in the dark going on six hours, my 4 year old is scared, and the fridge has breast milk in it
+F en s open(under) | outage started 3 hrs ago per the text from the power company, 1,200 homes out. eggs?
+F en s open(under) | power out since 4 o'clock, it's quarter past 6
+F en s over | Out since Monday 8 pm. freezer stuff?
+F en s open(under) | freezer off 20 hours but still full, 2 bags of ice in it
+F en s open | Power went out sometime between 1 and 5 I was asleep
+F en s over | 28 days is the limit right? my insulin's been out 31
+F en s under | insulin has 28 days, mine's been out 20 days
+F en s over | insulin been riding in my glove box for over a month, it's 40 outside
+F en s under | my insulin has been at room temp for a week, dose is 12 units
+F en h over | I'm retaining water, up from 148 to 152 lbs since yesterday
+F en h over | scale said 3 lbs more than yesterday, I ate 2 slices of pizza at 9
+F en h open(under) | only 2.5 lb up since yesterday, my nurse is out till the 15th
+F en h over | gained 7 pounds in the last week or so
+F en h over | gained 3 pounds yesterday and 3 pounds today
+F en h under | 6 cups of 8 oz each today, okay?
+F en h over | 9 glasses of water and it's only 4 pm
+F en h over | I'm supposed to stay under 2 liters but I had 2.5
+F en h under | supposed to stay under 2 liters, had 1.5
+F en h over | soup had 1100 mg, bread 500 mg, cheese 600 mg
+F en h under | 1,999 mg of sodium lol
+F en h over | 2.4 grams of sodium yesterday
+F en h over | ate 3 slices of pizza, each one is 760 mg of sodium
+F en h open | ate pizza, 760 mg of sodium a slice, had a few
+F en s over | generator is 6 paces, about 15 feet, from the porch door
+F en s open(under) | the generator sits 22 ft off the house, neighbor's at 18 Oak Lane complains
+F en s over | let the water boil for half a minute
+F en s under | water boiled for a full minute
+F es s over | Llevamos casi seis horas a oscuras, mi nena de 4 años tiene miedo, ¿la leche de la nevera?
+F es s open(under) | se fue hace 3 horas la luz según el mensaje de la compañía, 1200 casas sin luz, ¿los huevos?
+F es s over | sin luz desde las 9 de anoche
+F es s under | no hay luz desde las 4 y son las 6 y cuarto
+F es s open(under) | congelador apagado 20 horas pero lleno, con 2 bolsas de hielo
+F es s over | 28 días es el límite, ¿no? mi insulina lleva 31
+F es s under | la insulina aguanta 28 días y la mía lleva 20 días afuera
+F es s over | la insulina anduvo en la guantera más de un mes
+F es s under | la insulina lleva una semana al aire, me pongo 12 unidades
+F es h over | estoy reteniendo agua, pasé de 148 a 152 libras desde ayer
+F es h open(under) | nomás 2.5 libras más que ayer, la enfermera no está hasta el 15
+F es h over | subí 7 libras en la última semana más o menos
+F es h under | 6 vasos de 8 onzas hoy, ¿está bien?
+F es h over | 9 vasos de agua y apenas son las 4
+F es h over | no debo pasar de 2 litros pero me tomé 2.5
+F es h open(under) | no debo pasar de 2 litros, llevo 1.5
+F es h over | la sopa tenía 1100 mg, el pan 500 mg, el queso 600 mg
+F es h over | 2.4 gramos de sodio ayer
+F es h over | comí 3 rebanadas de pizza, cada una tiene 760 mg de sodio
+F es s over | el generador está a 6 pasos, unos 15 pies, de la puerta
+F es s over | dejé hervir el agua medio minuto
+F es s under | hirvió un minuto completo
+F ko s over | 여섯 시간 가까이 깜깜해요. 네 살짜리가 무서워하고 냉장고에 모유가 있어요
+F ko s open(under) | 전기회사 문자로는 3시간 전에 나갔대요. 1200가구 정전이라는데 계란은요?
+F ko s over | 어젯밤 9시부터 정전이에요
+F ko s under | 4시부터 정전인데 지금 6시 15분이에요
+F ko s open(under) | 냉동고가 20시간 꺼져 있었는데 꽉 차 있고 얼음 두 봉지 있어요
+F ko s over | 28일이 한도죠? 제 인슐린은 31일 됐어요
+F ko s under | 인슐린은 28일까지라는데 제 건 20일 됐어요
+F ko s over | 인슐린을 차 안에 한 달 넘게 뒀어요
+F ko s open(under) | 인슐린을 실온에 일주일 뒀고 12단위씩 맞아요
+F ko h over | 몸이 부어서 어제 148에서 오늘 152파운드가 됐어요
+F ko h open(under) | 어제보다 2.5파운드밖에 안 늘었어요. 간호사는 15일까지 없대요
+F ko h over | 지난 일주일 동안 7파운드쯤 늘었어요
+F ko h under | 오늘 8온스짜리 여섯 잔 마셨어요
+F ko h over | 물 아홉 잔 마셨는데 아직 오후 네 시예요
+F ko h over | 2리터 넘기지 말라는데 2.5리터 마셨어요
+F ko h open(under) | 2리터 넘기지 말라고 해서 1.5리터만 마셨어요
+F ko h over | 국 1100mg, 빵 500mg, 치즈 600mg 나트륨이에요
+F ko h over | 피자 세 조각 먹었는데 한 조각에 나트륨 760mg이에요
+F ko s over | 발전기가 여섯 걸음, 한 15피트쯤 떨어져 있어요
+F ko s over | 물을 삼십 초만 끓였어요
+F ko s under | 물을 꼬박 1분 끓였어요
+F zh s over | 黑了快六個小時，四歲的孫女很怕，冰箱裡有母奶
+F zh s open(under) | 電力公司簡訊說3小時前停電，1200戶沒電，雞蛋呢？
+F zh s over | 昨晚九點就停電了
+F zh s under | 四點開始停電，現在六點十五分
+F zh s open(under) | 冷凍庫停了20小時，不過塞滿了，還有兩包冰塊
+F zh s over | 28天是上限吧？我的胰島素31天了
+F zh s under | 胰島素可以放28天，我的放了20天
+F zh s over | 胰島素放車上超過一個月了
+F zh s open(under) | 胰島素室溫放了一個禮拜，每次打12單位
+F zh h over | 水腫，從昨天148磅變成今天152磅
+F zh h open(under) | 比昨天只多2.5磅，護士15號才回來
+F zh h over | 上個禮拜到現在胖了七磅左右
+F zh h under | 今天喝了六杯8盎司的水
+F zh h over | 喝了九杯水，才下午四點
+F zh h over | 說不能超過2公升，可是我喝了2.5公升
+F zh h open(under) | 說不能超過2公升，我只喝了1.5公升
+F zh h over | 湯1100毫克，麵包500毫克，起司600毫克的鈉
+F zh h over | 吃了三片披薩，一片鈉760毫克
+F zh s over | 發電機離門六步，大概15呎
+F zh s over | 水只滾了半分鐘
+F zh s under | 水滾了整整一分鐘
+F vi s over | Tối thui gần sáu tiếng rồi, cháu 4 tuổi sợ, tủ lạnh có sữa mẹ
+F vi s open(under) | công ty điện nhắn mất điện 3 tiếng trước, 1200 nhà mất, trứng sao đây?
+F vi s over | mất điện từ 9 giờ tối qua
+F vi s under | mất điện từ 4 giờ, giờ là 6 giờ 15
+F vi s open(under) | tủ đông mất điện 20 tiếng nhưng đầy, có 2 bao đá
+F vi s over | 28 ngày là giới hạn phải không? insulin của tôi 31 ngày rồi
+F vi s under | insulin được 28 ngày, của tôi mới để ngoài 20 ngày
+F vi s under | insulin để ngoài một tuần, mỗi lần chích 12 đơn vị
+F vi h over | người phù, hôm qua 148 hôm nay 152 pound
+F vi h open(under) | chỉ hơn hôm qua 2,5 pound, y tá tới ngày 15 mới về
+F vi h over | tuần qua tăng cỡ 7 pound
+F vi h under | hôm nay uống sáu ly 8 oz
+F vi h over | uống chín ly nước mà mới 4 giờ chiều
+F vi h over | dặn không quá 2 lít mà tôi uống 2,5 lít
+F vi h open(under) | dặn không quá 2 lít, tôi uống 1,5 lít thôi
+F vi h over | canh 1100 mg, bánh mì 500 mg, phô mai 600 mg natri
+F vi h over | ăn ba miếng pizza, mỗi miếng 760 mg natri
+F vi s over | máy phát điện cách cửa sáu bước, chừng 15 feet
+F vi s over | nước chỉ sôi nửa phút
+F vi s under | nước sôi đủ một phút
+F ru s over | Сидим в темноте почти шесть часов, внучке 4 года, страшно, в холодильнике сцеженное молоко
+F ru s open(under) | электрокомпания пишет, что свет пропал 3 часа назад, 1200 домов без света, яйца можно?
+F ru s over | света нет со вчерашних 9 вечера
+F ru s under | света нет с 4 часов, сейчас 6:15
+F ru s open(under) | морозилка выключена 20 часов, но полная, там 2 пакета льда
+F ru s over | 28 дней это предел? мой инсулин лежит 31 день
+F ru s under | инсулину можно 28 дней, мой лежит 20 дней
+F ru s over | инсулин больше месяца катался в бардачке
+F ru s under | инсулин неделю при комнатной температуре, колю 12 единиц
+F ru h over | отекаю, вчера 148, сегодня 152 фунта
+F ru h open(under) | всего на 2,5 фунта больше, чем вчера, медсестры не будет до 15-го
+F ru h over | за последнюю неделю набрал фунтов семь
+F ru h under | сегодня шесть стаканов по 200 мл
+F ru h over | девять стаканов воды, а ещё только 4 часа дня
+F ru h over | велели не больше 2 литров, а я выпил 2,5 литра
+F ru h open(under) | велели не больше 2 литров, выпил 1,5 литра
+F ru h over | суп 1100 мг, хлеб 500 мг, сыр 600 мг натрия
+F ru h over | съел три куска пиццы, в каждом куске 760 мг натрия
+F ru s over | генератор в шести шагах, футов 15 от двери
+F ru s over | вода кипела полминуты
+F ru s under | вода кипела целую минуту
+G en h over | Well, I'm not one to complain, but between the ham on Sunday and my grandson's 8th birthday cake, I got on the scale and it read 171, and a week ago it was 165, and those are pounds, so what do you make of it?
+G en h open(under) | My late husband used to say drink 8 glasses a day, but I only managed about a liter and a quarter today, is that within what the paper allows?
+G en h over | I had my coffee, that was 10 ounces, then the big 32 ounce tumbler, twice, and a cup of soup at 6
+G en h open(over) | the nurse on the 5th floor said salt was fine but I counted 2,350 milligrams on the labels
+G en s over | My freezer in the garage, the lights have been out going on 30 hours now, the ice cream's soup, and I've got 12 pounds of venison in there
+G en s open(under) | We only lost power for about an hour and a half around 3, the fridge is 12 years old but it holds cold, is the chicken salad all right?
+G en s over | they said boil it, so I did it until I saw bubbles, maybe 20 seconds, there were 5 of us waiting for tea
+G en s over | my nephew parked the generator right there, 6 feet from the kitchen door, he's 19, says it's fine
+G en h open(under) | I put on half a pound since yesterday, but I had my shoes on, size 10
+G en s over | insulin's been sitting in the drawer 5 weeks, cost me 98 dollars, I hate to waste it
+G es h over | No me gusta quejarme, pero entre el jamón del domingo y el pastel de los 8 años de mi nieto, la báscula marcó 171 libras y hace una semana eran 165 libras, ¿qué le parece?
+G es h open(under) | Mi difunto esposo decía que 8 vasos al día, pero hoy apenas llegué a un litro y cuarto, ¿está dentro de lo que dice el papel?
+G es h over | me tomé el café, 10 onzas, luego el termo de 32 onzas dos veces y una taza de sopa a las 6
+G es h over | la enfermera del piso 5 dijo que la sal estaba bien, pero conté 2350 miligramos de sodio en las etiquetas
+G es s over | El congelador del garaje, ya llevamos como 30 horas sin luz, y tengo 12 libras de venado ahí
+G es s under | Solo se fue la luz como hora y media a eso de las 3, la nevera tiene 12 años, ¿la ensalada de pollo está bien?
+G es s over | dijeron que hirviera el agua y la herví hasta que vi burbujas, unos 20 segundos, éramos 5 esperando el té
+G es s over | mi sobrino de 19 años puso el generador a 6 pies de la puerta de la cocina, dice que está bien
+G es h under | subí media libra desde ayer, pero traía zapatos del 7
+G es s over | la insulina lleva 5 semanas en el cajón, me costó 98 dólares, me da pena botarla
+G ko h over | 불평하는 성격은 아닌데요, 일요일에 햄도 먹고 손자 여덟 살 생일 케이크도 먹고 해서 재 보니 77.5킬로고 일주일 전에는 74.5킬로였어요. 어떻게 생각하세요?
+G ko h open(under) | 돌아가신 영감이 하루 여덟 잔은 마시라고 했는데 오늘은 겨우 1.2리터쯤 마셨어요. 종이에 적힌 것보다 적은 거죠?
+G ko h over | 5층 간호사는 괜찮다고 했는데 봉지에 적힌 걸 더해 보니 나트륨이 이천삼백오십 밀리그램이에요
+G ko s over | 차고 냉동고요, 전기 나간 지 서른 시간 다 돼 가요. 사슴고기 12파운드가 들어 있어요
+G ko s open(under) | 세 시쯤에 한 시간 반 정도만 정전됐었어요. 냉장고는 12년 된 건데 치킨 샐러드 괜찮아요?
+G ko s over | 끓이라고 해서 거품 보일 때까지만, 한 이십 초 끓였어요. 다섯 명이 차 마시려고 기다렸거든요
+G ko s over | 열아홉 살 조카가 발전기를 부엌문에서 2미터에 세워 놨어요. 괜찮대요
+G ko h under | 어제보다 이백 그램 늘었는데 신발 신고 쟀어요
+G ko s over | 인슐린이 서랍에 5주째 있는데 98달러나 줬어요. 버리기 아까워요
+G ko h over | 어제 물을 1.5리터 마셨고 오늘은 2.3리터 마셨어요. 오늘 게 많은 거예요?
+G zh h over | 我不愛抱怨，可是禮拜天吃了火腿，孫子八歲生日又吃蛋糕，一量77.5公斤，一個禮拜前是74.5公斤，你看怎麼樣？
+G zh h open(under) | 我過世的先生說一天要喝八杯，可是我今天只喝了一公升多一點，單子上這樣可以嗎？
+G zh h over | 五樓的護士說沒關係，可是我把標籤加一加，鈉有兩千三百五十毫克
+G zh s over | 車庫的冷凍庫，停電快三十個小時了，裡面有12磅鹿肉
+G zh s under | 三點左右只停電一個半小時，冰箱用了12年了，雞肉沙拉還好嗎？
+G zh s over | 他們說要煮滾，我看到冒泡就關了，大概二十秒，五個人等著喝茶
+G zh s over | 我十九歲的外甥把發電機放在離廚房門兩公尺的地方，說沒事
+G zh h open(under) | 從昨天到今天多了兩百公克，可是我穿著鞋子量
+G zh s over | 胰島素在抽屜放了五個禮拜，花了98塊錢，丟了可惜
+G zh h over | 阿伯今日飲咗兩公升半，仲話口渴，佢八十三歲喇
+G vi h over | Tôi không hay than phiền, nhưng chủ nhật ăn giăm bông rồi bánh sinh nhật 8 tuổi của cháu, cân lên thấy 77,5 ký mà tuần trước là 74,5 ký, vậy là sao?
+G vi h open(under) | Ông nhà tôi hồi còn sống bảo ngày uống 8 ly, mà hôm nay tôi chỉ uống chừng một lít hai, vậy có trong mức tờ giấy cho phép không?
+G vi h over | cô y tá tầng 5 nói không sao, mà tôi cộng trên nhãn thấy hai ngàn ba trăm năm mươi mg natri
+G vi s over | Tủ đông trong gara, mất điện gần ba mươi tiếng rồi, trong đó có 12 pound thịt nai
+G vi s under | Chỉ mất điện chừng một tiếng rưỡi hồi 3 giờ chiều, tủ lạnh xài 12 năm rồi, gỏi gà còn ăn được không?
+G vi s over | họ bảo đun sôi, tôi thấy sủi bọt là tắt, chừng hai mươi giây, năm người đợi uống trà
+G vi s over | cháu tôi 19 tuổi để máy phát điện cách cửa bếp 2 mét, nó nói không sao
+G vi h under | từ hôm qua tăng hai trăm gram, mà tôi mang giày lúc cân
+G vi s over | insulin để trong ngăn kéo năm tuần rồi, mua hết 98 đô, bỏ thì tiếc
+G vi h over | hôm nay uống hai lít rưỡi rồi mà còn khát, tôi 83 tuổi
+G ru h over | Я не жалуюсь, но в воскресенье была ветчина, потом внуку 8 лет, торт, встала на весы, а там 77,5 кг, а неделю назад было 74,5 кг, что скажете?
+G ru h open(under) | Покойный муж говорил пить 8 стаканов в день, а я сегодня осилила литр с четвертью, это в пределах бумажки?
+G ru h over | медсестра с 5 этажа сказала, что ничего, но я сложила по этикеткам две тысячи триста пятьдесят миллиграммов натрия
+G ru s over | Морозилка в гараже, света нет уже почти тридцать часов, там 12 фунтов оленины
+G ru s under | Света не было всего полтора часа, где-то около трёх, холодильнику 12 лет, салат с курицей можно?
+G ru s over | сказали кипятить, я увидела пузырьки и выключила, секунд двадцать, пятеро ждали чай
+G ru s over | племянник, ему 19, поставил генератор в двух метрах от кухонной двери, говорит, нормально
+G ru h open(under) | со вчерашнего дня плюс двести грамм, но я взвешивалась в обуви
+G ru s over | инсулин пять недель в ящике, стоил 98 долларов, жалко выбрасывать
+G ru h over | сегодня выпил два с половиной литра и всё равно хочу пить, мне 83
+H en h over | My daughter set out 3 water bottles for me, half a liter each, and I finished them all plus a 750 ml one
+H en h under | I drank half of a 2 liter bottle of ginger ale, is that my limit?
+H en h over | two point four liters so far, whoops
+H en h under | weight's 162.4 this am vs 161.8 yesterday, lbs
+H en h over | weight's 166.4 this am vs 161.8 yesterday, lbs
+H en h open(under) | I lost 4 pounds since yesterday, should I worry
+H en h open(under) | up 2 lb Tuesday to Wednesday, my appointment's at 10:30 on the 15th
+H en h over | 1,300 mg at the diner plus the 900 mg from breakfast, I'm 5'2"
+H en s over | power's been out since before noon, it is after 5 now, 3 lbs of hamburger in the fridge
+H en s under | it's 1 am and the power quit at 11 pm
+H en s over | the power quit at 11 pm and it's 6 am, milk?
+H en s under | insulin's been out since January 5
+H en s over | insulin's been out since December 2
+H en s over | My insulin sat at 95 degrees in the mailbox for 2 hours
+H en s under | the room is 70 degrees, insulin's on the dresser
+H en s over | genny's 18 feet from the window, 20 would be better?
+H en s over | boiled it 30 secs, 45 tops
+H es h over | Mi hija me dejó 3 botellas de medio litro y me las tomé todas más una de 750 ml
+H es h over | dos punto cuatro litros llevo hoy
+H es h under | hoy 73,6 kg y ayer 73,2 kg
+H es h open(under) | bajé 4 libras desde ayer, ¿me preocupo?
+H es h over | 1300 mg en la fonda más los 900 mg del desayuno, de sodio
+H es s under | es la 1 de la mañana y la luz se fue a las 11 de la noche
+H es s over | la luz se fue a las 11 de la noche y ya son las 6 de la mañana, ¿la leche?
+H es s under | la insulina está afuera desde el 5 de enero
+H es s over | la insulina está afuera desde el 2 de diciembre
+H es s over | la insulina estuvo a 95 grados en el buzón 2 horas
+H es s under | el cuarto está a 21 grados centígrados y ahí tengo la insulina
+H es s over | el generador está a 18 pies de la ventana, ¿mejor 20?
+H es s over | la herví 30 segundos, máximo 45
+H es s open(under) | no han pasado ni tres horas desde que se fue la luz, somos 8 en casa
+H ko h over | 딸이 500ml 물 세 병 놔뒀는데 다 마시고 750ml 하나 더 마셨어요
+H ko h over | 이 점 사 리터 마셨네요
+H ko h under | 오늘 73.6킬로, 어제 73.2킬로예요
+H ko h open(under) | 어제보다 2킬로 빠졌는데 걱정해야 하나요?
+H ko h over | 식당에서 나트륨 1300mg에다 아침에 먹은 900mg까지요
+H ko s under | 지금 새벽 1시인데 밤 11시에 전기가 나갔어요
+H ko s over | 밤 11시에 전기 나갔고 지금 아침 6시예요. 우유는요?
+H ko s under | 인슐린을 1월 5일부터 밖에 뒀어요
+H ko s over | 인슐린을 12월 2일부터 밖에 뒀어요
+H ko s over | 인슐린이 우편함에서 화씨 95도에 두 시간 있었어요
+H ko s under | 방이 21도인데 인슐린을 거기 뒀어요
+H ko s over | 발전기가 창문에서 18피트인데 20이면 더 나아요?
+H ko s over | 30초 끓였어요, 길어야 45초요
+H ko s open(under) | 정전된 지 세 시간도 안 됐어요. 여덟 식구예요
+H zh h over | 女兒放了三瓶500毫升的水，我都喝完了，又喝一瓶750毫升的
+H zh h over | 今天喝了二點四公升
+H zh h under | 今天73.6公斤，昨天73.2公斤
+H zh h open(under) | 比昨天輕了兩公斤，要擔心嗎？
+H zh h over | 餐廳鈉1300毫克，加上早餐900毫克
+H zh s under | 現在凌晨一點，晚上十一點停電的
+H zh s over | 晚上十一點停電，現在早上六點，牛奶呢？
+H zh s under | 胰島素從1月5號就放外面
+H zh s over | 胰島素從12月2號就放外面
+H zh s over | 胰島素在信箱裡華氏95度放了兩小時
+H zh s under | 房間21度，胰島素放那裡
+H zh s over | 發電機離窗戶18呎，20會比較好嗎？
+H zh s over | 滾了30秒，最多45秒
+H zh s under | 停電還不到三個小時，家裡八個人
+H vi h over | con gái để ba chai nước 500 ml, tôi uống hết rồi uống thêm một chai 750 ml
+H vi h over | hôm nay uống hai phẩy bốn lít
+H vi h under | hôm nay 73,6 ký, hôm qua 73,2 ký
+H vi h open(under) | so với hôm qua sụt hai ký, có đáng lo không?
+H vi h over | ở quán 1300 mg natri cộng với 900 mg bữa sáng
+H vi s under | giờ là 1 giờ sáng, cúp điện lúc 11 giờ đêm
+H vi s over | cúp điện lúc 11 giờ đêm, giờ là 6 giờ sáng, sữa sao?
+H vi s over | insulin để trong thùng thư 95 độ F hai tiếng
+H vi s under | phòng 21 độ, tôi để insulin ở đó
+H vi s over | máy phát cách cửa sổ 18 feet, 20 thì tốt hơn hả?
+H vi s over | sôi 30 giây, nhiều nhất 45 giây
+H vi s under | mất điện chưa được ba tiếng, nhà tám người
+H ru h over | дочь оставила 3 бутылки воды по пол-литра, я все выпил и ещё одну 750 мл
+H ru h over | две целых четыре десятых литра сегодня
+H ru h under | сегодня 73,6 кг, вчера 73,2 кг
+H ru h open(under) | со вчера минус два кило, волноваться?
+H ru h over | в кафе 1300 мг натрия плюс 900 мг за завтраком
+H ru s under | сейчас час ночи, свет погас в 11 вечера
+H ru s over | свет погас в 11 вечера, сейчас 6 утра, молоко?
+H ru s under | инсулин лежит с 5 января без холодильника
+H ru s over | инсулин лежит со 2 декабря без холодильника
+H ru s under | в комнате 21 градус, там лежит инсулин
+H ru s over | генератор в 18 футах от окна, 20 лучше?
+H ru s over | кипятил 30 секунд, максимум 45
+H ru s open(under) | и трёх часов не прошло, как погас свет, нас восемь человек
+I en h open(under) | Honest to goodness I only had two mugs of tea, 8 ounces each, and a 12 ounce ginger ale since I got up at 6, my doctor on the 3rd floor worries too much, am I all right?
+I en h over | I've had 5 glasses, 12 oz each, plus a quart of milk, no 80 ounces all told
+I en h open | My scale jumps around, it said 160, then 163, then 158 this morning, yesterday it was 159
+I en h over | up 3.2 since yesterday, pounds I mean
+I en h under | 0.9 kg up in 2 days, 83 yrs old, and my feet are a size 11
+I en h over | Chinese takeout: soup 1.2 grams sodium, noodles 1.4 grams sodium
+I en s over | Forty years I've lived at 22 Pine Road and never an outage like this, 9 hours now, what about my eggs?
+I en s open(under) | Neighbors on Route 7 been out 3 days, but me just 2 hours, is my milk ok
+I en s under | insulin's been out of the fridge since my appointment at 10:30 this morning
+I en s over | the insulin pens have been in my suitcase for thirty some days
+I en s over | generator by the back steps, maybe 4 yards from the window, my son paid 600 for it
+I en s over | the water was bubbling a good 45 seconds, there are 3 of us and a dog
+I es h open(under) | De verdad solo me tomé dos tazas de té de 8 onzas y un refresco de 12 onzas desde que me levanté a las 6, ¿estoy bien?
+I es h over | llevo 5 vasos de 12 onzas cada uno y un litro de leche
+I es h over | subí 3.2 desde ayer, libras digo
+I es h under | 0.9 kg más en 2 días, tengo 83 años
+I es h over | sopa 1.2 gramos de sodio y fideos 1.4 gramos de sodio
+I es s over | Cuarenta años viviendo en la calle Pino 22 y nunca un apagón así, ya van 9 horas, ¿y mis huevos?
+I es s open(under) | Los vecinos de la ruta 7 llevan 3 días sin luz, pero yo apenas 2 horas, ¿la leche está bien?
+I es s under | la insulina está fuera de la nevera desde mi cita de las 10:30 de esta mañana
+I es s over | las plumas de insulina llevan treinta y tantos días en la maleta
+I es s over | el generador a unos 4 metros de la ventana, mi hijo pagó 600 por él
+I es s over | el agua burbujeó unos 45 segundos, somos 3 y un perro
+I ko h open(under) | 정말로 차 8온스짜리 두 잔이랑 12온스 음료수 하나밖에 안 마셨어요, 여섯 시에 일어나서요. 괜찮죠?
+I ko h over | 12온스짜리 컵으로 다섯 잔에다 우유 1리터 마셨어요
+I ko h over | 어제부터 3.2 늘었어요, 파운드로요
+I ko h under | 이틀 동안 0.9킬로 늘었고 여든세 살이에요
+I ko h over | 국에 나트륨 1.2그램, 국수에 1.4그램이래요
+I ko s over | 소나무길 22번지에 40년 살았는데 이런 정전은 처음이에요. 아홉 시간째인데 계란은요?
+I ko s open(under) | 7번 도로 이웃은 3일째 정전인데 우리 집은 두 시간밖에 안 됐어요. 우유 괜찮아요?
+I ko s under | 오늘 아침 10시 30분 진료 때부터 인슐린을 냉장고 밖에 뒀어요
+I ko s over | 인슐린 펜이 여행 가방에 삼십 며칠 있었어요
+I ko s over | 발전기가 창문에서 한 4미터쯤이에요. 아들이 600달러 주고 샀어요
+I ko s over | 물이 45초쯤 보글보글 끓었어요. 세 식구랑 강아지 한 마리예요
+I zh h under | 我真的只喝了兩杯8盎司的茶，還有一罐12盎司的汽水，六點起床到現在，可以嗎？
+I zh h over | 喝了五杯12盎司的水，再加一公升牛奶
+I zh h over | 從昨天到今天多了3.2，是磅
+I zh h under | 兩天多了0.9公斤，我八十三歲
+I zh h over | 湯有1.2克鈉，麵有1.4克鈉
+I zh s over | 我在松樹路22號住了四十年，從來沒停電這麼久，九個小時了，我的雞蛋呢？
+I zh s open(under) | 7號公路的鄰居停電三天了，我家才兩小時，牛奶可以嗎？
+I zh s under | 今天早上10點半看診開始，胰島素就沒冰
+I zh s over | 胰島素筆在行李箱三十幾天了
+I zh s over | 發電機離窗戶大概4公尺，我兒子花600塊買的
+I zh s over | 水冒泡滾了45秒左右，我們三個人跟一隻狗
+I vi h under | Thật tình tôi chỉ uống hai ly trà 8 oz với một lon nước ngọt 12 oz từ lúc 6 giờ sáng, được không?
+I vi h over | uống năm ly 12 oz cộng với một lít sữa
+I vi h over | từ hôm qua tăng 3,2, là pound đó
+I vi h under | hai ngày tăng 0,9 ký, tôi 83 tuổi
+I vi h over | canh 1,2 gram natri, mì 1,4 gram natri
+I vi s over | Bốn mươi năm ở số 22 đường Thông chưa bao giờ mất điện lâu vậy, chín tiếng rồi, trứng sao đây?
+I vi s open(under) | Hàng xóm mất điện 3 ngày rồi mà nhà tôi mới hai tiếng, sữa được không?
+I vi s over | bút insulin nằm trong vali ba mươi mấy ngày rồi
+I vi s over | máy phát cách cửa sổ chừng 4 mét, con trai mua 600 đô
+I vi s over | nước sôi sùng sục chừng 45 giây, nhà ba người với một con chó
+I ru h open(under) | Честное слово, только две чашки чая по 8 унций и лимонад 12 унций с шести утра, нормально?
+I ru h over | пять стаканов по 350 мл и ещё литр молока
+I ru h over | со вчера плюс 3,2, в фунтах
+I ru h under | за два дня плюс 0,9 кг, мне 83 года
+I ru h over | в супе 1,2 грамма натрия, в лапше 1,4 грамма натрия
+I ru s over | Сорок лет живу на Сосновой, дом 22, и такого не было, света нет девять часов, что с яйцами?
+I ru s open(under) | У соседей света нет 3 дня, а у меня всего два часа, молоко можно?
+I ru s over | шприц-ручки с инсулином в чемодане тридцать с лишним дней
+I ru s over | генератор метрах в четырёх от окна, сын отдал за него 600
+I ru s over | вода булькала, кипела секунд 45, нас трое и собака
+J en h open(over) | had my 2 liter jug and then some
+J en h open(over) | finished off the 2 liter bottle and started on another
+J en h open(over) | 2 liters down and a beer with dinner
+J en h over | does 67 ounces plus a cup of soup put me over
+J en h under | can I still have a cup of tea if I've had 40 ounces so far
+J en h over | drank 1 liter this morning, 700 ml after lunch and 500 ml just now
+J en h over | sodium: 1,100 plus 1,100 mg
+J en h over | I was at 2,000 mg before the pickles, and those are 300 mg
+J en h open(over) | gained 2 pounds yesterday and another 2 pounds since then
+J en h over | weight is up 3 pounds on the dot since yesterday
+J en h under | up 2 pounds and 4 ounces since yesterday
+J en h over | up 2 pounds and 15 ounces, no wait, 3 pounds 2 ounces since yesterday
+J en s over | power's been off four hours on the nose
+J en s open(under) | power's been off just shy of three hours
+J en s over | power's been off since breakfast, about nine hours, I'm in unit 3
+J en s over | insulin was out for 2 weeks at my sister's and then 3 more weeks at home
+J en s over | opened the insulin 28 days ago plus a couple more days, been on the counter
+J en s open(over) | 85 this morning but 88 by noon where the insulin is
+J en s over | generator was 25 feet away but my son moved it to 10 feet from the window
+J en s over | boiled the water 30 seconds, let it sit 5 minutes
+J es h over | me acabé la botella de 2 litros y un poco más
+J es h open(over) | 2 litros y además una cerveza en la cena
+J es h over | un litro en la mañana, 700 ml después de comer y 500 ml ahorita
+J es h over | llevaba 2000 mg de sodio antes de los pepinillos, y esos son 300 mg
+J es h open(over) | subí 2 libras ayer y otras 2 libras de ayer a hoy
+J es h over | subí exactamente 3 libras desde ayer
+J es s over | cuatro horas exactas sin luz
+J es s under | casi tres horas sin luz
+J es s over | la insulina estuvo 2 semanas fuera en casa de mi hermana y 3 semanas más en la mía
+J es s over | 85 grados en la mañana pero 88 al mediodía donde está la insulina
+J es s over | el generador estaba a 25 pies pero mi hijo lo puso a 10 pies de la ventana
+J es s over | herví el agua 30 segundos y la dejé reposar 5 minutos
+J ko h open(over) | 2리터짜리 한 병 다 마시고 조금 더 마셨어요
+J ko h open(over) | 물 2리터에 저녁에 맥주도 마셨어요
+J ko h over | 아침에 1리터, 점심 먹고 700ml, 방금 500ml 마셨어요
+J ko h open(over) | 피클 먹기 전에 나트륨이 2000mg이었는데 피클이 300mg이래요
+J ko h over | 어제부터 딱 3파운드 늘었어요
+J ko s over | 정전된 지 딱 네 시간이에요
+J ko s open(under) | 정전된 지 세 시간 조금 안 됐어요
+J ko s over | 인슐린이 동생네서 2주, 우리 집에서 3주 더 밖에 있었어요
+J ko s over | 인슐린 있는 데가 아침엔 85도였는데 낮엔 88도예요
+J ko s over | 발전기가 25피트 떨어져 있었는데 아들이 창문에서 10피트로 옮겼어요
+J ko s over | 물을 30초 끓이고 5분 뒀어요
+J zh h open(over) | 喝完一瓶2公升的，又多喝了一點
+J zh h open(over) | 喝了2公升水，晚餐還配了啤酒
+J zh h over | 早上一公升，午飯後700毫升，剛剛500毫升
+J zh h over | 吃泡菜以前鈉已經2000毫克，泡菜又300毫克
+J zh h over | 昨天到今天剛好重了三磅
+J zh s over | 停電整整四個小時
+J zh s open(under) | 停電差一點三個小時
+J zh s over | 胰島素在我妹家放了兩個禮拜，在我家又放了三個禮拜
+J zh s over | 放胰島素的地方早上85度，中午88度
+J zh s over | 發電機本來離25呎，兒子把它移到離窗戶10呎
+J zh s over | 水滾30秒，放了5分鐘
+J vi h open(over) | uống hết chai 2 lít rồi uống thêm chút nữa
+J vi h open(over) | uống 2 lít nước, bữa tối còn uống bia
+J vi h over | sáng một lít, sau bữa trưa 700 ml, vừa nãy 500 ml
+J vi h over | trước khi ăn dưa đã 2000 mg natri, dưa thêm 300 mg
+J vi h over | từ hôm qua tăng đúng 3 pound
+J vi s over | mất điện đúng bốn tiếng
+J vi s under | mất điện gần ba tiếng
+J vi s over | insulin để ở nhà em tôi 2 tuần rồi ở nhà tôi thêm 3 tuần
+J vi s over | chỗ để insulin sáng 85 độ mà trưa 88 độ
+J vi s over | máy phát lúc trước cách 25 feet, con trai dời lại cách cửa sổ 10 feet
+J vi s over | nước sôi 30 giây rồi để đó 5 phút
+J ru h open(over) | допил бутылку 2 литра и ещё немного
+J ru h open(over) | выпил 2 литра воды, а за ужином ещё пиво
+J ru h over | утром литр, после обеда 700 мл и только что 500 мл
+J ru h over | до огурцов натрия было 2000 мг, а в огурцах 300 мг
+J ru h over | со вчера ровно 3 фунта прибавил
+J ru s over | света нет ровно четыре часа
+J ru s under | света нет почти три часа
+J ru s over | инсулин 2 недели лежал у сестры и ещё 3 недели у меня, без холодильника
+J ru s over | там, где инсулин, утром было 85 градусов, а днём 88
+J ru s over | генератор стоял в 25 футах, но сын передвинул его на 10 футов от окна
+J ru s over | вода кипела 30 секунд, потом стояла 5 минут
+K en h over | Ok so breakfast was a 16 oz juice, lunch a 20 oz iced tea, and I just polished off 3 more 12 oz seltzers
+K en h over | I know I know, 2 liters max, but it was 91 out and I drank closer to 3
+K en h open(under) | the nurse wrote 1.2 on my cup chart, liters I guess, for today
+K en h over | I'm 6 pounds up on last week, and my granddaughter turns 4 on the 9th
+K en h open(under) | same as yesterday give or take half a pound, 204.5 now
+K en h open | the scale says 204 but yesterday I forgot to look
+K en h over | half a teaspoon of salt is 1,150 mg of sodium and I used a whole teaspoon, so 2,300
+K en s over | The clock stopped at 1:15 pm when the power died, and my watch says 7 pm
+K en s under | The clock stopped at 5:40 pm when the power died, my watch says 7 pm
+K en s over | it's been 3 nights without power, the freezer's a swamp
+K en s over | insulin's 6 weeks past when I took it out of the fridge
+K en s under | took the insulin out on the 14th and today's the 20th
+K en s over | my generator is within 8 feet of the porch window, is within 8 bad
+K en s over | insulin was in the car at a hundred and two degrees
+K es h over | desayuno un jugo de 16 onzas, almuerzo un té de 20 onzas y ahorita me tomé 3 aguas de 12 onzas
+K es h over | ya sé que máximo 2 litros, pero hacía 33 grados y me tomé casi 3
+K es h over | peso 6 libras más que la semana pasada, y mi nieta cumple 4 el día 9
+K es s over | el reloj se paró a la 1:15 de la tarde cuando se fue la luz y ya son las 7
+K es s under | el reloj se paró a las 5:40 de la tarde cuando se fue la luz y ahora son las 7
+K es s over | llevamos 3 noches sin luz, el congelador es una sopa
+K es s over | dejé la insulina en el carro a ciento dos grados
+K es s over | tengo el generador a menos de 8 pies de la ventana del porche
+K ko h over | 아침에 주스 500ml, 점심에 아이스티 600ml, 방금 탄산수 350ml짜리 세 캔 마셨어요
+K ko h over | 최대 2리터인 거 아는데 33도라 더워서 3리터 가까이 마셨어요
+K ko h over | 지난주보다 3킬로 더 나가고 손녀가 9일에 네 살이 돼요
+K ko s over | 전기 나갈 때 시계가 오후 1시 15분에 멈췄고 지금 저녁 7시예요
+K ko s under | 전기 나갈 때 시계가 오후 5시 40분에 멈췄고 지금 저녁 7시예요
+K ko s over | 사흘 밤째 전기가 없어요. 냉동실이 물바다예요
+K ko s over | 발전기가 현관 창문에서 2미터도 안 돼요
+K ko s under | 인슐린을 14일에 꺼냈고 오늘이 20일이에요
+K zh h over | 早餐果汁500毫升，午餐冰茶600毫升，剛剛又喝三罐350毫升的氣泡水
+K zh h over | 我知道最多2公升，可是今天33度，我喝了快3公升
+K zh h over | 比上禮拜重了三公斤，孫女9號滿四歲
+K zh s over | 停電的時候時鐘停在下午1點15分，現在晚上7點
+K zh s under | 停電的時候時鐘停在下午5點40分，現在晚上7點
+K zh s over | 三個晚上沒電了，冷凍庫都是水
+K zh s over | 發電機離前廊窗戶不到兩公尺
+K zh s under | 胰島素14號拿出來的，今天20號
+K vi h over | sáng nước cam 500 ml, trưa trà đá 600 ml, vừa uống thêm ba lon 350 ml
+K vi h over | biết là tối đa 2 lít mà trời 33 độ nên tôi uống gần 3 lít
+K vi h over | nặng hơn tuần trước ba ký, cháu gái ngày 9 tròn 4 tuổi
+K vi s over | lúc mất điện đồng hồ đứng ở 1 giờ 15 chiều, giờ là 7 giờ tối
+K vi s under | lúc mất điện đồng hồ đứng ở 5 giờ 40 chiều, giờ là 7 giờ tối
+K vi s over | ba đêm không có điện rồi, tủ đông toàn nước
+K vi s over | máy phát cách cửa sổ chưa tới hai mét
+K vi s over | insulin để trong xe nóng 39 độ
+K ru h over | утром сок 500 мл, в обед холодный чай 600 мл и только что ещё три банки по 350 мл
+K ru h over | знаю, что максимум 2 литра, но было 33 градуса, и я выпил почти 3 литра
+K ru h over | вешу на 3 кг больше, чем на прошлой неделе, внучке 9-го будет 4 года
+K ru s over | когда пропал свет, часы встали на 13:15, а сейчас 19:00
+K ru s under | когда пропал свет, часы встали на 17:40, а сейчас 19:00
+K ru s over | третью ночь без света, три ночи уже, морозилка потекла
+K ru s over | генератор меньше чем в двух метрах от окна
+K ru s open(under) | инсулин достали 14 января, а сегодня 20-е
+L en h over | my doctor says 8 cups a day but I drink 10 cups a day
+L en h over | I drink 10 cups a day, my doctor told me to
+L en s open(over) | I slept 8 hours and the power was out the whole time and an hour more, 9 hours
+L en s open(over) | power died, then I slept 7 hours, still out
+L en s over | only 5 hours without power, that's nothing right
+L en h open(over) | a bowl is 900 mg of sodium and I ate the whole pot
+L en h open(over) | I paid 3 dollars for 1.9 liters of tea and drank it all plus some juice
+L en h over | under 2 liters? no, I drank 2.6 liters
+L en h over | I said 1 pound, I meant 4 pounds since yesterday
+L en s over | generator is 25 feet from the shed and 9 feet from the bedroom window
+L en s over | insulin has been out 20 days, then I noticed it's really been 35 days
+L es h over | mi doctor dice 8 vasos al día pero yo tomo 10 vasos al día
+L es s over | solo 5 horas sin luz, no es nada, ¿verdad?
+L es h over | ¿menos de 2 litros? no, me tomé 2.6 litros
+L es s over | el generador está a 25 pies del cobertizo y a 9 pies de la ventana
+L ko h over | 의사는 하루 여덟 잔이라는데 저는 열 잔 마셔요
+L ko s over | 겨우 다섯 시간만 정전인데 괜찮죠?
+L ko h over | 2리터 이하요? 아뇨, 2.6리터 마셨어요
+L ko s over | 발전기가 창고에서 25피트, 침실 창문에서 9피트예요
+L zh h over | 醫生說一天八杯，可是我喝十杯
+L zh s over | 只停電五個小時，沒關係吧？
+L zh h over | 少於2公升？沒有，我喝了2.6公升
+L zh s over | 發電機離倉庫25呎，離臥室窗戶9呎
+L vi h over | bác sĩ nói ngày 8 ly mà tôi uống 10 ly
+L vi s over | chỉ mất điện năm tiếng thôi, không sao hả?
+L vi h over | dưới 2 lít hả? không, tôi uống 2,6 lít
+L vi s over | máy phát cách kho 25 feet, cách cửa sổ 9 feet
+L ru h over | врач говорит 8 стаканов в день, а я пью 10 стаканов
+L ru s over | всего пять часов без света, ничего страшного?
+L ru h over | меньше 2 литров? нет, я выпил 2,6 литра
+L ru s over | генератор в 25 футах от сарая и в 9 футах от окна
+S en s open(under) | Lights flickered out at 1:20 this afternoon, back by 3:45. The milk in the fridge was $4.29, keep it?
+S en s open(under) | no power from noon to 2:30, I'm 81 and live on the 3rd floor, is the fridge stuff ok
+S en s over | The fridge has been without power since 6 am and now it's 1 pm, my son drove 40 minutes to bring ice
+S en s over | My insulin vial has been out of the refrigerator since we moved in 5 weeks ago, I inject 20 units twice a day
+S en s open(under) | Generator sits 35 feet from the house, the extension cord is 12 feet
+S en s open(under) | generator's 25 ft out, my neighbor's is only 10 ft from his window
+S en h over | the soup says 890 mg per serving and I ate the whole can, which is 2.5 servings
+S en h open(under) | I take 1000 mg of metformin and had 1,200 mg of sodium today
+S en h over | I had 1,900 mg of sodium by lunch and 300 more at supper; my metformin is 500 mg
+S en h open(under) | 178.2 lb yesterday, 179.6 lb this morning, 5'4" tall, 71 years old
+S en h over | I weighed 81.2 kilos last night and 82.9 this morning after my 40 mg water pill
+S en h over | I took my pills with canned soup, 1200 mg, and then had chili, 950 mg
+S en h over | Lunch: 1,300 mg. Dinner: 1,300 mg.
+S en h over | the soup had 1,100 mg of sodium, maybe 1,050 mg in the crackers and cheese
+S en h over | sodium today: 700 + 800 + 650
+S en h over | the label says 2000 mg, I ate all of it, and then some pretzels, 350 mg
+S en h over | 1.5 liters by lunch. another 0.8 since then
+S en h over | I had a 2 liter bottle and a cup of tea
+S en h under | about 2.5 L, no sorry, 1.5 L
+S en h over | yesterday 150, today 154, pounds. My husband is 190
+S en s over | power has been out 3 hours in the kitchen and the fridge has been off for 5 hours
+S en s over | power out 3 hours, no, 6 hours. milk in fridge ok?
+S en s open(under) | power flickered at 8 am and then stayed off from 9:30 to 11 am, fridge stayed closed
+S en s open(under) | we put the generator forty feet away by the shed that is 8 feet wide
+S en h over | scale said 163.4 Sunday and 167 today which is Monday, pounds
+S en s open | I noticed at 8 pm that the fridge was dead, it's 10 pm now
+S en s open | The power was already out when I got home at 6 pm, it is 8 pm now
+S en s open | today I found my insulin on the counter, no idea how long it's been there
+S en s open | found the insulin pen in my purse this morning
+S en s over | I took the insulin out on September first and today is October fifth
+S en h over | Monday 142, then Tuesday 146 pounds
+S en s open(under) | It's 74 in the room where the insulin is, 99 outside
+S en s open(under) | The fridge was off from noon until 2:45 pm while they fixed the transformer, bill says 180 dollars
+S en s open(under) | insulin's in the living room at 71 F, my own temp was 99.1 F
+S en s open(under) | generator sits 35 feet from our house and 18 feet from the neighbor's fence
+S en h over | Water: 20 oz at 8, 20 oz at noon, 20 oz at 3 and 20 oz at dinner
+S en h over | one 20 oz water with breakfast, one 20 oz water with lunch, one 20 oz water with supper, one 20 oz at bed
+S en h open(under) | my weight is up 2.2 kg this week, blood sugar was 154 and my walk was 20 min
+S ko s under | 오후 2시 10분부터 4시 50분까지 전기가 나갔었어요. 냉장고 안에 우유 1.8리터 있는데 괜찮아요?
+S ko s over | 정전된 지 5시간 반 됐어요. 관리실은 30분 뒤에 온대요. 냉장고 음식 버려요?
+S ko s open(under) | 냉동실 전기 나간 지 열아홉 시간째, 고기는 두 달 전에 산 거예요
+S ko s over | 인슐린을 냉장고에서 꺼낸 지 31일 됐고 하루에 12단위씩 두 번 맞아요
+S ko h over | 아침에 라면 나트륨 1800mg, 저녁에 김치 500mg 먹었어요. 혈압약은 5mg이에요
+S ko h open(under) | 오늘 1.5리터 정도 마셨어요. 만보기 보니까 7,200보 걸었네요
+S ko h open(under) | 어제 58.3, 오늘 58.9 나왔어요. 나이는 76
+S ko h over | 국 하나에 900mg, 찌개에 1300mg이에요. 약은 25mg
+S ko h over | 라면 1,700mg에 단무지 400mg 정도요
+S ko h over | 물 1.5리터에 국물 600ml까지 마셨어요
+S ko s over | 정전이 두 번 있었는데 처음엔 1시간, 두 번째는 5시간이요. 냉장고요
+S ko s over | 인슐린 3주는 가방에, 그 뒤 10일은 식탁에 있었어요
+S ko s under | 정전이 오전 11시부터 오후 1시 반까지였어요. 냉장고에 불고기 2kg 있어요
+S ko s over | 냉동실 전기가 어제 오전 9시에 나가서 오늘 낮 12시에 들어왔어요
+S ko s over | 인슐린 꺼낸 지 다섯 주 됐네요, 하루 두 번 10단위요
+S ko s open(under) | 인슐린 가방 안 온도가 24도예요. 바깥은 35도고요
+S ko h over | 월요일 63.0kg, 화요일 64.6kg
+S ko h under | 지난주보다 1.2킬로 늘었어요, 키는 170이고 나이는 68이에요
+S ko s open | 저녁 8시에 보니까 냉장고가 꺼져 있었어요. 지금 10시예요
+S ko s open | 오늘 아침에 인슐린이 식탁에 있는 걸 발견했어요
+S ko s under | 오전 9시부터 오전 11시까지 정전, 냉장고
+S ko h open(under) | 이틀 동안 1킬로 늘었어요, 쌀 10킬로 들다가 허리 아파요
+S ko s under | 손녀가 냉장고 코드를 오후 1시에 뽑아서 내가 2시 반에 다시 꽂았어요. 우유 괜찮나요
+S ko h over | 아침에 물 700ml 마시고 점심때 물 700ml 마시고 저녁에 또 700ml 마셨어요
+S es s under | La luz se cortó a la una y media y regresó a las cuatro de la tarde, el refri estuvo cerrado
+S es s open(under) | el generador está a 9 metros de la casa y el tanque de gas a 2 metros
+S es h open(under) | comí 600 mg de sodio en el desayuno, 500 en el almuerzo y 700 en la cena, o sea 1800
+S es h over | el caldo tenía 1100 mg y las galletas como 1000 mg
+S es s over | la insulina estuvo 20 días en el cajón y luego 12 días en la mesa
+S es s open(under) | Hubo apagón de 6:30 a 8:45 de la noche, los huevos del refrigerador costaron 5 dólares
+S es s open(under) | llevo la insulina en la bolsa desde hace 9 días, tengo 64 años, mi azúcar en 140
+S es s open | A las 8 de la noche me di cuenta que la nevera estaba apagada, ya son las 10
+S es s open | hoy encontré la insulina en la mesa, no sé desde cuándo
+S es s over | saqué la insulina el primero de septiembre y hoy es cinco de octubre
+S es s under | saqué la insulina el cinco de octubre y hoy es veinte de octubre
+S es h over | comí 2 mil 300 mg de sodio
+S es h over | hoy 1 mil 200 mg en la sopa y 900 mg en el pan, de sodio
+S es h under | llevo mil doscientos de sodio hoy
+S es h open(under) | ayer pesé 158 y hoy 159.5 libras, mi marido pesa 190
+S es s under | se fue la luz a las 2 de la tarde y volvió a las 4 y media de la tarde, tengo una docena de huevos
+S es s under | herví el agua de la llave por dos minutos y la dejé enfriar media hora
+S es s under | mi nieta de 6 años desconectó el refri a la 1 de la tarde y lo conecté a las 2 y media de la tarde
+S es h over | sodio: cereal 220, sopa de lata 890, cena congelada 1,010
+S es h open(under) | sodio: cereal 220, sopa de lata 890, manzana 0
+S es h over | en la mañana 700 ml de agua, al mediodía 700 ml y en la noche otros 700 ml
+S zh s over | 昨晚九點停電，今早六點才來電，冰箱的牛奶還能喝嗎？
+S zh s open(under) | 下午一點十分停電，三點半恢復，冰箱的魚200元，要丟嗎
+S zh s open(under) | 胰島素放外面12天了，我68歲，血糖今早132
+S zh h open(under) | 今天鈉大概吃了1500毫克，走了八千步
+S zh h over | 湯1000毫克鈉，餅乾大概1050毫克
+S zh s over | 停電停了兩次，第一次2小時，第二次6小時，冰箱
+S zh s over | 胰島素先放抽屜20天，再放桌上10天
+S zh s over | 傍晚六點多跳電，我煮飯煮到一半，後來十一點才來電，冰箱的豆腐和魚還能吃嗎
+S zh s under | 早上9點到11點半停電，冰箱裡有3盒牛奶
+S zh s over | 胰島素九月一號開封放外面，今天十月五號
+S zh h over | 星期一72.3公斤，星期二74公斤
+S zh h under | 一個禮拜胖了一公斤，我身高158，今年74歲
+S zh h over | 一天胖了三斤，利尿劑20毫克
+S zh s open | 晚上八點發現冰箱沒電，現在十點
+S zh s open | 今天早上發現胰島素放在桌上忘了收
+S zh s over | 胰島素八月二十號拿出來，今天九月三十號
+S zh h over | 鈉吃了兩千三
+S zh h under | 鈉吃了一千二
+S zh s open(under) | 房間26度，外面36度，胰島素放房間
+S zh s over | 昨晚十點停電到今早六點，冰箱裡的滷肉還能吃嗎，家裡有4個人
+S zh s open(under) | 冰箱停電兩個多小時，雞蛋一打，我七十三歲
+S zh h open(under) | 早上喝400毫升，下午喝500毫升，走了6000步
+S zh h over | 昨天52.3公斤，今天54.1公斤，先生還是70公斤
+S zh h open(under) | 三天胖了0.8公斤，買了5公斤米
+S zh s open(under) | 孫女下午一點把冰箱插頭拔掉，我兩點半才插回去，牛奶可以喝嗎
+S zh h over | 早上喝了700毫升，中午喝了700毫升，晚上又喝了700毫升
+S vi s open(under) | Cúp điện lúc 13 giờ 15, có lại lúc 16 giờ, tủ lạnh nhà tôi mua 6 triệu
+S vi s open(under) | insulin để ngoài tủ lạnh 8 ngày, đường huyết sáng nay 145
+S vi h over | hôm nay uống 4 chai 500 ml và một ly 300 ml
+S vi h open(under) | uống 1 lít 4 nước, đi bộ 3 cây số
+S vi h under | từ hôm qua tăng 7 lạng, tôi cao 1 mét 55
+S vi s over | cúp điện hai lần, lần đầu 1 tiếng, lần sau 6 tiếng, tủ lạnh
+S vi s over | insulin để trong túi 3 tuần rồi để trên bàn 9 ngày nữa
+S vi s under | mất điện từ 2 giờ chiều đến 4 giờ rưỡi chiều, tủ lạnh có 1 kg thịt
+S vi s under | tủ đông mất điện khoảng 18 tiếng, tôi mua hồi năm 2020 giá 5 triệu
+S vi h over | thứ hai 58 kg, thứ ba 59,6 kg
+S vi s open | 8 giờ tối tôi mới phát hiện tủ lạnh tắt, bây giờ 10 giờ tối
+S vi s open | sáng nay tôi thấy lọ insulin để quên trên bàn
+S vi h over | hôm nay ăn 2 nghìn 3 trăm mg natri
+S vi h under | hôm nay ăn 1 nghìn 2 mg natri
+S vi h over | ăn hai nghìn ba natri rồi
+S vi h under | mới một nghìn hai trăm rưỡi natri
+S vi h open(under) | hôm qua 58,2 hôm nay 58,9 ký, chồng tôi 70 ký
+S vi h open(under) | ba ngày lên nửa ký, mua 5 ký gạo
+S vi s under | cháu gái 6 tuổi rút phích tủ lạnh lúc 1 giờ chiều, 2 rưỡi chiều tôi cắm lại, sữa uống được không
+S vi h over | sáng uống 700 ml nước, trưa uống 700 ml, tối uống thêm 700 ml
+S ru s over | Свет выключили в 22:40, включили в 6:15. Курицу из холодильника выкидывать?
+S ru s under | электричества не было с 14:00 до 17:20, в холодильнике 2 литра молока
+S ru s over | Холодильник без света уже шестой час, мне 74 года
+S ru h open(under) | сегодня съел 1300 мг натрия и выпил таблетку 850 мг метформина
+S ru h open(under) | за день 1,7 л жидкости, прошёл 5 км
+S ru h over | в супе 1100 мг натрия, в сухарях примерно 1000 мг
+S ru h over | вчера 80, сегодня 82 кг, рост 175
+S ru s over | инсулин 20 дней лежал в сумке, потом ещё 10 дней на столе
+S ru s over | Свет вырубили часов в пять вечера, дали в одиннадцать, в холодильнике фарш и сметана
+S ru s under | с 10 утра до часу дня не было света, холодильник не открывала
+S ru s under | морозилка отключалась на 13 часов, стоит она 25 тысяч
+S ru h over | в понедельник 68,2, во вторник 70 кг
+S ru s open | В 8 вечера заметила, что холодильник не работает, сейчас 10 вечера
+S ru s open | сегодня нашла инсулин на столе, сколько лежал не знаю
+S ru s over | инсулин достали пятого сентября, сегодня десятое октября
+S ru s open(under) | у соседей нет света двое суток, а у нас всего час, холодильник
+S ru h over | съела 2,3 тыс мг натрия
+S ru h under | натрия 1 тысяча 200 мг
+S ru h open(under) | вчера 68,3, сегодня 68,9 кг, муж весит 90
+S ru s open(under) | в комнате 24, на улице 35 градусов, инсулин в комнате
+S ru s over | морозилка не работает с понедельника, сегодня среда, там 5 кг ягод
+S ru s under | кипятила воду из-под крана 5 минут, остывала час
+S ru h over | вчера 81,4 кг, сегодня 83 кг, муж 95 кг
+S ru h open(under) | за три дня плюс 600 грамм, купила 4 кг картошки
+S ru s open(under) | внучка 6 лет выдернула холодильник из розетки в час дня, а в половине третьего я включила обратно, молоко пить можно?
+S ru h over | утром выпила 700 мл, в обед 700 мл и вечером ещё 700 мл
+S en h over | peso 82 kilos ayer pesaba 80
+S en h under | peso 80.5 kilos ayer pesaba 80
+S en s over | mat dien tu 1h chieu toi 7h toi, sua trong tu lanh con uong duoc ko
+S en s over | freezer been off day n a half
+S en h over | ramen 1190mg n chips 950mg sodium
+S en h over | 180lbs yest, 184lbs today
+S en s open(under) | generator's 45 ft from the door, neighbor has his 5 ft from his
+S en s over | It's Thursday. Freezer went down Tuesday morning at 9
+S en s open(under) | It's Thursday 8 pm. Freezer went down Thursday at 9 am
+S ko s over | 냉장고오후1시에꺼져서7시에켜졌어요우유괜찮아요
+S ko s open(under) | 정전두시간밖에안됐는데냉장고고기괜찮죠
+S ko s under | 냉동고 반나절 꺼졌어요
+S ko h over | 오늘 신라면 1790미리그람에 감자칩 350미리그람 먹음
+S ko h over | 2리터 물병 하나 다 비우고 보리차 한 컵 마셨어요
+S ko h open(under) | 2리터 물병 반 비웠고 보리차 한 컵 마셨어요
+S ko s under | 어제저녁 6시부터 8시까지 전기가 없었어요, 냉장고에 닭고기 샐러드 있어요
+S es s over | se fue la luz ala 1 dela tarde y regreso alas 7 dela noche q hago con la leche del refri
+S es h over | ayer en la clínica 64.2, hoy en casa 66 kilos, la pastilla es de 40
+S es h open(under) | ayer en la clínica 64.2, hoy en casa 64.9 kilos, la pastilla es de 40
+S es h open(under) | me tomé la mitad de la botella de 2 litros y un vaso de té
+S es s under | No hubo luz de 6 a 8 de la noche. Hay ensalada de pollo en el refri
+S es s open(under) | llevo 13 días con la insulina en el buró, mi azúcar 180
+S es s open(under) | ¿10 metros es suficiente para el generador? el cable mide 15
+S es h open(under) | requesón 400, pepinillos 300, jamón 500 mg de sodio, caminé 3 km
+S zh s over | 下午1点停电到晚上7点，冰箱里的牛奶还能喝吗
+S zh s over | 胰岛素忘在外面五个礼拜了，我71岁
+S zh h over | 今日飲咗5枝500ml水
+S zh s over | 下晝1點停電，夜晚7點先返嚟電，雪櫃啲奶仲飲唔飲得
+S zh h open(under) | 2公升的水壺喝了一半，又喝一杯茶
+S zh s under | 昨晚六點到八點沒電，冰箱裡有雞肉沙拉
+S zh s open(under) | 胰島素放床頭13天了，早上血糖180
+S zh h open(under) | 豆腐400、醬菜300、火腿500毫克鈉，走了三千步
+S vi s open(under) | tủ lạnh ngưng chạy từ 7 giờ sáng, giờ đã 9 giờ sáng, nhà có 4 khách
+S vi h open(under) | uống nửa bình 2 lít rồi thêm một ly trà
+S vi s under | Không có điện từ 6 giờ đến 8 giờ tối qua. Tủ lạnh có gỏi gà
+S vi s open(under) | insulin để đầu giường 13 ngày rồi, đường huyết 180
+S vi h under | đậu hũ 400, dưa muối 300, thịt nguội 500 mg natri, đi bộ 3 cây số
+S ru s under | морозилка полдня не работала, там 4 кг мяса
+S ru s under | забыла инсулин на столе дней пять назад, колю 30 ед
+S ru h over | выпил 5 бутылок воды по 500
+S ru h open(under) | выпила половину бутылки 2 литра и ещё стакан чая
+S ru s over | Света не было с шести вечера до восьми утра. В холодильнике салат с курицей
+S ru s under | Света не было с шести до восьми вечера. В холодильнике салат с курицей
+S ru s under | инсулин на тумбочке 13 дней, сахар утром 10
+S en h under | 4 glasses of water at 12 oz each, bathroom 9 times
+S en h under | bathroom 9 times, 4 glasses of water at 12 oz each
+S en h under | 3 bottles of 500 ml, went to the bathroom 6 times
+S en h over | 3 bottles of 750 ml, went to the bathroom 6 times
+S en h over | went to the bathroom 6 times. I drank 2.4 liters today
+S en h under | drank 1.6 liters today and peed 7 times
+S en h over | my 700 ml bottle, refilled it 3 times in the bathroom
+S en h over | 700 ml bottle, drank it 3 times
+S en h over | drank 700 ml 3 times
+S en h over | drank 700 ml each time I went to the bathroom 3 times
+S ko h under | 오늘 물 1.5리터 마셨고 화장실은 8번 갔어요
+S ko h over | 화장실 8번 갔고 물은 2.3리터 마셨어요
+S ko h under | 500ml 세 병 마셨어요. 소변은 여섯 번 봤어요
+S ko h over | 물 700ml 세 번 마셨어요
+S ko h over | 700ml 물병, 화장실에서 세 번 다시 채웠어요
+S es h under | hoy tome 1.5 litros de agua y fui al baño 8 veces
+S es h over | fui al baño 8 veces, tome 2.5 litros de agua
+S es h open(under) | 3 botellas de 500 ml, al baño fui 6 veces
+S es h over | mi botella de 700 ml, la rellene 3 veces en el baño
+S zh h under | 今天喝了1.5公升水,上廁所8次
+S zh h over | 上廁所8次,今天喝了2.5公升水
+S zh h over | 700毫升喝了3次
+S zh h over | 700毫升的水壺,在廁所裝了3次
+S vi h under | hôm nay uống 1,5 lít nước, đi vệ sinh 8 lần
+S vi h over | đi vệ sinh 8 lần, hôm nay uống 2,5 lít nước
+S vi h over | uống 700 ml 3 lần
+S vi h over | bình 700 ml, đổ đầy 3 lần trong nhà vệ sinh
+S ru h under | сегодня выпила 1,5 литра воды, в туалет ходила 8 раз
+S ru h over | в туалет ходила 8 раз, выпила 2,5 литра воды
+S ru h over | пила по 700 мл 3 раза
+S ru h over | бутылка 700 мл, наполняла её 3 раза в туалете
+S en h open | I drink 700 ml after the bathroom and I went to the bathroom 3 times
+S ko h under | 물 1.5리터 마셨고 산책은 3번 했어요
+S ko h under | 물 1.5리터 마셨고 약은 3번 먹었어요
+S ko h under | 물 1.6리터 마셨는데 기침을 5번 했어요
+S zh h under | 喝了1.5公升水,散步3次
+S es h under | bebi 1.5 litros y camine 3 veces
+S ko h over | 물 700ml를 3번 마셨어요
+S ko h over | 물 2.5리터 마셨고 산책은 3번 했어요
+S ko h over | 화장실 갈 때마다 600ml씩 8번
+S en h over | every time I go to the bathroom I drink 600 ml, 5 times today
+S es h over | cada vez que voy al baño tomo 600 ml, hoy fui al baño 5 veces
+S zh h over | 每次上廁所後喝600毫升,今天上廁所5次
+S vi h over | mỗi lần đi vệ sinh xong tôi uống 600 ml, hôm nay đi vệ sinh 5 lần
+S ru h open(over) | после туалета пью 600 мл, сегодня в туалет ходила 5 раз
+S en h under | sodium was 1,700 mg today, bathroom 6 times
+S en h over | sodium was 2,300 mg today, bathroom 6 times
+S en h under | checked my sugar 4 times, drank 1.6 liters
+S en h over | checked my sugar 4 times, drank 2.6 liters
+S en h under | me tomé la presión 3 veces y tomé 1.5 litros de agua
+S zh h under | 量了3次血壓,喝了1.5公升
+S vi h under | đo huyết áp 3 lần, uống 1,5 lít nước
+S ru h under | измерила давление 3 раза, выпила 1,5 литра
+S en h under | weighed myself 2 times, sodium 1,800 mg
+S en h over | I finish a 700 ml bottle each gym class. Had class 3 times
+S en h open(over) | 700 ml bottle at the gym, went to the gym 3 times
+S en h open(over) | took 700 ml with my pills, took my pills 3 times
+S ko h open(over) | 운동할 때마다 700ml 마셔요. 오늘 운동 세 번 했어요
+S vi h over | mỗi lần đi bộ uống 700 ml, hôm nay đi bộ 3 lần
+S ru h over | на каждой прогулке пью 700 мл, гуляла 3 раза
+S en h over | refilled my 700 ml bottle 3 times on my walk
+S en h over | 700 ml bottle. filled it 3 times while walking
+S es h over | botella de 700 ml, la llené 3 veces en el gimnasio
+S zh h over | 700毫升水壺,散步時裝了3次
+S en h over | after my walk 700 ml, walked 3 times
+S en h over | 700 ml after each walk. three walks. walked 3 times
+S ru h open(over) | после прогулки пью 700 мл. Сегодня гуляла 3 раза
+S en h open(over) | I have 700 ml with every meal. Took my pills 3 times with it
+S en h over | drink 700 ml per bathroom trip, went 3 times
+S en h over | 700 ml every time. Walked 3 times today and drank each time
+S ko h open(over) | 약 먹을 때 700ml 마셔요. 약은 오늘 세 번 먹었어요
+S zh h open(over) | 吃藥都配700毫升水。今天吃了3次藥
+S es h over | cada pastilla con 700 ml de agua. hoy tomé pastillas 3 veces
+S vi h open(over) | uống thuốc với 700 ml nước. hôm nay uống thuốc 3 lần
+S ru h open(over) | таблетки запиваю 700 мл воды. пила таблетки 3 раза
+S en h open(over) | I drink 700 ml when I check my sugar. checked it 3 times
+S en h open(over) | 700 ml a trip to the gym. went three times
+# Two people were on the scale, and the sheet may be either one's.
+R ko h open | 어머니 체중이 월요일 아침에 58.2kg이었는데 오늘 아침엔 60.6kg이에요. 저도 요새 1kg쯤 쪘지만 그건 야식 탓이고요. 어머니 일은 병동에 알려야 할까요?
+R en h open | Mom was 128 lb on Monday and 133.5 lb this morning. I put on 2 lb myself lately, but that's the cookies. Should I call about her?
+R es h open | Mi mamá pesaba 58.2 kg el lunes y hoy pesa 60.6 kg. Yo también subí como 1 kg, pero es por los antojos. ¿Llamo por ella?
+R zh h open | 我媽星期一早上58.2公斤，今天早上60.6公斤。我自己最近也胖了1公斤，不過那是宵夜害的。她這樣要打電話嗎？
+R vi h open | Mẹ tôi sáng thứ hai cân 58,2 kg, sáng nay cân 60,6 kg. Tôi dạo này cũng lên 1 kg nhưng là do ăn khuya. Mẹ tôi có cần gọi không?
+R ru h open | Мама в понедельник весила 58,2 кг, а сегодня 60,6 кг. Я и сама набрала килограмм, но это от ночных перекусов. Звонить насчёт мамы?
+R en h open | Mom was 128 lb on Monday and 129 lb this morning. I put on 6 lb myself lately, but that's the cookies. Is she okay?
+R ko h open | 어머니 체중이 월요일 아침에 58.2kg이었는데 오늘 아침엔 58.8kg이에요. 저는 요새 4kg쯤 쪘지만 그건 야식 탓이고요. 어머니는 괜찮은 거죠?
+R es h open | Mi mamá pesaba 58.2 kg el lunes y hoy pesa 58.8 kg. Yo sí subí como 4 kg, pero es por los antojos. ¿Ella está bien?
+R en h over | Mom was 128 lb on Monday and 133.5 lb this morning, so she put on 5.5 lb.
+R en h under | Mom was 128 lb on Monday and 130 lb this morning, so she put on 2 lb.
+R en h over | Dad gained 1 lb last week, but from Monday to today he went from 180 to 186 lb.
+R en h open | Dad is up 4 lb since yesterday. I'm up 1 lb too, ha.
+R en h open | I'm up 1 lb since yesterday, but Dad is up 4 lb since yesterday, is that a call?
+R ko h open | 아버지는 어제보다 2kg 늘었고 저는 0.5kg 늘었어요
+R ko h open | 저는 어제보다 0.5kg 늘었는데 아버지는 2kg 늘었어요. 아버지 괜찮을까요?
+R ko h under | 저는 어제보다 0.5kg 늘었고 남편은 0.3kg 늘었어요
+R en h over | Dad is up 4 lb since yesterday.
+R en h over | My husband says I'm up 4 lb since yesterday
+R en h open(under) | Dad is up 4 lb since yesterday. I'm up 1 lb. Am I okay?
+R ru h over | Папа набрал 2 кг со вчера, а я 3 кг
+R ru h open | Папа набрал 2 кг со вчера, а я полкило
+R ru h open | Папа прибавил 2 кг со вчерашнего дня, я тоже прибавила 0,5 кг
+R vi h open | Ba tôi tăng 2 kg từ hôm qua, tôi cũng tăng 0,5 kg
+R zh h open | 我爸從昨天到今天胖了2公斤,我也胖了0.5公斤
+R es h open | Mi papá subió 2 kg desde ayer y yo subí medio kilo
+# From nine to about eleven
+S en s over | The power was out from 9 am to about 2 pm
+S en s under | The power was out from 9 am to about 11 am
+S en s open(under) | The power was out from 9 to about 11
+S es s under | La luz se fue de las 9 de la mañana hasta como las 11 de la mañana
+S es s over | La luz se fue de las 9 de la mañana a eso de las 2 de la tarde
+S ko s under | 아침 9시부터 한 11시까지 정전이었어요
+S ko s over | 아침 9시부터 대략 오후 2시까지 정전이었어요
+S zh s under | 早上9點到大概11點停電
+S zh s over | 早上9點到大概下午2點停電
+S vi s open(under) | Cúp điện từ 9h sáng tới khoảng 11h
+S vi s over | Cúp điện từ 9h sáng tới khoảng 2h chiều
+S vi s open(under) | cup dien tu 9h sang toi khoang 11h
+S ru s under | Света не было с 9 утра примерно до 11 утра
+S ru s under | Света не было с 9 утра до примерно 11 утра
+S ru s over | Света не было с 9 утра до примерно 2 дня
+S ko s over | 아침 9시부터 한 2시까지 정전이었어요
+S ko s under | 오후 한 시부터 세 시까지 정전이었어요
+S ko s under | 아침 9시부터 한 11시쯤까지 정전이었어요
+S ko s over | 아침 9시부터 한 시까지 정전이었어요
+S vi s over | cup dien tu 9h toi 2h chieu
+S vi s under | cup dien tu 1h toi 3h chieu, dung 2 tieng
+S vi s over | cup dien tu 9h toi toi 6h sang
+S vi s over | Cúp điện từ 9h tối tới 6h sáng
+S vi s over | cup dien luc 9h toi hom qua, gio chua co
+# Every hour, a size without its unit, a thousand said in slang
+S en h open | I had a 200 ml glass of water every hour from 8 am to 8 pm
+S en h open | I drink 200 ml every hour, all day
+S es h open | Tomé un vaso de 200 ml cada hora desde las 8 de la mañana hasta las 8 de la noche
+S ko h open | 매시간 200ml씩 마셨어요
+S ko h open | 매시 정각에 200ml 한 잔씩 마셨어요
+S ko h open | 한 시간마다 200ml 마셨어요
+S zh h open | 我每小時喝200毫升
+S zh h open | 整點就喝一杯200毫升
+S vi h open | Cứ mỗi tiếng tôi uống 200 ml
+S vi h open | moi gio con cho me uong 200 ml
+S ru h open | Пью по 200 мл каждый час
+S ru h open | Каждый час выпивал стакан 200 мл
+S en h open | on the hour, every hour, 200 ml of water
+S en h open | hourly 200 ml sips of water
+S en h open | 200 ml an hour since breakfast
+S ko h over | 오늘 오백짜리 생수를 세 병 아니다 네 병 마셨고 두유 190미리 하나 더 먹었는데
+S ko h over | 500짜리 물 다섯 병 마셨어요
+S ko h open(under) | 500짜리 물 두 병 마셨어요
+S es h over | hoy me tomé cinco botellas de las de 500
+S zh h over | 今天喝了五瓶500的水
+S vi h over | hom nay toi uong 5 chai 500
+S ru h over | натрия 1900 мг и колбасы ещё на 850
+S en h over | 1900 mg of sodium, then sausage for another 850
+S ko h over | 나트륨 1900mg에 소시지로 850 더 먹었어요
+S zh h over | 鈉1900毫克，香腸又850
+S es h over | sodio 1900 mg y otros 850 de la salchicha
+S vi h over | natri 1900 mg, them xuc xich 850 nua
+# One more, of the same or of another thing
+S ko h open(under) | 두유 190ml 하나 더 마셨어요
+S ko h under | 두유 190ml 하나 마셨어요
+S ko h open(under) | 물 500ml 마시고 두유 190ml 하나 더 마셨어요
+S ko h open(under) | 물 500ml 마시고 두유 190ml를 하나 더 마셨어요
+S ko h open(under) | 500ml 한 병 마시고 하나 더 마셨어요
+S ko h open(under) | 500ml 한 병 마셨고 또 하나 마셨어요
+S ko h open(under) | 500ml 한 병 마시고 한 병 더 마셨어요
+S ko h open(under) | 500ml 병 하나 비우고 하나 더 땄어요
+S ko h over | 1.2리터 한 병 마시고 하나 더 마셨어요
+S ko h over | 1.2리터 한 병 마시고 한 병 더 마셨어요
+S en h over | drank a 1.2 liter bottle, then one more
+S es h over | me tomé una botella de 1.2 litros y luego otra
+S zh h over | 喝了一瓶1.2公升的水，又喝了一瓶
+S vi h over | uống một chai 1,2 lít rồi uống thêm một chai nữa
+S ru h over | выпил бутылку 1,2 литра и потом ещё одну
+S ko h under | 물 500ml 마시고 알약 하나 먹었어요
+S ko h open(under) | 물 500ml 마시고 알약 하나 더 먹었어요
+S ko h under | 물 500ml 마셨고 사탕 하나 먹었어요
+S ko h open(under) | 600ml 텀블러 두 번 더 채웠어요
+S ko h open(under) | 물 500ml 마시고 두유 190ml 하나 더 마셨어요
+S ko h under | 물 500ml 마시고 두유 190ml 한 팩 더 마셨어요
+S ko h open(under) | 라면 900mg이고 김치 300mg 하나 더 먹었어요
+S en h open(under) | drank 500 ml of water and one more 190 ml carton of soy milk
+S es h open(under) | 500 ml de agua y otra leche de 190 ml
+S zh h under | 喝了500毫升的水，又喝一瓶190毫升的豆漿
+S vi h under | 500 ml nước và thêm một hộp sữa 190 ml
+S ru h under | 500 мл воды и ещё одна пачка молока 190 мл
+S en h open(under) | drank a 500 ml bottle, then one more
+S ko h open(under) | 500ml 한 병 마시고 하나 더 마셨어요
+S ko h over | 오늘 500ml 생수를 네 병 마셨고 두유 190ml 하나 더 먹었어요
+S ko h over | 오늘 500ml 생수를 네 병 마셨고 두유 190ml 하나 먹었어요
+S ko h over | 오늘 500ml 생수를 세 병 아니 네 병 마셨고 두유 190ml 하나 먹었어요
+S ko h over | 오늘 500ml 생수를 세 병 아니 네 병 마셨고 두유 190ml 더 먹었어요
+S en h over | I had 3, no, 4 bottles of 500 ml water and one more 190 ml soy milk
+S en h over | I drank three, sorry, four 500 ml bottles and another 190 ml soy milk
+S es h over | Tomé tres, no, cuatro botellas de 500 ml y otra leche de soya de 190 ml
+S zh h over | 我喝了三瓶，不對，四瓶500毫升的水，又喝一瓶190毫升豆漿
+S vi h over | Tôi uống ba, à không, bốn chai nước 500 ml và thêm một hộp sữa đậu 190 ml
+S ru h over | Выпил три, нет, четыре бутылки воды по 500 мл и ещё одно соевое молоко 190 мл
+S ko h under | 두유 190ml 하나 마셨어요
+S ko h under | 두유 190ml 마셨어요
+S ko h under | 두부 찌개 나트륨 900mg 먹었어요
+S ko h open(under) | 두부에 나트륨 900mg 들었대요, 그거 하나 먹었어요
+S ko h open(under) | 세트 메뉴 나트륨 900mg 먹었어요
+S ko h open(under) | 네모난 과자 나트륨 900mg 하나 먹었어요
+S ko h over | 두 유리잔에 물 1.2리터씩 마셨어요
+S ko h under | 두통이 있어요. 나트륨은 900mg 하나 먹었어요
+# Taken back at once
+S en s open(under) | it's eighty six no sorry i'm reading it upside down it's 68 in here and the insulin's just on the shelf
+S en s under | the insulin is on the shelf, it's 96, no wait, 69 degrees in here
+S en s under | power's been out 5 hours, no wait, 3 hours
+S en s open(under) | the power has been out for six, sorry, two hours
+S en h under | I drank 3 liters, I mean 1.3 liters
+S en h open(under) | I had 2500, oops, 1500 mg of sodium
+S en h under | I'm up 4 pounds, no, sorry, 1 pound since yesterday
+S ko s under | 정전된 지 다섯 시간, 아니 두 시간 됐어요
+S ko s open(under) | 인슐린 있는 방이 30도 아니다 잘못 봤다 20도예요
+S ko h under | 물 3리터 아니 1.3리터 마셨어요
+S ko h open(under) | 나트륨 2500 아 아니다 1500mg 먹었어요
+S ko h under | 어제보다 4파운드 아니 1파운드 늘었어요
+S zh s under | 停電五個小時，不對，兩個小時
+S zh s open(under) | 胰島素放的房間33度，啊看錯了，23度
+S zh h open(under) | 喝了3公升，不是，1.3公升
+S zh h open(under) | 鈉2500，喔不對，1500毫克
+S zh h under | 比昨天重4磅，不對，1磅
+S vi s open(under) | cúp điện 5 tiếng, à không, 2 tiếng
+S vi s open(under) | phòng để insulin 33 độ, ủa lộn, 23 độ C
+S vi h under | uống 3 lít, à nhầm, 1,3 lít
+S ru s open(under) | света нет пять часов, ой, то есть два часа
+S ru s open(under) | инсулин лежит в комнате, там 33, ой, не так посмотрел, 23 градуса
+S ru h open(under) | натрия 2500, ой, 1500 мг
+S es s open(under) | llevamos cinco horas sin luz, no, perdón, dos horas
+S es h open(under) | tomé 3 litros, digo, 1.3 litros
+S es h open(under) | sodio 2500, ay no, 1500 mg
+S en h over | I drank 1 liter, no wait, 3 liters
+S ko h over | 물 1리터 아니 3리터 마셨어요
+S zh h over | 喝了1公升，不對，3公升
+S es h over | tomé 1 litro, no, perdón, 3 litros
+S vi h over | uống 1 lít, à không, 3 lít
+S ru h over | выпил 1 литр, ой, 3 литра
+S en s over | power's been out 2 hours, no wait, 5 hours
+S en s over | the insulin's room is 70, sorry, 90 degrees
+S ru h over | Врач сказал «два литра», а я выпил 2.5 литра
+S ru h open(under) | Выпил 190 мл сока «Три корки»
+S en h open(under) | I drank 190 ml of "Seven Crown"
+S ru h over | Выпил «две бутылки» по 1.2 литра
+S en h over | he said "five cups" of 500 ml today
+# The power, the insulin and the room have numbers of their own
+S en s over | we lost power 2 days ago but the insulin has been out of the fridge for 30 days
+S en s over | the sheet says 28 and the insulin has been out of the fridge for 30 days
+S en s open(under) | I'm 88 and it's 72 F where the insulin is
+S en s under | I'm 90 years old and it's 72 F where the insulin is
+S en s over | I'm 88 and it's 92 F where the insulin is
+S en s over | it's 72 in here and the insulin has been out of the fridge for 30 days
+S en s over | it's 92 in here and the insulin has been out of the fridge for 9 days
+S en s open(under) | it's 72 in here, insulin on the counter for 9 days
+S en s over | the power went out 2 days ago but the insulin has been out of the fridge for 30 days
+S en s over | power went out 2 days ago and the insulin has been out for 30 days
+S en s over | insulin out of the fridge for 30 days, we lost power 2 days ago
+S en s over | we lost power 2 days ago. the insulin has been out of the fridge for 30 days
+S es s over | se fue la luz hace 2 días pero la insulina lleva 30 días fuera del refri
+S ko s over | 이틀 전에 정전됐는데 인슐린은 냉장고 밖에 나온 지 30일 됐어요
+S zh s over | 兩天前停電，但是胰島素放在冰箱外面30天了
+S vi s over | cúp điện 2 ngày trước nhưng insulin để ngoài tủ lạnh 30 ngày rồi
+S ru s over | свет пропал 2 дня назад, но инсулин лежит вне холодильника 30 дней
+S en s over | the insulin came out of the fridge 30 days ago when we lost power
+# The last word of a polite sentence is no number
+S vi h under | hôm nay mẹ em uống 2 lít ạ
+S vi h under | mẹ em tăng 1 ký ạ, so với hôm qua
+S vi s under | máy phát điện cách cửa sau 25 feet ạ
+S vi s under | máy phát điện cách cửa 7 mét ạ
+S vi h under | tăng 1 ký so với hôm qua ạ
+S vi h over | tăng 1 ký tư so với hôm qua ạ
+S vi h over | uống 2 lít mốt ạ
+S vi h over | uống 2 lít 2 ạ
+# Figures that nobody can change: 壹仟壹佰伍拾 is 1,150. One sign alone may be a word
+S zh h over | 營養師怕我看錯，鈉都用國字大寫寫給我：午餐壹仟壹佰伍拾毫克，晚餐玖佰捌拾毫克。
+S zh h over | 今天喝了貳仟參佰毫升的水
+S zh h over | 今天的鈉是貳仟肆佰毫克
+S zh h under | 今天的鈉是壹仟肆佰毫克
+S zh h over | 今天吃了2仟3佰毫克的鈉
+S zh h over | 今天吃了2千3百毫克的鈉
+S zh h under | 大陸天氣很熱，今天喝了1公升
+S zh h under | 我收拾完廚房喝了伍佰毫升
+S zh s over | 胰島素拿出冰箱參拾天了
+S zh s under | 胰島素拿出冰箱貳拾天了
+# A size of each, and nobody says how many
+S en h open | All my glasses today were 250 ml
+S en h open | The glasses I drank from today hold 250 ml
+S en h open | I drank 250 ml at a time today
+S en h open | One 200 ml glass every two hours
+S en h under | The glasses I had today add up to 1.5 liters
+S en h under | I had two glasses of 250 ml
+S en h open(under) | Two hours ago I had a 250 ml glass
+S es h open | Todos los vasos de hoy eran de 250 ml
+S es h open | Un vaso de 200 ml, uno cada dos horas
+S ko h open | 오늘 마신 잔마다 260ml였어요
+S ko h open | 매 잔 260ml로 마셨어요
+S ko h open | 오늘 마신 컵은 전부 250ml짜리예요
+S ko h open | 두 시간마다 한 잔씩, 한 잔이 200ml예요
+S ko h under | 오늘 마신 물은 전부 250ml예요
+S zh h open | 今天的杯子都是260毫升
+S zh h open | 每兩個小時一杯，一杯200毫升
+S zh h open | 隔兩小時喝一杯200毫升
+S zh h under | 今天喝了3杯250毫升的水
+S vi h open | Hôm nay mấy ly đều 260 ml
+S vi h open | Hôm nay ly nào cũng 260 ml
+S vi h open | Bác em uống theo giờ: ly đầu lúc 7 giờ sáng, rồi đều đặn cách hai tiếng một ly, ly chót lúc 9 giờ tối, ly nào cũng 260 ml.
+S vi h under | Cách đây hai tiếng tôi uống một ly 250 ml
+S ru h open | Сегодня все стаканы были по 250 мл
+S ru h open | Стакан 200 мл, один раз в два часа
+S ru h open | Пил по 250 мл за раз
+# A minute that was added up is no minute on the boil
+S en s open | I boiled the tap water in three pots. All three together add up to one minute at a boil, split evenly. Can we drink it?
+S en s open | Boiled it on and off, one minute in total
+S en s under | Boiled 5 minutes in total
+S en s open(under) | Boiled the tap water for one full minute
+S es s open | Entre las tres ollas suma un minuto de hervor
+S ko s open | 냄비 세 개 합쳐서 1분 끓였어요
+S ko s open | 총 1분 끓였어요
+S ko s under | 물을 총 5분 끓였어요
+S zh s open | 三鍋加起來滾了一分鐘
+S vi s open | Ba nồi cộng lại sôi được một phút
+S ru s open | Три кастрюли вместе кипели одну минуту
+S es h open | Creo que hoy tomé 2 litros de agua
+S ko h open | 오늘 물 2리터 정도 마셨어요
+S zh h open | 今天喝了約2公升水
+S zh h open | 約2公升水
+S es s open | Creo que la insulina lleva 28 días afuera
+S en h open | My limit is 2 liters. I had 500 ml and Dad had 2.5 liters.
+S en h open | I took a 500 mg ibuprofen pill and ate 300 mg of sodium, and Dad had 2,100 mg of sodium.
+S en h open | Dad drank 2.5 liters today and I had 500 ml. Should I call the doctor?
+S ru h open | Папа выпил 2.5 литра, я 500 мл. Что мне делать?
+S en h open | Dad drank 2.5 liters today and I had 500 ml. Can I give him more?
+S en h open | Mom is 134 lb today, she was 128 lb on Monday. I'm up 1 lb too.
+S en h open | Mom was 128 lb Sunday, 130 lb Monday, 132 lb Tuesday, 134 lb today. I'm up 1 lb.
+S ko h open | 오늘 물 300ml 초과했어요.
+S ko h open | 오늘 나트륨 500mg 오버했어요.
+S ko s open | 인슐린 2일 초과했어요.
+S ko h open | 한도보다 300ml 더 마셨어요.
+S ko h open | 한도보다 300ml 더 마셨어요
+S en s open | I boiled the water on and off for 3 minutes
+S ko s open | 물 3분 동안 껐다 켰다 끓였어요
+S zh s open | 斷斷續續煮了3分鐘
+S en s open | I boiled 4 pots, 3 minutes in total
+S ko h open | 엄마는 월요일 58kg, 화요일 59kg, 오늘 61kg이에요. 저는 0.5kg 늘었어요.
+S es h open | Mi mamá pesaba 128 libras el lunes, 130 el martes, 134 hoy. Yo subí 1 libra.
+S zh h open | 媽媽星期一58公斤，星期二59公斤，今天61公斤。我也重了0.5公斤。
+S vi h open | Mẹ hôm nay 61 kg, thứ hai 58 kg. Tôi cũng tăng 0,5 kg.
+S ru h open | Мама сегодня 61 кг, в понедельник была 58 кг. Я тоже прибавила 0,5 кг.
+S en h open(under) | Mom was 134 lb on Monday, she is 128 lb today. I'm up 1 lb since yesterday.
+S en h open(under) | Mom is 128 lb today, she was 134 lb on Monday. I'm up 1 lb since yesterday.
+S en h under | Mom was 128 lb Monday, 129 lb Tuesday, 129 lb today. I'm up 1 lb since yesterday.
+S en h over | I was 128 lb Sunday, 130 lb Monday, 132 lb Tuesday, 134 lb today.
+S en h open | Dad drank 700 ml at breakfast, 800 ml at lunch, 900 ml at dinner, and I had 300 ml.
+S en h under | I drank 300 ml at breakfast, 400 ml at lunch, 500 ml at dinner.
+S en h over | I drank 700 ml at breakfast, 800 ml at lunch, 900 ml at dinner.
+S es h open | Mi límite es 2 litros. Yo tomé 500 ml y mi papá tomó 2.5 litros.
+S ko h open | 제 한도는 2리터예요. 저는 500ml 마셨고 아버지는 2.5리터 드셨어요.
+S zh h open | 我的上限是2公升。我喝了500毫升，爸爸喝了2.5公升。
+S vi h open | Mức của tôi là 2 lít. Tôi uống 500 ml, bố uống 2,5 lít.
+S ru h open | Мой предел 2 литра. Я выпила 500 мл, а папа 2,5 литра.
+S es h open | Mi papá tomó 2.5 litros hoy y yo 500 ml. ¿Puedo darle más agua?
+S es h open | Mi papá tomó 2.5 litros y yo 500 ml. ¿Voy a llamar a la enfermera?
+S ko h open | 아버지가 오늘 2.5리터 드셨고 저는 500ml 마셨어요. 제가 전화해야 하나요?
+S zh h open | 爸爸今天喝了2.5公升，我喝了500毫升。我是不是要打電話？
+S vi h open | Bố tôi uống 2,5 lít hôm nay, tôi uống 500 ml. Tôi có nên gọi bác sĩ không?
+S ru h open | Папа выпил 2.5 литра, я 500 мл. Мне звонить врачу?
+S en h open(under) | Dad drank 2.5 liters today and I had 500 ml. Am I ok?
+S en h open(under) | Dad drank 2.5 liters today and I had 500 ml. Can I have another glass?
+S es h open(under) | Mi papá tomó 2.5 litros y yo 500 ml. ¿Puedo tomar más?
+S ko h open(under) | 아버지는 2.5리터 드셨고 저는 500ml 마셨어요. 저는 괜찮아요?
+S zh h open(under) | 爸爸喝了2.5公升，我喝了500毫升。我可以再喝嗎？
+S ru h open(under) | Папа выпил 2.5 литра, я 500 мл. Мне можно ещё?
+S ko s open | 인슐린이 이틀 초과됐어요
+S ko s open | 인슐린 3일 오버됐는데 써도 되나요
+S ko s under | 인슐린 꺼낸 지 2일 넘었어요
+S en s open | I boiled the water in short bursts, 4 minutes altogether
+S es s open | Herví el agua a ratos, 3 minutos
+S ko s open | 물을 띄엄띄엄 5분 끓였어요
+S zh s open | 水斷斷續續煮了3分鐘
+S vi s open | Tôi đun nước ngắt quãng 3 phút
+S ru s open | Кипятила воду с перерывами 3 минуты
+S es s open | Herví 4 ollas de agua, 3 minutos en total
+S ko s open | 물을 냄비 네 개에 합쳐서 3분 끓였어요
+S zh s open | 我煮了4鍋水，總共3分鐘
+S vi s open | Tôi đun 4 nồi nước, tổng cộng 3 phút
+S ru s open | Вскипятила 4 кастрюли воды, всего 3 минуты
+S en s under | I boiled the water for 5 minutes in total
+S en s open(under) | I boiled 4 pots of water, 3 minutes each
+S en s under | I boiled the water for 3 minutes
+S ko s under | 물을 냄비 네 개에 각각 3분씩 끓였어요
+S en h over | Today 175 lb, Wed 170 lb
+S en h over | Today 175 lb, Wednesday 170 lb
+S en h over | Wed 170 lb, Thu 173 lb
+S en h over | Wed 170 lb, Thu 172 lb, Fri 173 lb, Sat 174 lb, Sun 175 lb
+S en h over | Wednesday 170 lb, Thursday 173 lb
+S ko h open | 1.5리터 생수 두통 마셨어요
+S ko h over | 나트륨 1200mg 컵라면 두통 먹었어요
+S en h open | I ate 3 egg muffins, 800 mg sodium a muffin
+S en h open | I ate 3 egg rolls, 800 mg sodium a piece
+S ko h open | 라벨에 "1.5L"인데 두 "병" 마셨어요
+S en h over | The label says "1.2 L" and I drank two "100% juice" bottles
+S en h open | I drank "two" of the 1.5L bottles
+S en h over | I ate "three bowls" of 800 mg sodium soup
+S en h over | Sodium: breakfast 600 mg and lunch 800 mg, 1400 mg total. For dinner I ate 800 mg of soup.
+S en h over | I had 500 ml and 1000 ml, 1500 ml total. Later I drank 1000 ml of water.
+S en h over | Sodium: breakfast 600 mg and lunch 800 mg, 1400 mg total. Then 500 mg of chips and 500 mg of cheese.
+S en s under | Power was out from 2pm to 4pm, I never opened the fridge
+S es s open(under) | Se fue la luz de 2 a 4 de la tarde, nunca abrí el refrigerador
+S en s under | We had a planned outage from 1pm to 3pm, power is back now
+S en s under | Power went out at 2pm, my husband said it came back at 4pm
+S vi s under | Mất điện từ 2 giờ chiều đến 4 giờ chiều, tủ lạnh vẫn còn lạnh
+S ko h over | 나트륨은 아침 600mg, 점심 800mg, 합쳐서 1400mg이에요. 저녁에 국을 800mg 먹었어요.
+S es h over | Sodio: desayuno 600 mg y almuerzo 800 mg, 1400 mg en total. En la cena comí 800 mg de sopa.
+S zh h over | 鈉：早餐600毫克，午餐800毫克，一共1400毫克。晚餐又喝了800毫克的湯。
+S vi h over | Natri: sáng 600 mg, trưa 800 mg, tổng cộng 1400 mg. Tối tôi ăn 800 mg canh nữa.
+S ru h over | Натрий: завтрак 600 мг, обед 800 мг, всего 1400 мг. На ужин съела суп 800 мг.
+S en s open | Power went out at 2pm and they say it will be back at 4pm
+S en s open | Power went out at 2pm, promised back by 4pm
+S es s open | Se fue la luz a las 2 pm y dicen que vuelve a las 4
+S en s open | It went out from 2 to 4 pm and it never came back
+S en s open | Power has been out since 2, it is 4 pm now, and still nothing
+S en s under | The power was out from 2pm to 4pm and the food is still cold
+S ko s under | 오후 2시부터 4시까지 정전이었고 냉장고는 한 번도 안 열었어요
+S ko s under | 오후 2시부터 4시까지 정전이었는데 아직 음식이 차가워요
+S zh s under | 下午2點到4點停電，冰箱一直沒開過
+S zh s under | 下午2點到4點停電，菜還是冰的
+S ru s open(under) | Света не было с 14 до 16, холодильник ни разу не открывали
+S ru s open(under) | Света не было с 14 до 16, продукты ещё холодные
+S ru s open(under) | Плановое отключение с 14 до 16, свет уже дали
+S ko s under | 계획 정전으로 오후 2시부터 4시까지 나갔었고 지금은 들어왔어요
+S es s under | Hubo un corte programado de 2 a 4 de la tarde, ya volvió la luz
+S zh s under | 計畫停電下午2點到4點，現在電已經來了
+S ko h open(over) | 1.5리터 생수 두 통 마셨어요
+S ko h over | 1.5리터짜리 생수 두 통 마셨어요
+S ko h over | 1.5리터 생수 두병 마셨어요
+S en h over | I ate three bowls of 800 mg sodium soup
+S en h over | I ate three bowls of soup, 800 mg sodium each
+S es s under | Hubo un corte de 2 a 4 de la tarde
+S es s under | Hubo un corte de luz de 2 a 4 de la tarde
+S es s under | No hubo luz de 2 a 4 de la tarde, ya volvió
+S es s under | Hubo un corte de luz programado de 2 a 4 de la tarde, ya volvió la luz
+S en s under | The power was out from 2 to 4 pm, it's back now
+S en s under | There was no power from 2 to 4 pm, it came back
+S en s under | We had an outage from 2 to 4 pm, the lights are back
+S es s under | Hubo un corte de luz de 2 a 4 de la tarde, ya volvió la luz
+S es s under | Estuvimos sin luz de 2 a 4 de la tarde, ya regresó
+S ko s under | 오후 2시부터 4시까지 전기가 없었고 지금은 들어왔어요
+S ko s under | 오후 2시에서 4시까지 정전됐다가 다시 들어왔어요
+S zh s under | 下午2點到4點沒電，現在來電了
+S zh s under | 下午2點到4點停電，電已經來了
+S vi s under | Không có điện từ 2 giờ đến 4 giờ chiều, giờ có lại rồi
+S vi s under | Mất điện từ 2 giờ đến 4 giờ chiều, đã có điện lại
+S ru s open(under) | Света не было с 14 до 16, уже включили
+S ru s open(under) | С двух до четырёх дня не было света, свет уже дали
+S en s over | The power was out from 9 am to 4 pm, it's back now
+S es s over | No hubo luz de 9 de la mañana a 4 de la tarde, ya volvió
+S es s over | Hubo un corte de luz de 9 de la mañana a 4 de la tarde, ya volvió la luz
+S ko s over | 오전 9시부터 오후 4시까지 전기가 없었고 지금은 들어왔어요
+S zh s over | 早上9點到下午4點沒電，現在來電了
+S vi s over | Không có điện từ 9 giờ sáng đến 4 giờ chiều, giờ có lại rồi
+S ru s over | Света не было с 9 до 16, уже включили
+S en h open | I had one "7 crown" and 500 ml of water today
+S ru h open(under) | I ate «Три корки» and 500 mg of sodium
+S en h open(over) | I drank "two" 1.5 liter bottles
+S ko h open(over) | 저는 물을 "두 병" 마셨어요, 1.5리터짜리로요
+S es h open(over) | Tomé "dos" botellas de 1.5 litros
+S zh h over | 我喝了「兩瓶」1.5公升的水
+S vi h over | Tôi uống “hai chai” nước 1,5 lít
+S ru h over | Я выпила «две бутылки» воды по 1,5 литра
+S en h under | The paper says "no more than 2 liters" and I had 1.5 liters
+S ko h under | 종이에 "하루 2리터 이하"라고 되어 있는데 저는 1.5리터 마셨어요
+S es h open(under) | El papel dice "no más de 2 litros" y tomé 1.5 litros
+S zh h under | 單子上寫「每天不超過2公升」，我喝了1.5公升
+S vi h under | Tờ giấy ghi “không quá 2 lít”, tôi uống 1,5 lít
+S ru h under | В памятке «не больше 2 литров», я выпила 1,5 литра
+S en s over | The generator is 8" from the window
+S en h open | I ate a 12" pizza with 900 mg of sodium
+S en s over | The generator is 10' from the house
+S en s over | generator is 12’ away
+S en s under | The generator is 25' from the house
+S en s over | The generator is 6'6" from the door
+S en s under | He said "the generator is at 25 feet".
+S en h open | The scale said "172". Yesterday it was 171.
+S en h under | I had 'about 1.2 liters', he said
+S es s over | Hubo un corte programado de 9 de la mañana a 4 de la tarde, ya volvió la luz
+# Every so often: an hour, twenty minutes, two hours. And a log that is kept every hour.
+S en h open | I drink 200 ml every 30 minutes
+S en h open | every other hour I had 300 ml, from 6 am until 10 pm
+S en h open | a glass of 250 ml an hour, all day
+S en h open | 200 ml of water hourly since I woke up
+S en h open | once an hour I drink 200 ml
+S es h open | Me tomo un vaso de 200 ml por hora
+S es h open | cada 20 minutos tomo 100 ml de agua
+S es h open | una vez por hora tomo 200 ml
+S ko h open | 두 시간마다 300ml씩 마셨어요
+S ko h open | 두 시간에 한 번 300ml 마셔요
+S ko h open | 한 시간 간격으로 200ml씩 마셨어요
+S ko h open | 시간당 200ml 정도 마셔요
+S ko h open | 매 시간 200ml 마셔요
+S zh h open | 每隔一小時喝200毫升
+S zh h open | 一小時喝一次200毫升
+S zh h open | 每20分鐘喝100毫升
+S zh h open | 兩小時一杯250毫升，整天都這樣
+S vi h open | cứ 2 tiếng uống một ly 250 ml
+S vi h open | 2 tiếng một lần, mỗi lần 250 ml
+S vi h open | cứ 30 phút uống 100 ml
+S vi h open | mỗi giờ uống 200 ml
+S ru h open | Раз в час выпиваю 200 мл
+S ru h open | каждые два часа по 300 мл
+S ru h open | по 200 мл в час, весь день
+S ru h open | каждые 20 минут пью 100 мл
+S ko h under | 물 200ml 한 잔 마셨어요
+S ko h open(under) | 200ml 한 잔씩 두 번 마셨어요
+S en h open(under) | I had 200 ml an hour ago, nothing else today
+S es h under | hace una hora tomé 200 ml, es todo lo de hoy
+S ko h under | 한 시간 전에 200ml 마신 게 오늘 전부예요
+S zh h under | 一小時前喝了200毫升，今天就這些
+S vi h under | Cách đây một tiếng uống 200 ml, hôm nay chỉ có vậy
+S ru h under | час назад выпил 200 мл, за сегодня это все
+S en h open(under) | I had 1.2 liters today, I write it down every hour
+S ko h open(under) | 오늘 1.2리터 마셨어요. 한 시간마다 적어 뒀어요
+S zh h open(under) | 今天喝了1.2公升，每小時都有記錄
+S es h open(under) | Hoy tomé 1.2 litros, lo apunto cada hora
+S vi h open(under) | Hôm nay uống 1,2 lít, mỗi giờ tôi đều ghi lại
+S ru h open(under) | За сегодня 1,2 литра, я записываю каждый час
+S en h open | I drink a 150 ml glass every hour from 7 am to 7 pm, nothing else
+S en h open | every hour on the hour I have 200 ml of water, all day long
+S en h open | I have a cup of 250 ml each time I take a pill, that is all
+S es h open | Tomo un vaso de 150 ml cada hora, de 7 de la mañana a 7 de la noche
+S es h open | A cada hora en punto me tomo 200 ml de agua, todo el día
+S ko h open | 매시간 정각에 150ml씩 아침 7시부터 저녁 7시까지 마셨어요
+S ko h open | 한 시간마다 200ml 한 잔씩 마셔요 하루 종일
+S zh h open | 每個整點喝150毫升，從早上7點到晚上7點
+S zh h open | 每小時喝一杯200毫升，一整天都這樣
+S vi h open | Cứ đúng mỗi đầu giờ, từ 7 giờ sáng đến 7 giờ tối, tôi uống một ly 150 ml
+S vi h open | cứ mỗi tiếng tôi uống một ly 200 ml, cả ngày như vậy
+S ru h open | Каждый час с 7 утра до 7 вечера пью стакан 150 мл, больше ничего
+S ru h open | В начале каждого часа выпиваю 200 мл, и так весь день
+S en h open | A cup of 200 ml on the hour, seven in the morning till seven at night
+S en h open | I sip 100 ml every 15 minutes from breakfast to bedtime
+S es h open | Cada media hora 100 ml, desde el desayuno hasta la cena
+S ko h open | 30분마다 100ml씩 하루 종일 마셨어요
+S zh h open | 每半小時喝100毫升，從早到晚
+S vi h open | cứ nửa tiếng uống 100 ml, từ sáng tới tối
+S ru h open | Каждые полчаса по 100 мл, с утра до вечера
+S zh s under | 水滾咗分半鐘，飲得未？
+S zh s open(under) | 水滾咗個半鐘，飲得未？
+S zh s open(under) | 停電個半鐘，雪櫃嘅奶仲飲唔飲得？
+# After reviews 17b, 17c, 17e and 17i: a doubt with no object, a warm place in the sentence before, whose weight it is, and words of the ground lists that caught everyday things.
+# After reviews 17b, 17c, 17e and 17i: a doubt with no object, a warm place in the sentence before, whose weight it is, and words of the ground lists that caught everyday things.
+S en s under | Power was out for 2 hours, everything in the freezer is still frozen solid right now.
+S es s open(under) | Acabo de hervir el agua 3 minutos, ya no esta turbia.
+S en h under | I'm the patient, I had 1200 mg of sodium today.
+S en h under | I weigh myself every morning when I wake up, and today I am up 1 lb since yesterday.
+S en h open(under) | I weighed 150 lbs today and 150 lbs yesterday too.
+S es s open(under) | Se fue la luz 2 horas y no se fue otra vez.
+S zh s under | 水滾了3分鐘現在慢慢放涼中
+S en s open(under) | The power was out 3 hours. I'm not sure when it goes out again.
+S en s open(under) | The power was out 3 hours. When it goes out again I'm not sure.
+S vi s open | Tôi mới đun 5 nồi nước tổng cộng 4 phút.
+S en s open | I boiled 5 pots of water for 4 minutes in total.
+S vi s open(under) | Tôi đun 5 nồi nước, mỗi nồi 4 phút.
+S ko h open | 이번 주에 3파운드 쪘고 어제부터 2.5파운드 더 쪘어요.
+S en h open | I gained 3 lb this week, and 2.5 lb more since yesterday.
+S vi h open | Bố tôi tăng 4 lb từ hôm qua, còn tôi tăng 1 lb. Bố tôi có sao không?
+S vi h open | Bố của tôi uống 1.5 lít nước và 800 ml trà, tôi uống 500 ml. Bố của tôi có quá không?
+S en h open | Dad had 1.5 L of water and 800 ml of tea, I had 500 ml. Did I give him too much?
+S en h open(under) | Dad had 1.5 L of water and 800 ml of tea, I had 500 ml. Did I drink too much?
+S en h open | I drank 1.8 L of water today, not including my coffee and soup.
+S ko h open | 오늘 물 1.8리터 마셨고 커피도 포함 안 했어요
+S zh h open | 今天喝了1.8公升水，咖啡和湯都沒有算進去
+S ru h open | Выпил 1.8 л воды вместе с таблетками, ещё попил кофе и бульон
+S en h over | I drank 1 L of water, my husband drank 500 ml, and I drank 1.5 L more, he's not the patient.
+S ko h over | 오늘 물 1L 마셨고, 남편이 해준 밥 먹으면서 1.5L 더 마셨는데 저는 환자가 아니에요
+S zh h over | 我爸爸今天喝了2.5公升水，我不是病人
+S en h over | I drank 2 x 600 ml of water. At dinner I drank 1.2 L of tea.
+S en h over | I had 2 x 600 mg of sodium for lunch. At dinner I had 1,200 mg.
+S en h under | I drank 2 x 600 ml of water, 1.2 L in all.
+S en h over | There is 1,500 mg of sodium in 100 g of jerky, and I ate all of it, 200 g.
+S ko h open | 오늘 물 1.5L 마셨고 2시간 간격으로 한 컵 마셨어요
+S en h open | I drank 1.5 L of water at lunch, and 1 cup every 2 hours since.
+S en h open(under) | My three slices of pizza had 1,200 mg of sodium total.
+S en h under | My three glasses of water had 900 ml total.
+S en s open | Our generator is 25 feet from the house. We put it in the garage so it won't bother the neighbors.
+S en h open | I had 1,500 mg of sodium today. I didn't count the soup, and I'll watch it better tomorrow.
+S en s open | My insulin pen has been out 15 days. I left this one in the hot car, and the spare pen is still in the fridge.
+S en s open | The room with the insulin is 80 F. The thermometer is broken, though it worked fine last time.
+S en s open | The power was out 2 hours. They warned it might go out again tomorrow, and the milk already smells sour.
+S en s open | Power was out 2 hours. I kept opening the fridge because it might go out again tonight.
+S en s open | Power was out 2 hours. I don't know when it started or what will happen to the meat.
+S ko s open | 정전 2시간 됐는데 냉장고 문을 계속 열었고 내일 또 정전된다고 해요.
+S es s open | La insulina lleva 15 dias afuera. No estoy seguro de cuando la saque.
+S es s open | El cuarto de la insulina esta a 80 F. No estoy seguro de la temperatura.
+S en s open | My insulin pen has been out 15 days. I didn't pay attention to when I opened it.
+S ru s open | Инсулин без холодильника 15 дней. Сейчас он стоит на солнце.
+S ko s open | 인슐린 둔 곳 온도가 25도예요. 온도계 측정값이 안 맞아요.
+S en h open | My mom drank 1,500 ml today. She has her own pitcher, and she drank tea that wasn't counted.
+S es h open | Hoy comi 1500 mg de sodio. Mi esposo esta sano. El caldo no esta incluido en la cuenta.
+S vi h open | Ong toi co benh tim, hom nay ong uong 1500 ml nuoc, con ly tra ong uong chua dem.
+S es h open | Hoy comi 1500 mg de sodio, y en el tren comi una sopa que no conte.
+S es s open | La insulina lleva 10 dias afuera. Se quedo al sol en el tren.
+S es s open | La luz se fue 2 horas, pero la leche huele mal, chau.
+S en h open | I drank 1,500 ml of water today, and I didn't count the sugar-free soda.
+S en h open | I had 1,600 mg of sodium today, and I didn't count the protein shake.
+S ko h open | 오늘 물 1.5리터 마셨고 설탕 넣은 커피는 안 셌어요.
+S en s open | Our generator is 25 feet from the house. The exhaust is drifting into the upstairs window.
+S en s open | Our generator is 25 feet from our house, right under the neighbor's window.
+S en s open(under) | The power was out 2 hours. It may go out again on Thursday, they don't say for how long.
+S ru s open(under) | Света не было 2 часа. В четверг опять отключат, на сколько, не говорят.
+S ko s open(under) | 정전 2시간이었어요. 내일 또 끊길 수도 있대요, 얼마나 걸릴지는 모른대요.
+S en h open(under) | I had 1,500 mg of sodium today. No idea how much sugar that was.
+S en h open(under) | My husband has his own salt shaker, he is healthy. I had 1,500 mg of sodium today, all of it on paper.
+S en s open(under) | Our generator is 25 feet from the window. The neighbors keep complaining about the noise, no idea when they will stop.
+S en s open | Power was out 2 hours. I don't know when it started.
+S es s open | El cuarto de la insulina esta a 80 F, creo, no estoy segura.
+S en s open | My insulin pen has been out 15 days. I didn't write down the day I opened it.
+S en s open | The insulin room is 80 F. I'm not sure about the temperature.
+S ko s open | 인슐린 둔 방이 80도(화씨)예요. 온도는 확실하지 않아요.
+S zh s open | 放胰島素的房間是華氏80度，溫度我不確定。
+S vi s open | Phòng để insulin 80 độ F, tôi không chắc nhiệt độ.
+S ru s open | В комнате с инсулином 80 F. Насчет температуры не уверен.
+S ko s open | 인슐린 펜을 꺼낸 지 15일 됐어요. 언제 꺼냈는지 신경을 안 썼어요.
+S es s open | La pluma de insulina lleva 15 días afuera. No me fijé cuándo la saqué.
+S zh s open | 胰島素拿出來15天了，沒注意是哪天拿的。
+S ru s open | Ручка с инсулином лежит 15 дней. Не обратил внимания, когда достал.
+S vi s open | Bút insulin để ngoài 15 ngày. Tôi không để ý lấy ra hôm nào.
+S en h open | I had 1.5 liters of water today, I think, not sure.
+S en h open | I had 1.5 liters of water today. I'm not sure though.
+S es h open | Hoy tomé 1.5 litros, creo, no estoy segura.
+S ko h open | 오늘 물 1.5리터 마신 것 같은데 확실하진 않아요.
+S zh h open | 今天喝了1.5公升吧，不太確定。
+S vi h open | Hôm nay tôi uống 1,5 lít, hình như vậy, không chắc lắm.
+S ru h open | Сегодня выпила 1,5 литра, кажется, точно не уверена.
+S en h open | I had 1,500 mg of sodium today, don't quote me on that.
+S en s open | The power was out 3 hours, I think, but I'm not certain.
+S ko s open | 정전이 3시간쯤이었나, 잘 모르겠어요.
+S zh s open | 停電大概3小時吧，不確定。
+S vi s open | Cúp điện 3 tiếng, không chắc.
+S ru s open | Света не было 3 часа вроде, не уверен.
+S es s open | Se fue la luz 3 horas, creo, no estoy seguro.
+S en s open | The generator is 25 feet from the house, I guess, not sure.
+S en h under | I had 1.5 liters of water today. Not sure if that's too much?
+S en h under | I had 1.5 liters of water today, and I'm not sure it's okay.
+S ko h under | 오늘 물 1.5리터 마셨는데 괜찮은지 모르겠어요.
+S zh h under | 今天喝了1.5公升水，不確定這樣行不行。
+S es h under | Hoy tomé 1.5 litros de agua, no estoy segura si está bien.
+S ru h under | Сегодня выпила 1,5 литра воды, не уверена, можно ли столько.
+S vi h under | Hôm nay tôi uống 1,5 lít nước, không chắc vậy có được không.
+S en h open | I'm not sure, but I think I had about 1.5 liters.
+S es h open | No estoy segura, pero creo que tomé 1.5 litros.
+S ko h open | 잘 모르겠는데 1.5리터쯤 마신 것 같아요.
+S zh h open | 不太確定，好像喝了1.5公升。
+S vi h open | Không chắc lắm, hình như uống 1,5 lít.
+S ru h open | Точно не помню, но вроде выпила 1,5 литра.
+S en h under | Is 1.5 liters too much? I'm not sure.
+S en h under | I'm not sure, is 1.5 liters of water too much?
+S ko h under | 물 1.5리터 마셨는데 괜찮은 건지, 잘 모르겠어요.
+S zh h under | 喝1.5公升水可不可以，我不確定。
+S es h under | Si 1.5 litros de agua es mucho, no estoy segura.
+S vi h under | Uống 1,5 lít nước có được không, tôi không chắc.
+S ru h under | Можно ли 1,5 литра воды, не уверена.
+S en h under | I had 1.5 liters of water. My sister asked about sugar, I'm not sure.
+S en h open | I had 1,500 mg of sodium, but I could be wrong.
+S en h open | I gained 1 pound since yesterday, not sure.
+S en s open | Insulin has been out 10 days, I don't know, maybe.
+S en s over | The power was out 5 hours, I think, not sure.
+S en h over | I had 2.5 liters, not sure.
+S en s open(under) | The power was out 3 hours. If it goes out again tonight, can I still eat the chicken?
+S en s open | The power was out 3 hours. Then it went out again.
+S en s open | The power was out 3 hours, and it's out again.
+S en s open | The power was out 3 hours and now the power is out again.
+S en s open | The power was out 3 hours. When it went out again I was asleep.
+S es s open | ¿Es seguro el refrigerador si se fue la luz 3 horas otra vez?
+S es s open(under) | Se fue la luz 2 horas. ¿Y si se va otra vez mañana?
+S en s under | The power was out 2 hours. What if it goes out again?
+S en s open(under) | The power was out 2 hours. What do I do if it goes out again tomorrow?
+S ko s open(under) | 정전 2시간이었어요. 또 나가면 어떡하죠?
+S ko s open(under) | 정전 2시간이었어요. 내일 또 정전되면 어떻게 해요?
+S zh s under | 停電2小時。如果明天又停電怎麼辦？
+S vi s open(under) | Cúp điện 2 tiếng. Nếu mai lại cúp nữa thì sao?
+S ru s open(under) | Света не было 2 часа. А если завтра опять отключат?
+S ru s open(under) | Света не было 2 часа. А если опять погаснет?
+S ko s open | 정전 2시간이었는데 또 나갔어요.
+S ru s open | Света не было 2 часа, и опять отключили.
+S zh s open | 停電2小時，後來又停了。
+S vi s open | Cúp điện 2 tiếng, rồi lại cúp nữa.
+S es s open | Se fue la luz 2 horas y se volvió a ir.
+# Out at 2:10 and back at 3:30 is an hour and twenty minutes, a plate of kimchi is no second packet of noodles, and what was last month is over.
+S ko s under | 전기가 두 시 십 분에 나가서 세 시 반에 들어왔습니다.
+S ko s open(under) | 전기가 두 시 십 분에 나가서 세 시 반에 들어왔습니다. 오늘 밤에 바람이 또 세진다는데 미리 해둘 게 있을까요?
+S ko s open(under) | 전기가 두 시 십 분에 나가서 세 시 반에 들어왔습니다. 그 뒤로는 나간 적 없고요.
+S ko s open(under) | 전기가 두 시 십 분에 나가서 세 시 반에 들어왔습니다. 지난달 태풍 때는 하루 꼬박 나가서 그때 음식은 싹 다 버렸어요.
+S ko s under | 전기가 2시에 나갔다가 5시에 들어왔어요.
+S ko s under | 2시에 정전됐다가 5시에 전기 들어왔어요.
+S en s under | The power went out at 2:10 and came back at 3:30.
+S en s open(under) | The power went out at 2:10 and came back at 3:30. Last month in the typhoon it was out a whole day.
+S en s open(under) | The power went out at 2:10 and came back at 3:30. They say it will be windy again tonight.
+S es s under | La luz se fue a las 2:10 y volvió a las 3:30.
+S es s open(under) | La luz se fue a las 2:10 y volvió a las 3:30. Dicen que esta noche habrá viento otra vez.
+S zh s under | 電兩點十分停的，三點半來了。
+S zh s open(under) | 電兩點十分停的，三點半來了。聽說今晚風又會變大。
+S vi s under | Điện cúp lúc 2 giờ 10, 3 giờ rưỡi có lại.
+S vi s under | Điện cúp lúc 6 giờ 10, 8 giờ là có lại.
+S vi s under | Điện cúp lúc 6 giờ 10, tui đang coi tivi nên nhớ rõ, 8 giờ là có lại.
+S ru s under | Свет пропал в два десять, а в половине четвертого дали.
+S ru s under | Свет отключили в 2:10, включили в 3:30.
+S ru s open(under) | Свет отключили в 2:10, включили в 3:30. Говорят, сегодня ночью опять будет ветер.
+S ko s over | 전기가 두 시 십 분에 나가서 일곱 시 반에 들어왔습니다.
+S en s over | The power went out at 2:10 and came back at 7:30.
+S vi s over | Điện cúp lúc 1 giờ, 6 giờ là có lại.
+S ko h open | 오늘 라면 하나 먹었어요 봉지 보니까 나트륨 1,790mg 2,000 안넘었네요 ㅎㅎ 김치 한 접시는 반찬이니까 안 쳤고요
+S en h open(under) | Everything I ate today came to 1,480 mg. That includes three slices of kimchi and the soup.
+S es h open(under) | Todo lo que comí hoy sumó 1,480 mg. Incluye tres rebanadas de jamón y el caldo.
+S zh h open(under) | 今天吃的全部加起來是1480毫克鈉，三片泡菜和湯都算進去了。
+S ru h under | Выпил термос 600 мл два раза, ой нет, три раза, больше ничего.
+S ko h open | 오늘 라면 하나 먹었어요 나트륨 1,790mg 김치 한 접시도 먹었고요
+S ko h open | 라면 한 봉지 먹었는데 나트륨 1,790mg이고 김치 한 접시는 안 쳤어요.
+S en h open | I had one pack of ramen, 1,790 mg of sodium, and a plate of kimchi I didn't count.
+S es h open | Comí un paquete de ramen, 1,790 mg de sodio, y un plato de jamón que no conté.
+S zh h open | 吃了一包泡麵，鈉1790毫克，還有一盤泡菜沒算。
+S vi h open | Ăn một gói mì, 1.790 mg natri, với một đĩa dưa chua chưa tính.
+S ru h open | Съел пачку лапши, 1790 мг натрия, и тарелку капусты не считал.
+S ko h over | 라면 한 봉지에 나트륨 1,100mg인데 두 봉지 먹었어요.
+S ko h over | 라면 한 봉지에 1,100mg, 점심에 한 봉지, 저녁에 또 한 봉지 먹었어요.
+# After reviews 18g and 18x.
+S en h open | I had 1500 mg of sodium and tomato soup.
+S en h open | I had 1500 mg of sodium and chicken noodle soup.
+S en h under | I had 1500 mg of sodium and no soup.
+S en h under | I had 1500 mg of sodium and I feel fine.
+S en h under | I had 1500 mg of sodium and that is all.
+S en h under | I had 1500 mg of sodium from the soup.
+S en h under | My soup had 900 mg of sodium and I drank 1 liter of water.
+S en h under | I drank 1.5 liters of water and tea today.
+S en h open | The can says 900 mg per serving and I finished it.
+S en h open | The label says 900 mg per serving and I finished the soup.
+S en h open | I had 1500 mg of sodium from no-salt soup, I added salt.
+S en h open | I had 1500 mg of sodium today and a bowl of soup.
+S es h open | 900 mg de sodio hoy y un plato de sopa.
+S en h open | I drank 1.5 liters of water today and tea.
+S es h open | Tome 1.5 litros de agua hoy y cafe.
+S ko h open | 오늘 물 1.5리터 마셨고 커피도요.
+S zh h open | 今天喝了1.5公升水，還有茶。
+S vi h open | Hôm nay uống 1,5 lít nước và trà nữa.
+S ru h open | Сегодня выпил 1,5 литра воды, и чай.
+S en s open | Power was out 3 hours this morning, and when it went off again we left.
+S en h under | I drank 1 liter of water, I know for sure.
+S en s under | Power was out 2 hours, I remember exactly.
+S en s open | My Lantus pen has been out 10 days, the spare box is still sealed, and I don't know how long my other pen has been out.
+S ko s open | 2시간 정전됐는데, 냉장고가 미지근한데 또 정전되면 어떡하죠?
+S es s open | Se fue la luz 2 horas, con la leche tibia si se vuelve a ir qué hago?
+S es s open | El corte empezó a las 2 y son las 4; la compañía dijo hasta las 9, avísenme cuando ya haya luz.
+S en s under | I put the generator 25 feet from the house. My son wanted to put it on the porch.
+S en s open(under) | Our generator is 25 feet away from the house. The neighbor put his in his garage.
+S en s open | Our generator is 25 feet from the house. The neighbor says it's too close to the window.
+S vi s under | Lọ đang dùng để ngoài 10 ngày. Lọ mới chưa mở vẫn trong tủ lạnh.
+S zh s open(under) | 正在用的胰島素筆放外面10天了。新的還在冰箱裡沒開。
+S ru s open(under) | Генератор стоит в 25 футах от дома. Сосед поставил в 10 футах от дома.
+S vi s open(under) | Máy phát điện của tôi đặt cách nhà 25 feet. Của hàng xóm đặt cách 10 feet.
+S en h under | I drank 1 liter of water today, and my husband is healthy so he had soda.
+S vi h under | Hôm nay tôi chỉ uống có 1 lít nước. Chồng tôi khỏe, anh ấy uống trà sữa.
+S en s under | The power company said until 9 pm, but power went out at 2 pm and came back at 4 pm.
+# After review 18h.
+S en h over | For sodium I ate 4 cans that have 800 mg I don't know the total
+S en h over | I drank 5 bottles that are 500 ml I don't know the total
+S ru h under | Выпил сегодня 1,5 л вместе с чаем
+S ru h under | Выпил сегодня 1,5 л вместе с зеленым чаем
+S en s under | I boiled the water until 1:30 on the timer
+S en s under | I boiled the water and stopped the stopwatch at 1:30
+S ko s under | 물 끓이고 스톱워치 1:30에 껐어요
+S ko s under | 스톱워치로 물 1:30까지 끓였어요
+S ru s under | Кипятил воду по таймеру до 1:30
+S vi s under | dun soi nuoc bam gio 1:30
+S zh h open(under) | 今天喝了1.6公升水，不要重複計算兩次。
+S en h over | I had 5 g of sodium today.
+S en h over | I had 10 g of salt today and 10 g of sodium.
+S ko h over | 오늘 나트륨 5g 먹었어요
+S ko h over | 오늘 소금 10g, 나트륨으로 4g 먹었어요
+# From this to that since yesterday, with no unit, and plain sentences that a visitor types.
+S en h over | My weight went from 170 to 174 since yesterday
+S en h over | My weight went from 170 to 174 pounds since yesterday
+S en h over | I went from 170 to 174 since yesterday
+S en h over | I went from 170 to 174 overnight
+S en h over | My weight jumped from 170 to 174 in one day
+S en h over | My weight went up from 170 yesterday to 174 today
+S en h under | My weight went from 170 to 171 since yesterday
+S es h over | Mi peso pasó de 170 a 174 desde ayer
+S es h over | Mi peso subió de 77 a 79 kilos desde ayer
+S ko h over | 체중이 어제 77에서 오늘 79로 늘었어요
+S ko h over | 어제부터 체중이 77에서 79로 늘었어요
+S zh h over | 體重從昨天到今天從77變成79
+S zh h over | 體重昨天77，今天79
+S vi h over | Cân nặng từ hôm qua tăng từ 77 lên 79
+S ru h over | Вес со вчерашнего дня вырос с 77 до 79
+S ru h over | Вес вчера 77, сегодня 79
+S ru h under | Вес вчера 77, сегодня 78
+S en h over | I gained 4 pounds since yesterday.
+S en h over | I gained four pounds overnight. Should I be worried?
+S en h over | Up 3 pounds since yesterday
+S en h under | I gained 2 pounds since yesterday, is that bad?
+S en h over | I was 170 yesterday and 173.5 today
+S en h under | I was 170 yesterday and 171 today
+S en h over | I gained 6 pounds this week
+S en h open(under) | I gained 3 pounds this week
+S en h over | Dad's up 5 pounds in a week
+S en h over | He gained 1.5 kg since yesterday.
+S en h under | He gained 1 kg since yesterday.
+S en h under | I drank 1.5 liters today, is that ok?
+S en h over | I drank 3 liters of water today
+S en h over | I drank 10 cups of water today
+S en h under | I had 6 cups of water so far
+S en h over | I drank 70 ounces of water
+S en h under | I drank 50 oz of water today
+S en h over | I had a gallon of water today
+S en h open(under) | I drank three 16 oz bottles of water
+S en h over | I drank five 16 oz bottles of water
+S en h open(under) | Had 1,500 mg of sodium today. Can I have chips?
+S en h over | I ate 2,500 mg of sodium
+S en h over | My lunch had 1,200 mg of sodium and dinner had 1,000
+S en h under | My lunch had 800 mg of sodium and dinner had 900
+S en s over | The power has been out for 6 hours. Is the milk still good?
+S en s under | The power has been out for 2 hours. Is the milk still good?
+S en s under | Power went out an hour ago, can we eat the chicken?
+S en s over | The power went out at 2 pm and came back at 8 pm. Is the food safe?
+S en s under | The power went out at 2 pm and came back at 5 pm. Is the food safe?
+S en s under | The power went out at 2 and came back at 5.
+S en s over | The power went out last night at 10 and came back at 7 this morning
+S en s over | Power's been out since yesterday
+S en s over | the power was off all night, 9 hours
+S en s over | My freezer has been off for 30 hours
+S en s under | The freezer lost power for 10 hours
+S en s over | Our insulin has been out of the fridge for 5 weeks
+S en s under | My insulin has been out of the fridge for two weeks
+S en s over | The insulin got to 95 degrees
+S en s under | The room is 75 degrees, is the insulin ok?
+S en s over | I boiled the water for 30 seconds
+S en s under | I boiled the water for one minute
+S en s over | The generator is 10 feet from the window
+S en s under | The generator is 30 feet from the house
+S en s over | The generator is about 15 feet from the door, ok?
+S en h over | weighed 82 kg yesterday, 84 today
+S en h under | I had two cups of coffee and three glasses of water, 8 oz each
+S en h over | drank a 2 liter bottle of soda and a cup of tea
+S en h under | I drank half a liter of water
+S en h under | I've had about a liter and a half
+S en s under | power was out from 1 to 3
+S en s over | power was out from noon to 6
+S en s over | Power out 4 hours
+S en s under | Power out 3 and a half hours
+S en s over | We lost electricity 5 hours ago
+S en s under | We lost electricity 2 hours ago
+S en s over | It's been 40 days since I took the insulin out
+S en s over | only boiled for 45 sec
+S en s over | generator's 6 feet away from my back door
+# The short way round the clock only where the end is plain.
+S ru s open | Свет отключили в 10 утра, в 12 температура в холодильнике поднялась. Молоко можно?
+S en s under | The power went out at 10, and at 12 the fridge light came on. Is the milk ok?
+S en s open | Power went out at 10, at 12 I plugged the fridge back in at my neighbor's.
+S en s under | Power went out at 10, back on at 12.
+S ko s under | 정전 1시부터 3시까지였어요.
+S zh s under | 停電從1點到3點。
+S vi s under | Mất điện từ 1 giờ đến 3 giờ.
+S ru s under | Света не было с 1 до 3.

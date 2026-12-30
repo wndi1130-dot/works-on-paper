@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Props on the door</title>
+<style>
+  html, body { margin: 0; }
+  body { position: relative; height: 900px; overflow: hidden; background: #E8EDEB; color: #14191B; font: 17px/1.45 "Atkinson Hyperlegible Next", system-ui, sans-serif; }
+  body.long { height: 1800px; }
+  .bg { position: absolute; left: 0; width: 1440px; height: 900px; }
+  .thing { position: absolute; transform-origin: 0 0; }
+  .thing img { position: absolute; display: block; }
+  .sheet { position: absolute; background: #fff; }
+  .roll { position: absolute; background-repeat: repeat-y; }
+  .words { position: absolute; left: 44px; top: 424px; width: 380px; }
+  .words p { margin: 0 0 10px; }
+  .words p:first-child { font-size: 21px; line-height: 1.35; }
+  .dim { color: #F3F1EA; background: #20282B; }
+  .dim .sheet { background: #F3F1EA; }
+</style>
+<body>
+<script type="module">
+  const base = "/site/ui/props/";
+  const data = await (await fetch(base + "props.json")).json();
+  const query = new URLSearchParams(location.search);
+  const dim = query.has("dim"), P = data.props;
+  document.body.classList.toggle("dim", dim);
+  document.body.classList.toggle("long", query.has("long"));
+
+  const waits = [];
+  function img(parent, name, x, y, w, h) {
+    const e = new Image();
+    e.src = base + P[name].file;
+    waits.push(e.decode());
+    Object.assign(e.style, { left: x + "px", top: y + "px", width: w + "px", height: h + "px" });
+    if (dim && !name.startsWith("door")) e.style.filter = data.dim.filter;
+    parent.append(e);
+    return e;
+  }
+  function group(x, y, scale = 1) {
+    const g = document.createElement("div");
+    g.className = "thing";
+    Object.assign(g.style, { left: x + "px", top: y + "px", transform: `scale(${scale})` });
+    document.body.append(g);
+    return g;
+  }
+  /** Put a prop so that the thing itself, not its shadow, has its top left corner at x, y (CSS px). */
+  function put(name, x, y, parent = document.body) {
+    if (!P[name]) return;
+    const p = P[name];
+    const e = img(parent, name, x - p.object[0] * 100, y - p.object[1] * 100, p.in[0] * 100, p.in[1] * 100);
+    e.style.position = "absolute";
+    return e;
+  }
+  function sheet(x, y, scale, magnets) {
+    const g = group(x, y, scale);
+    put("paper-shadow", 0, 0, g);
+    const s = document.createElement("div");
+    s.className = "sheet";
+    Object.assign(s.style, { left: 0, top: 0, width: "850px", height: "1100px" });
+    g.append(s);
+    for (const [name, mx, my] of magnets) put(name, x + mx, y + my);
+  }
+
+  for (const [name, y] of [["door", 0], ["door-lower", 900]]) {
+    const e = img(document.body, name + (dim ? "-dim" : ""), 0, y, 1440, 900);
+    e.className = "bg";
+  }
+  const letters = group(34, 26, 0.84);
+  for (const [name, [x, y]] of Object.entries(data.sign)) img(letters, name, x * 100, y * 100, P[name].in[0] * 100, P[name].in[1] * 100);
+
+  sheet(1178, 640, 0.52, [["magnet-pizza", 58, -46]]);
+  sheet(474, 44, 0.78, [["magnet-red", 26, -22], ["magnet-black", 548, -20]]);
+
+  // The receipt: three pictures, any length.
+  const rx = 1160, ry = 34, long = 150;
+  const top = P["receipt-top"], mid = P["receipt-middle"], end = P["receipt-bottom"];
+  const left = rx - mid.object[0] * 100;
+  img(document.body, "receipt-top", left, ry - top.object[1] * 100, top.in[0] * 100, top.in[1] * 100).style.position = "absolute";
+  const startY = ry - top.object[1] * 100 + top.in[1] * 100;
+  const roll = document.createElement("div");
+  roll.className = "roll";
+  Object.assign(roll.style, { left: left + "px", top: startY + "px", width: mid.in[0] * 100 + "px", height: long + "px",
+    backgroundImage: `url(${base + mid.file})`, backgroundSize: `${mid.in[0] * 100}px ${mid.in[1] * 100}px`, filter: dim ? data.dim.filter : "" });
+  document.body.append(roll);
+  img(document.body, "receipt-bottom", left, startY + long, end.in[0] * 100, end.in[1] * 100).style.position = "absolute";
+  put("magnet-steel", rx + 86, 14);
+
+  put("sticky", 96, 610);
+
+  // The phone: the live screen lies under the hole, the mirrored light over it.
+  const ph = P.phone, px = 872, py = 214;
+  const sx = px + (ph.screen[0] - ph.object[0]) * 100, sy = py + (ph.screen[1] - ph.object[1]) * 100;
+  const live = document.createElement("div");
+  live.className = "sheet";
+  Object.assign(live.style, { left: sx + "px", top: sy + "px", width: ph.screen[2] * 100 + "px", height: ph.screen[3] * 100 + "px", borderRadius: ph.screenRadius * 100 + "px", background: "#f7f8f7" });
+  put("phone", px, py);
+  document.body.append(live);
+  put("phone", px, py);
+  img(document.body, "phone-glass", sx, sy, ph.screen[2] * 100, ph.screen[3] * 100).style.position = "absolute";
+
+  const words = document.createElement("div");
+  words.className = "words";
+  words.innerHTML = "<p>This sheet of paper is an AI agent. Its helpers, its facts and its limits are printed in the square.</p><p>Drag the phone over it.</p>";
+  document.body.append(words);
+  await Promise.all(waits);
+  document.documentElement.dataset.ready = "1";
+</script>

@@ -1,0 +1,38 @@
+Works on Paper
+Copyright 2026 the Works on Paper authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains work by others, unchanged unless it says so:
+
+site/runtime/, ward/runtime/
+  The browser runtime of the Open Agentic Web Challenge, a copy of nsdeploy with edits by its authors.
+  https://github.com/cognizant-ai-labs/agentic-web  Apache License 2.0. Not changed by us.
+
+samples/little_oven_pizza.network.json and its dated copy
+  The challenge's own example site, Little Oven Pizza. Apache License 2.0. Not changed by us.
+
+site/ink/primer.js
+  Contains text from the challenge's example networks (Apache License 2.0). See tools/primer/NOTICE.md.
+
+site/ink/vendor/qrcode.js
+  Made from QR Code generator by Project Nayuki. MIT License.
+
+site/ink/vendor/ed25519.js
+  noble-ed25519 by Paul Miller. MIT License.
+
+site/scan/vendor/
+  zxing-wasm by Ze-Zheng Wu (MIT License), built from zxing-cpp (Apache License 2.0).
+
+site/fonts/, ward/fonts/
+  Atkinson Hyperlegible Next and Mono, by the Braille Institute and the project's authors, SIL Open Font License 1.1.
+  Changed: the slash was taken out of the zero, and the files were cut to the characters we use.
+  Noto Sans, Noto Sans KR and Noto Sans TC, SIL Open Font License 1.1. Changed: cut to the characters we use.
+
+site/ui/props/
+  Our own renders. The plastic letters are modelled from Fredoka, SIL Open Font License 1.1.
+
+site/sheet/board-phrases.js
+  Pill directions in five languages, quoted from the California State Board of Pharmacy,
+  "Translations of Pill Directions as Specified in 16 CCR 1707.5".
+  https://www.pharmacy.ca.gov/publications/translations.shtml

@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "ward_desk",
+      "front_man": "ward_desk",
+      "aliases": [
+        "ward_desk"
+      ],
+      "url": "ward_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

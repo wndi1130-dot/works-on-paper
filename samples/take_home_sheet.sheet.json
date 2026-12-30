@@ -1,0 +1,175 @@
+{
+  "kind": "take-home",
+  "title": "Going home",
+  "id": "5W-0108-07",
+  "from": "Marrow Point General",
+  "unit": "Ward 5 West",
+  "printed": "2027-01-08",
+  "until": "2027-04-08",
+  "partner": "https://marrow-point-general.vercel.app/ward_desk",
+  "lines": [
+    {
+      "n": 1,
+      "type": "med",
+      "group": "medicines",
+      "name": "Furosemide",
+      "strength": "40 mg",
+      "purpose": "extra-water",
+      "doses": {
+        "morning": 2
+      },
+      "text": "Furosemide 40 mg, for extra water: take 2 pills in the morning."
+    },
+    {
+      "n": 2,
+      "type": "med",
+      "group": "medicines",
+      "name": "Metoprolol",
+      "strength": "50 mg",
+      "purpose": "heart",
+      "doses": {
+        "morning": 1,
+        "bedtime": 1
+      },
+      "text": "Metoprolol 50 mg, for the heart: take 1 pill in the morning and 1 pill at bedtime."
+    },
+    {
+      "n": 3,
+      "type": "med",
+      "group": "medicines",
+      "name": "Lisinopril",
+      "strength": "10 mg",
+      "purpose": "blood-pressure",
+      "doses": {
+        "morning": 1
+      },
+      "text": "Lisinopril 10 mg, for blood pressure: take 1 pill in the morning."
+    },
+    {
+      "n": 4,
+      "type": "med",
+      "group": "medicines",
+      "name": "Atorvastatin",
+      "strength": "40 mg",
+      "purpose": "cholesterol",
+      "doses": {
+        "bedtime": 1
+      },
+      "text": "Atorvastatin 40 mg, for cholesterol: take 1 pill at bedtime."
+    },
+    {
+      "n": 5,
+      "type": "stop",
+      "group": "medicines",
+      "items": [
+        {
+          "name": "ibuprofen",
+          "brands": []
+        },
+        {
+          "name": "naproxen",
+          "brands": []
+        }
+      ],
+      "text": "Do not take ibuprofen or naproxen."
+    },
+    {
+      "n": 6,
+      "type": "do",
+      "group": "every-day",
+      "id": "weigh-morning",
+      "values": [],
+      "text": "Weigh yourself every morning."
+    },
+    {
+      "n": 7,
+      "type": "cap",
+      "group": "every-day",
+      "what": "sodium",
+      "amount": 2000,
+      "unit": "mg",
+      "per": "day",
+      "text": "Sodium: no more than 2,000 mg a day."
+    },
+    {
+      "n": 8,
+      "type": "cap",
+      "group": "every-day",
+      "what": "drinks",
+      "amount": 2,
+      "unit": "L",
+      "per": "day",
+      "text": "Drinks: no more than 2 liters a day."
+    },
+    {
+      "n": 9,
+      "type": "limit",
+      "group": "call-if",
+      "what": "weight",
+      "dir": "up",
+      "amount": 3,
+      "unit": "lb",
+      "span": {
+        "n": 1,
+        "unit": "day"
+      },
+      "then": {
+        "do": "call",
+        "who": "Ward 5 West"
+      },
+      "text": "Weight up 3 lb or more in 1 day: call Ward 5 West."
+    },
+    {
+      "n": 10,
+      "type": "limit",
+      "group": "call-if",
+      "what": "weight",
+      "dir": "up",
+      "amount": 5,
+      "unit": "lb",
+      "span": {
+        "n": 1,
+        "unit": "week"
+      },
+      "then": {
+        "do": "call",
+        "who": "Ward 5 West"
+      },
+      "text": "Weight up 5 lb or more in 1 week: call Ward 5 West."
+    },
+    {
+      "n": 11,
+      "type": "urgent",
+      "group": "emergency",
+      "signs": [
+        "chest-pain",
+        "trouble-breathing",
+        "fainting"
+      ],
+      "then": {
+        "do": "call",
+        "who": "911"
+      },
+      "text": "Chest pain, trouble breathing or fainting: call 911."
+    },
+    {
+      "n": 12,
+      "type": "visit",
+      "group": "next",
+      "what": "Heart clinic",
+      "at": "2027-01-15T10:30",
+      "place": "Room 210",
+      "text": "Heart clinic: Friday, January 15, 2027, 10:30 am, Room 210."
+    },
+    {
+      "n": 13,
+      "type": "call",
+      "group": "questions",
+      "topic": "questions",
+      "hours": "any",
+      "who": "Ward 5 West",
+      "tel": "555-0142",
+      "text": "Questions, day or night: Ward 5 West, 555-0142."
+    }
+  ]
+}

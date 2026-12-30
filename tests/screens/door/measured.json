@@ -1,0 +1,76 @@
+{
+  "drag": {
+    "measured": "2026-12-23T13:13:24.618Z",
+    "seconds": 4.08,
+    "frames": 243,
+    "drawn": 175,
+    "dropped": 0,
+    "perSecond": 60,
+    "places": 176,
+    "gap": {
+      "median": 16.7,
+      "p95": 16.7,
+      "longest": 16.8
+    },
+    "mainThread": {
+      "perFrame": 3.5,
+      "longestTask": 6.7,
+      "tasksOver8ms": 0,
+      "tasksOver16ms": 0,
+      "layouts": 0,
+      "styleUpdates": 175
+    },
+    "computerBusy": "82 %"
+  },
+  "load": {
+    "measured": "2026-12-23T13:32:20.734Z",
+    "firstPaint": 540,
+    "largestPaint": 540,
+    "usable": 850,
+    "squareRead": 4912,
+    "longestTaskWhileReading": 117,
+    "layoutShift": 0.0015,
+    "files": 145,
+    "kilobytes": 2686,
+    "usableEachTime": [
+      850,
+      396,
+      4701
+    ],
+    "computerBusy": "82 %"
+  },
+  "slow": {
+    "measured": "2026-12-23T13:33:27.015Z",
+    "firstPaint": 616,
+    "largestPaint": 616,
+    "usable": 790,
+    "squareRead": 3893,
+    "longestTaskWhileReading": 649,
+    "layoutShift": 0.0022,
+    "files": 145,
+    "kilobytes": 2686,
+    "usableEachTime": [
+      744,
+      790,
+      891
+    ],
+    "computerBusy": "82 %"
+  },
+  "far": {
+    "measured": "2026-12-23T13:34:18.069Z",
+    "firstPaint": 696,
+    "largestPaint": 2508,
+    "usable": 1805,
+    "squareRead": 5780,
+    "longestTaskWhileReading": 558,
+    "layoutShift": 0.0022,
+    "files": 145,
+    "kilobytes": 2686,
+    "usableEachTime": [
+      3818,
+      1402,
+      1805
+    ],
+    "computerBusy": "79 %"
+  }
+}

@@ -1,0 +1,362 @@
+/* The upper door. One coordinate space: --in is one printed inch, and everything that lies on the door is as large as it would be beside the paper. */
+.door {
+  --in: clamp(52px, min(calc((100svh - 28px) / 10.72), calc(47.8vw / 8.5)), 116px);
+  --sign: var(--in); /* the inch of the letters: on small screens they are printed larger than the paper */
+  --dim: none;
+  --fold: 2.82; /* NAME_FOLD of site/paper/geometry.js; door.test.mjs compares them */
+  --paper-x: 3.1vw;
+  --paper-y: 26px;
+  --gap: calc(3.4vw + 4px);
+  --card-zoom: 1.62; --card-x: 1.4; --card-y: 1.1; /* a card in front is held closer; its place in inches from the corner of the sheet */
+  --right-x: calc(var(--paper-x) + 8.5 * var(--in) + var(--gap));
+  --note-size: clamp(150px, calc(2.2 * var(--in)), 224px);
+  --slab: clamp(298px, calc(3.7 * var(--in)), 372px);
+  position: relative;
+  height: 100svh;
+  min-height: 600px;
+  overflow: clip; container: door / size;
+  background: var(--enamel) url("../ui/props/door.webp") 0 0 / 100% 100%;
+}
+html { scrollbar-gutter: auto; } /* this page always scrolls */
+.skip { position: absolute; left: 1rem; top: -6rem; z-index: 90; padding: .6rem 1rem; background: var(--paper); color: var(--ink); }
+.skip:focus { top: 1rem; }
+
+/* ---- The words on the enamel ---- */
+.beside { position: absolute; left: var(--right-x); top: calc(.32 * var(--in)); width: clamp(330px, calc(var(--note-size) * 2 + 14px), 480px); }
+.beside > * { position: relative; z-index: 4; }
+.letters { display: grid; grid-template-columns: auto auto; justify-content: start; gap: calc(.16 * var(--sign)) calc(.44 * var(--sign)); }
+.word { position: relative; width: calc(var(--wide) * var(--sign)); height: calc(1.02 * var(--sign)); }
+.word:first-child { grid-column: 1 / -1; }
+.letter { position: absolute; max-width: none; left: calc(var(--l) * var(--sign)); top: calc(var(--t) * var(--sign)); width: calc(var(--w) * var(--sign)); height: calc(var(--h) * var(--sign)); user-select: none; }
+
+.what { margin-top: calc(.36 * var(--in)); font-size: clamp(1.3125rem, calc(.32 * var(--in)), 2rem); font-weight: 700; line-height: 1.22; text-wrap: balance; }
+.how { margin-top: .5rem; color: var(--fg-2); min-height: 1.45em; }
+.how button { min-height: 0; padding: 0; }
+
+/* ---- Sticky notes ---- */
+.notes { display: grid; grid-template-columns: repeat(2, var(--note-size)); gap: 12px 14px; margin-top: calc(.26 * var(--in)); }
+.note {
+  --turn: 0deg; --s: calc(var(--note-size) / 2.6);
+  position: relative; width: var(--note-size); height: var(--note-size); padding: calc(var(--note-size) * .13) calc(var(--note-size) * .1);
+  border: 0; background: none; color: #1C2433; text-align: left; line-height: 1.24; display: flex; align-items: flex-start;
+  font-size: clamp(1.0625rem, calc(.25 * var(--in)), 1.5rem); font-weight: 500;
+  rotate: var(--turn); cursor: grab; touch-action: none;
+}
+.note::before { content: ""; position: absolute; z-index: -1; left: calc(var(--sticky-l) * var(--s)); top: calc(var(--sticky-t) * var(--s)); width: calc(var(--sticky-w) * var(--s)); height: calc(var(--sticky-h) * var(--s)); background: url("../ui/props/sticky.webp") 0 0 / 100% 100%; pointer-events: none; }
+.note { isolation: isolate; }
+.note > span { display: block; text-wrap: balance; }
+.note:nth-child(1) { --turn: -1.6deg; }
+.note:nth-child(2) { --turn: 1.1deg; }
+.note:nth-child(3) { --turn: .8deg; }
+.note:nth-child(4) { --turn: -.7deg; }
+.note.write { display: grid; grid-template-rows: auto 1fr auto; gap: .3rem; padding-block: calc(var(--note-size) * .08); cursor: default; touch-action: auto; }
+.note.write label { font-size: .9375rem; line-height: 1.2; }
+.note.write textarea {
+  width: 100%; min-height: 0; padding: 0; border: 0; resize: none; background: transparent; color: var(--pen); font-weight: 500; line-height: 1.5; caret-color: var(--pen);
+  background-image: linear-gradient(transparent calc(100% - 1px), rgb(28 36 51 / .38) 0); background-size: 100% 1.5em;
+}
+.note.write textarea:focus-visible { outline: none; }
+.note.write:focus-within { outline: 3px solid var(--pen); outline-offset: 2px; }
+.send { justify-self: end; min-height: 2.1rem; padding: .2rem .9rem; border: 2px solid #1C2433; border-radius: 4px; background: #1C2433; color: #fff; font-size: 1rem; font-weight: 700; cursor: pointer; }
+.notes:has(.loose) { z-index: 14; } /* a note that was moved may lie on the paper */
+.note.loose { z-index: 1; }
+.note.held { cursor: grabbing; }
+.note:active:not(.write, .held) { translate: 0 1px; }
+#open-settings { margin-top: .35rem; min-height: 2.4rem; font-size: 1rem; }
+
+/* ---- Papers ---- */
+.thing {
+  position: absolute; left: 0; top: 0; width: calc(var(--w) * var(--in)); height: calc(var(--tall) * var(--in));
+  transform: translate(var(--tx), var(--ty)) rotate(var(--turn, 0deg)) scale(var(--zoom, 1)); transform-origin: 0 0;
+  transition: transform var(--slow) cubic-bezier(.3, .1, .2, 1);
+  background: var(--paper); box-shadow: var(--shadow-sheet);
+}
+.sheet.thing { --w: 8.5; --tall: 11; box-shadow: none; }
+/* A sheet hangs from its top corners, so its foot stands off the door and throws the longer shadow. */
+.sheet.thing::before { content: ""; position: absolute; z-index: -1; left: calc(var(--paper-shadow-l) * var(--in)); top: calc(var(--paper-shadow-t) * var(--in)); width: calc(var(--paper-shadow-w) * var(--in)); height: calc(var(--paper-shadow-h) * var(--in)); background: url("../ui/props/paper-shadow.webp") 0 0 / 100% 100%; filter: blur(calc(.03 * var(--in))); pointer-events: none; }
+.sheet.thing.folded::before { display: none; }
+.card.thing { --w: 3.5; --tall: 5; border-radius: calc(.08 * var(--in)); }
+.thing[data-place="front"] { --tx: var(--paper-x); --ty: var(--paper-y); z-index: 5; }
+.card[data-place="front"] { --zoom: var(--card-zoom); --tx: calc(var(--paper-x) + var(--card-x) * var(--in)); --ty: calc(var(--paper-y) + var(--card-y) * var(--in)); }
+.thing[data-place="side"] { z-index: 3; }
+.thing[data-paper="storm_sheet"][data-place="side"] { --tx: calc(100cqw - 3.05 * var(--in)); --ty: calc(100cqh - 2.5 * var(--in)); --turn: 2.2deg; }
+.thing[data-paper="take_home_sheet"][data-place="side"] { --tx: calc(100cqw - 3.15 * var(--in)); --ty: calc(100cqh - 1.95 * var(--in)); --turn: -1.4deg; }
+.thing[data-paper="little_oven_pizza"][data-place="side"] { --tx: calc(100cqw - 6.35 * var(--in)); --ty: calc(100cqh - 1.42 * var(--in)); --turn: -3deg; z-index: 4; }
+/* With the card in front, both sheets are at the side: the hospital's takes the card's old place, and the magnets that held it move over. */
+.door[data-front="little_oven_pizza"] .thing[data-paper="take_home_sheet"] { --tx: calc(100cqw - 6.6 * var(--in)); --ty: calc(100cqh - 1.36 * var(--in)); --turn: -1.8deg; z-index: 2; }
+.door[data-front="little_oven_pizza"] .magnet:is(.red, .black) { translate: calc(-2.2 * var(--in)) 0; }
+.print { position: absolute; inset: 0; width: 100%; height: 100%; user-select: none; -webkit-user-drag: none; border-radius: inherit; }
+/* The same sheet as real text: for screen readers, for search in the page, and for the places of the lines. The picture lies on it. */
+.as-text { position: absolute; inset: 0; overflow: hidden; }
+.thing[data-place="side"] .as-text { visibility: hidden; }
+/* The marks multiply like ink. So does the colour of the paper: white by day, warmer in the dim kitchen. */
+.marks { position: absolute; inset: 0; mix-blend-mode: multiply; pointer-events: none; background: var(--paper); border-radius: inherit; }
+.marks svg { position: absolute; left: calc(var(--x) * var(--in)); top: calc(var(--y) * var(--in)); width: calc(var(--w) * var(--in)); height: calc(var(--h) * var(--in)); overflow: visible; fill: var(--marker);
+  clip-path: inset(0 100% 0 0); transition: clip-path calc(var(--slow) * var(--share)) linear calc(var(--slow) * var(--after)); }
+.marks.on svg { clip-path: inset(0 -1% 0 0); }
+.thing .urgent-mark { mix-blend-mode: normal; }
+
+.bring { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: inherit; background: none; color: transparent; cursor: pointer; }
+.thing[data-place="front"] .bring { display: none; }
+.thing[data-place="side"] .corner { display: none; }
+.bring:focus-visible { outline-offset: -8px; }
+.corner { position: absolute; right: 0; top: 0; width: calc(var(--fold) * var(--in)); height: calc(var(--fold) * var(--in)); border: 0; background: none; color: transparent; clip-path: polygon(0 0, 100% 0, 100% 100%); cursor: pointer; }
+/* An outline would be cut off with the rest of the square, so the ring is drawn along the three sides of the corner. */
+.corner:focus-visible {
+  outline: none;
+  background: linear-gradient(var(--pen) 0 0) top / 100% 3px no-repeat, linear-gradient(var(--pen) 0 0) right / 3px 100% no-repeat,
+    linear-gradient(to top right, #0000 50%, var(--pen) 0 calc(50% + 3px), #0000 0), rgb(31 70 200 / .14);
+}
+/* Folded back: the corner is behind the page, and the door shows where it was. */
+.thing.folded { background: none; box-shadow: none; filter: drop-shadow(1px 2px 2px var(--shade)); }
+.thing.folded :is(.print, .as-text, .marks) { clip-path: polygon(0 0, calc(100% - var(--fold) * var(--in)) 0, 100% calc(var(--fold) * var(--in)), 100% 100%, 0 100%); }
+.thing.folded .corner { clip-path: polygon(0 0, 14% 0, 100% 86%, 100% 100%); }
+
+#origin { position: absolute; left: var(--paper-x); top: var(--paper-y); }
+.rise { display: none; }
+/* A magnet is .9 in across; its picture is larger by the shadow. */
+.magnet { --l: var(--magnet-red-l); --t: var(--magnet-red-t); --w: var(--magnet-red-w); --h: var(--magnet-red-h); position: absolute; width: calc(.7 * var(--in)); height: calc(.7 * var(--in)); z-index: 6; pointer-events: none; transition: translate var(--slow) var(--out); }
+.magnet::before { --m: calc(.7 / .9 * var(--in)); content: ""; position: absolute; left: calc(var(--l) * var(--m)); top: calc(var(--t) * var(--m)); width: calc(var(--w) * var(--m)); height: calc(var(--h) * var(--m)); background: url("../ui/props/magnet-red.webp") 0 0 / 100% 100%; }
+.magnet.red { left: calc(var(--paper-x) + 2.65 * var(--in)); top: calc(var(--paper-y) - .16 * var(--in)); }
+.magnet.black { --l: var(--magnet-black-l); --t: var(--magnet-black-t); --w: var(--magnet-black-w); --h: var(--magnet-black-h); left: calc(var(--paper-x) + 5.25 * var(--in)); top: calc(var(--paper-y) - .16 * var(--in)); }
+.magnet.black::before { background-image: url("../ui/props/magnet-black.webp"); }
+.magnet.pizza { --l: var(--magnet-pizza-l); --t: var(--magnet-pizza-t); --w: var(--magnet-pizza-w); --h: var(--magnet-pizza-h); left: calc(2.82 * var(--in)); top: calc(-.84 * var(--in)); rotate: 9deg; }
+.thing[data-place="front"] .magnet.pizza { top: calc(-.95 * var(--in)); left: calc(2.95 * var(--in)); }
+.magnet.pizza::before { background-image: url("../ui/props/magnet-pizza.webp"); }
+
+/* ---- The phone ---- */
+/* The phone is 2.95 x 6 of its own inches; --p is one of them. */
+.phone {
+  --p: calc(var(--slab) / 2.95);
+  position: absolute; left: 0; top: 0; z-index: 20; width: var(--slab); height: calc(6 * var(--p));
+  transform: translate3d(calc(var(--paper-x) + 6.4 * var(--in)), 94cqh, 0);
+  will-change: transform; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.phone.held { cursor: grabbing; }
+.body { position: absolute; left: calc(var(--phone-l) * var(--p)); top: calc(var(--phone-t) * var(--p)); width: calc(var(--phone-w) * var(--p)); height: calc(var(--phone-h) * var(--p)); max-width: none; pointer-events: none; }
+.pane { position: absolute; left: calc(var(--glass-l) * var(--p)); top: calc(var(--glass-t) * var(--p)); width: calc(var(--glass-w) * var(--p)); height: calc(var(--glass-h) * var(--p)); border-radius: calc(var(--glass-r) * var(--p)); overflow: hidden; }
+.shine { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 4; pointer-events: none; opacity: .55; }
+.grip { position: absolute; z-index: 3; inset: 0 0 auto; height: 26px; border: 0; border-radius: 36px; background: none; cursor: inherit; }
+.grip:focus-visible { outline: none; }
+.phone:has(.grip:focus-visible) .pane { outline: var(--focus); outline-offset: 14px; }
+
+/* The glass: clear until there is something to show */
+.lens-host { position: absolute; inset: 0 0 auto; will-change: transform; opacity: 0; transition: opacity var(--quick) linear; visibility: hidden; }
+.phone[data-shows~="lens"] .lens-host { opacity: 1; visibility: visible; }
+.lens { position: absolute; inset: 0 0 auto; height: calc(11 * var(--in)); background: var(--paper); color: var(--ink); line-height: 1.2; }
+.lens > *, .lens li { position: absolute; left: 0; right: 0; top: calc(var(--y) * var(--in)); height: calc(var(--h) * var(--in)); }
+.lens li { top: calc(var(--y) * var(--in) + var(--push, 0px)); height: max(calc(var(--h) * var(--in)), var(--tall, 0px)); }
+.lens-lines { position: static !important; }
+.lens-from, .lens-title { white-space: nowrap; }
+.lens[data-side="left"] [data-side="right"], .lens[data-side="right"] [data-side="left"] { visibility: hidden; }
+.lens-from, .lens-dates { padding-inline: 14px 0; letter-spacing: -.025em; color: var(--ink-2); display: flex; align-items: safe center; }
+.lens-title { padding-left: 14px; margin-right: 8px; font-weight: 700; letter-spacing: -.015em; display: flex; align-items: safe center; }
+.lens-group { border-top: calc(.03 * var(--in)) solid var(--ink); padding: .22em 14px 0; font-weight: 700; font-size: calc(14px * var(--k, 1)); }
+.lens li + li.med { border-top: 1px solid var(--ink); }
+.lens-row { display: grid; grid-template-columns: calc(25px * var(--k, 1)) minmax(0, 1fr); align-items: center; width: 100%; height: 100%; padding: 0 8px 0 13px; border: 0; background: none; color: inherit; text-align: left; font-weight: 400; cursor: inherit; touch-action: none; }
+.lens-row .n { align-self: start; font-weight: 700; font-size: calc(17px * var(--k, 1)); line-height: 1.15; padding-top: .12em; }
+.lens-row:focus-visible { outline: 3px solid var(--pen); outline-offset: -3px; }
+.lens .said { max-height: none; word-break: keep-all; overflow-wrap: anywhere; line-height: 1.17; text-wrap: pretty; }
+.lens .stop .said { font-weight: 700; }
+.lens .urgent { background: var(--ink); color: var(--paper); }
+.lens .urgent .said { font-weight: 700; line-height: 1.08; }
+.lens .urgent .n { align-self: center; padding: 0; }
+.lens .said { background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 50% / 0 100%; }
+.lens .marked .said { background-size: 100% 100%; transition: background-size var(--slow) linear; }
+.lens .urgent.marked .said { color: var(--ink); }
+.lens-promise { padding: 0 14px; font-weight: 700; display: flex; align-items: safe center; }
+
+/* Corner brackets that close on what was found */
+.brackets { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: square; overflow: visible; filter: drop-shadow(0 0 1px #000); }
+.phone[data-shows~="camera"] .brackets { opacity: 1; }
+
+/* What rises in the phone */
+.panel {
+  --t-28: calc(1.3125rem * var(--k, 1)); --t-21: calc(1.0625rem * var(--k, 1)); --t-17: calc(.9375rem * var(--k, 1));
+  position: absolute; left: 0; right: 0; z-index: 2; padding: 14px 14px 16px; overflow: auto; overscroll-behavior: contain; font-size: var(--t-17); line-height: 1.35;
+  cursor: auto; user-select: text; -webkit-user-select: text;
+}
+.panel[data-from="bottom"] { bottom: 34px; border-top: 2px solid var(--ink); animation: rise var(--easy) var(--out); }
+.panel[data-from="top"] { top: 0; border-bottom: 2px solid var(--ink); animation: drop var(--easy) var(--out); }
+@keyframes rise { from { translate: 0 100%; } }
+@keyframes drop { from { translate: 0 -100%; } }
+.panel .button { min-height: 2.75rem; padding: .4rem .6rem; gap: .5em; width: 100%; line-height: 1.15; }
+.panel .button .tel { white-space: nowrap; }
+.panel .answer { gap: .7rem; }
+/* The number of a line is one word: "13" stands beside its line, never as a 1 over a 3. */
+.panel .answer-line { grid-template-columns: minmax(1.6rem, max-content) minmax(0, 1fr); }
+.panel .answer-line .n { white-space: nowrap; }
+.panel .text-button { min-height: 2.25rem; padding: .3rem 0; }
+.panel-close { float: right; margin: -.45rem -.2rem 0 .6rem; }
+.panel .asked { color: var(--fg-2); margin-bottom: .6rem; }
+.facts { display: grid; gap: .1rem; }
+.facts div { display: grid; grid-template-columns: 4.4rem minmax(0, 1fr); align-items: baseline; gap: .7rem; }
+.facts dt { grid-column: 2; grid-row: 1; line-height: 1.25; }
+.facts dd { grid-column: 1; grid-row: 1; font-size: 1.75rem; font-weight: 700; text-align: right; letter-spacing: -.01em; line-height: 1.3; }
+.signer { margin-top: .7rem; padding-top: .6rem; border-top: 1px solid var(--rule); font-weight: 700; }
+.panel h2 { font-size: 1.3125rem; }
+.panel h2 + p { margin-top: .4rem; }
+.panel p + p:not([class]) { margin-top: .6rem; }
+.panel .as-of { margin-top: .7rem; color: var(--fg-2); }
+.waiting::after { content: ""; display: block; width: 100%; height: 3px; margin-top: .6rem; background: var(--ink); transform-origin: 0 50%; animation: wait 1.6s var(--out) infinite; }
+@keyframes wait { from { scale: 0 1; } 70% { scale: 1 1; opacity: 1; } to { opacity: 0; } }
+
+.tongues { position: absolute; inset: auto 0 0; z-index: 3; display: grid; grid-template-columns: repeat(6, 1fr); height: 34px; padding: 0 8px; background: #17191A; opacity: 0; }
+.phone:is([data-shows~="lens"], [data-shows~="panel"]) .tongues { opacity: 1; }
+.tongues button { border: 0; background: none; color: #C9D0D1; font-size: 15px; cursor: pointer; padding: 0; }
+/* Letters are fetched for the language that is spoken, not for the names of the others. */
+.tongues :is(:lang(zh), :lang(ko))[aria-pressed="false"] { font-family: system-ui, sans-serif; }
+.tongues button[aria-pressed="true"] { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.tongues button:focus-visible { outline: 3px solid #9DB2FF; outline-offset: -4px; }
+
+/* ---- The receipt ---- */
+.strip-of-paper { position: absolute; right: calc(1.1vw + 2px); top: calc(2.78 * var(--in)); width: clamp(224px, calc(3.05 * var(--in)), 300px); z-index: 8; }
+/* Thermal paper of any length: a middle that repeats, over it a cut edge and a torn end that fade into it. The pictures are 2.69 in wide for 2.6 in of paper. */
+.roll, .roll::before, .roll::after { position: absolute; content: ""; background: url("../ui/props/receipt-middle.webp") repeat-y 0 0 / 100% auto; }
+.roll { left: 0; width: 103.5%; top: 12px; bottom: 70px; }
+.roll::before { inset: -12px 0 auto; height: 90px; background-image: url("../ui/props/receipt-top.webp"); background-repeat: no-repeat; -webkit-mask: linear-gradient(#000 30%, transparent); mask: linear-gradient(#000 30%, transparent); }
+.roll::after { inset: auto 0 -106px; height: 170px; background-image: url("../ui/props/receipt-bottom.webp"); background-repeat: no-repeat; background-position: 0 100%; -webkit-mask: linear-gradient(transparent, #000 60px); mask: linear-gradient(transparent, #000 60px); }
+.strip-of-paper .magnet { --l: var(--magnet-steel-l); --t: var(--magnet-steel-t); --w: var(--magnet-steel-w); --h: var(--magnet-steel-h); left: calc(50% - .35 * var(--in)); top: calc(-.2 * var(--in)); }
+.strip-of-paper .magnet::before { background-image: url("../ui/props/magnet-steel.webp"); }
+.strip-of-paper .receipt { font-size: clamp(.8125rem, calc(.176 * var(--in)), 1rem); line-height: 1.36; padding: 1.9rem .9rem 1.6rem; position: relative; background: none; -webkit-mask: none; mask: none; }
+.strip-of-paper .receipt-who { letter-spacing: -.05em; } /* the longest agent on the door has 21 letters */
+.strip-of-paper { rotate: .5deg; transform-origin: 50% 0; }
+.strip-of-paper:not(:has(.receipt:not([hidden]))) { visibility: hidden; }
+.cast { filter: drop-shadow(1px 2px 2px var(--shade)) drop-shadow(4px 8px 8px rgb(38 52 58 / .1)); }
+
+.noscript { position: fixed; inset: auto 0 0; padding: 1rem; background: var(--paper); color: var(--ink); }
+
+/* ---- A narrower room: the letters in one row, the notes in a row under the paper ---- */
+@media (min-width: 700px) and (max-width: 1020px), (min-width: 700px) and (max-aspect-ratio: 1/1) {
+  .door {
+    --in: clamp(52px, min(calc(66vw / 8.5), calc((100svh - 480px) / 11)), 116px);
+    --sign: calc(93vw / 12.6);
+    --paper-x: 3vw; --paper-y: calc(1.4 * var(--sign) + 112px);
+    --note-size: min(calc((94vw - 36px) / 4), 196px);
+    --slab: clamp(298px, 37vw, 330px);
+    height: max(100svh, calc(var(--paper-y) + 11 * var(--in) + var(--note-size) + 130px));
+  }
+  .beside { display: contents; }
+  .letters { position: absolute; left: var(--paper-x); top: calc(.32 * var(--sign)); grid-template-columns: repeat(3, auto); column-gap: calc(.5 * var(--sign)); }
+  .word:first-child { grid-column: auto; }
+  .what { position: absolute; left: var(--paper-x); right: var(--paper-x); top: calc(1.4 * var(--sign) + 16px); margin: 0; font-size: clamp(1.125rem, 2.55vw, 1.75rem); }
+  .how { position: absolute; left: var(--paper-x); right: var(--paper-x); top: calc(1.4 * var(--sign) + 3.4rem); margin: 0; }
+  .notes { position: absolute; z-index: 4; left: var(--paper-x); top: calc(var(--paper-y) + 11 * var(--in) + 26px); margin: 0; grid-template-columns: repeat(4, var(--note-size)); gap: 12px; }
+  #open-settings { position: absolute; z-index: 4; left: var(--paper-x); top: calc(var(--paper-y) + 11 * var(--in) + var(--note-size) + 40px); }
+  .strip-of-paper { top: calc(var(--paper-y) + .5 * var(--in)); }
+  .thing[data-paper="little_oven_pizza"][data-place="side"] { --tx: calc(100cqw - 2.9 * var(--in)); --ty: calc(var(--paper-y) + 5.9 * var(--in)); }
+  .thing[data-paper="storm_sheet"][data-place="side"], .thing[data-paper="take_home_sheet"][data-place="side"] { --tx: calc(100cqw - 4.6 * var(--in)); --ty: calc(100cqh - 1.15 * var(--in)); --turn: 1.4deg; }
+}
+@media (min-width: 1021px) and (max-width: 1240px) and (min-aspect-ratio: 1/1) {
+  .door { --note-size: clamp(128px, calc(2.2 * var(--in)), 150px); --gap: 2vw; }
+  .beside { width: calc(var(--note-size) * 2 + 24px); }
+  .letters { --sign: calc(.82 * var(--in)); }
+  .strip-of-paper { width: 196px; right: 4px; }
+}
+
+/* A low window: the receipt reaches down to the magnet, so the card hangs further left. */
+@media (min-width: 1241px) and (max-height: 760px) {
+  .thing[data-paper="little_oven_pizza"][data-place="side"] { --tx: calc(100cqw - 7.25 * var(--in)); }
+}
+
+/* ---- On a phone nobody draws a phone. The sheet fills the width, a strip of glass lies across it, the questions are under the thumb ---- */
+@media (max-width: 699px) {
+  .door {
+    --in: calc((100vw - 12px) / 8.5);
+    --sign: min(calc((100vw - 22px) / 7.05), 6.2svh);
+    --more: clamp(0px, (1rem - 5.2vw) * 40, 8.5rem); /* room for large letters: nothing until they are larger than a phone of this width has them */
+    --paper-x: 6px; --paper-y: calc(2.67 * var(--sign) + 5.4rem + var(--more));
+    --card-zoom: 1.55; --card-x: 1.54; --card-y: .5; /* its square has to lie in the strip of glass, white border and all */
+    --dock: max(8.4rem + env(safe-area-inset-bottom, 0px), var(--notes, 0px)); /* --notes: how high they are, from door.js */
+    display: flex; flex-direction: column; justify-content: flex-end;
+    height: calc(var(--paper-y) + 11 * var(--in) + 33rem + 3 * var(--more) + var(--dock)); min-height: 0;
+  }
+  .beside { display: contents; }
+  .letters { position: absolute; left: 10px; top: calc(.24 * var(--sign)); }
+  .what { position: absolute; left: 12px; right: 12px; top: calc(2.62 * var(--sign)); margin: 0; font-size: clamp(1.0625rem, 5vw, 1.375rem); }
+  .how { position: absolute; left: 12px; right: 12px; top: calc(var(--paper-y) - 1.85rem); margin: 0; font-size: .9375rem; }
+  .magnet { --in: 40px; top: calc(var(--paper-y) - 8px) !important; }
+  .magnet.pizza { top: -44px !important; left: auto; right: -20px; }
+  .strip-of-paper .magnet { top: -8px !important; }
+  .magnet.red { left: 31vw; }
+  .magnet.black { left: 61vw; }
+
+  .rise { display: block; position: sticky; order: 1; bottom: var(--dock); z-index: 28; }
+  .rise:not(:has(.panel:not([hidden]))) { display: none; }
+  /* What was read shows on top of the strip that read it. An answer takes the place of the strip, so that the marked line on the paper is seen. */
+  .phone > .panel { inset: auto 0 100%; max-height: 40svh; padding: 10px 14px 12px; border: 0; border-top: 3px solid var(--ink); font-size: 1rem; animation: none; }
+  .phone > .panel .facts { grid-template-columns: repeat(3, auto); justify-content: space-between; }
+  .phone > .panel .facts div { display: block; }
+  .phone > .panel .facts dd { text-align: left; }
+  .phone > .panel .facts dt { font-size: .875rem; }
+  .phone > .panel .facts div { display: flex; flex-direction: column-reverse; }
+  .phone > .panel .signer { margin-top: .4rem; padding-top: .4rem; }
+  .phone[data-shows~="panel"]:not([data-shows~="camera"]) { visibility: hidden; }
+  .phone[data-shows~="panel"]:not([data-shows~="camera"]) .lens-host { visibility: hidden; }
+  .rise .panel { position: relative; inset: auto; max-height: min(46svh, 26rem); padding: 14px 14px 18px; font-size: 1.0625rem; --t-28: 1.5rem; --t-21: 1.25rem; --t-17: 1.0625rem; border: 0; border-top: 3px solid var(--ink); box-shadow: 0 -8px 18px rgb(38 52 58 / .16); }
+
+  .notes { position: sticky; order: 2; bottom: 0; z-index: 30; min-height: calc(8.4rem + env(safe-area-inset-bottom, 0px)); margin: 0; padding: 9px 10px calc(8px + env(safe-area-inset-bottom, 0px)); grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: minmax(min-content, 1fr) minmax(2.75rem, auto); gap: 9px 8px; background: var(--enamel); border-top: 1px solid var(--enamel-lo); box-shadow: 0 -6px 16px rgb(38 52 58 / .12); }
+  .note { width: auto; height: auto; padding: .35rem .5rem; font-size: .9375rem; line-height: 1.18; touch-action: manipulation; background: var(--note); box-shadow: var(--shadow-low); --turn: 0deg !important; align-items: center; }
+  .note::before { display: none; }
+  .note.write { grid-column: 1 / -1; align-items: stretch; display: grid; grid-template: "field send" 1fr / minmax(0, 1fr) auto; gap: 8px; padding: 0; background: none; box-shadow: none; outline: none !important; }
+  .note.write label { grid-area: field; align-self: center; padding: 2px .4rem 2px .8rem; color: var(--ink-2); font-size: 1rem; pointer-events: none; z-index: 1; }
+  .note.write:focus-within label, .note.write:has(textarea:not(:placeholder-shown)) label { opacity: 0; }
+  .note.write textarea { grid-area: field; height: 0; min-height: 100%; padding: .58rem .7rem; border: 2px solid var(--ink-2); border-radius: 4px; background: var(--paper); font-size: 1rem; line-height: 1.3; }
+  .note.write textarea:focus-visible { outline: var(--focus); outline-offset: 0; }
+  .send { grid-area: send; min-width: 4.5rem; min-height: 0; }
+  #open-settings { position: absolute; z-index: 4; left: 12px; min-height: 2.75rem; top: calc(var(--paper-y) + 11 * var(--in) + 31rem + 3 * var(--more)); }
+
+  .strip-of-paper { left: 12px; right: auto; top: calc(var(--paper-y) + 11 * var(--in) + 2.4rem); width: 232px; }
+  .strip-of-paper .receipt { font-size: .8125rem; }
+  .thing[data-place="side"]:is([data-paper="storm_sheet"], [data-paper="take_home_sheet"]) { --tx: 62vw; --ty: calc(var(--paper-y) + 11 * var(--in) + 3rem); --turn: 1.6deg; }
+  .thing[data-paper="little_oven_pizza"][data-place="side"] { --tx: calc(100vw - 7.4rem); --ty: calc(var(--paper-y) + 11 * var(--in) + 17rem); --turn: -3deg; }
+
+  /* The strip of glass */
+  .phone { width: 100%; height: max(9.8rem, calc(3.4 * var(--in))); transform: translate3d(0, calc(var(--paper-y) + 7 * var(--in)), 0); filter: drop-shadow(0 5px 7px rgb(38 52 58 / .3)); }
+  .body, .shine { display: none; }
+  .pane { inset: 0; width: 100%; height: 100%; border-radius: 0; border-block: 5px solid #17191A; overflow: visible; }
+  .phone:has(.grip:focus-visible) .pane { outline-offset: -4px; }
+  .lens-host { inset: 0; }
+  .strip-line { position: absolute; inset: 0 0 44px; display: flex; align-items: center; padding: 4px 12px; background: var(--paper); color: var(--ink); --fg-2: var(--ink-2); }
+  .strip-line .answer-lines { width: 100%; }
+  .strip-line .answer-line .text { font-size: var(--said, 1.25rem); line-height: 1.24; }
+  .strip-line .answer-line .printed { font-size: min(.8125rem, var(--said, 1.25rem) * .87); line-height: 1.25; }
+  .strip-line[data-kind="urgent"] { background: var(--ink); color: var(--paper); --fg-2: #D5DCDC; }
+  .tongues { height: 44px; }
+  .grip { pointer-events: none; } /* a finger drags the whole strip; the grip is for the keys */
+  .panel .text-button { min-height: 2.75rem; }
+  .panel-close { float: none; position: absolute; right: 14px; top: 4px; margin: 0; }
+  .panel-close + * { padding-right: 4.6rem; }
+  .phone[data-shows~="camera"] .tongues { visibility: hidden; } /* nothing lies over the square while it is read */
+  .tongues button { font-size: 1rem; }
+}
+
+/* Letters so large that a phone has room for less than twenty of them: one thing under the other, and what does not fit scrolls. */
+@media (max-width: 699px) { @container door (max-width: 19.9rem) {
+  .how { top: auto; bottom: calc(100cqh - var(--paper-y) + 2.2rem); } /* on the first line the glass reaches over the edge of the paper */
+  .notes { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; max-height: 40svh; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 0; }
+  .note.write { position: sticky; bottom: 0; z-index: 1; padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)); background: var(--enamel); }
+  .rise .panel, .phone > .panel { max-height: 40svh; }
+  .phone > .panel .facts { grid-template-columns: minmax(0, 1fr); }
+  .strip-of-paper { width: calc(100cqw - 24px); }
+  .thing[data-paper][data-place="side"] { --ty: calc(var(--paper-y) + 11 * var(--in) + 29rem); }
+  .thing[data-paper="little_oven_pizza"][data-place="side"] { --tx: 14px; }
+} }
+
+/* ---- The kitchen with the light off. Paper stays paper, everything else loses its light ---- */
+@media screen and (prefers-color-scheme: dark) {
+  .door { --dim: brightness(.66) saturate(.95); background-image: url("../ui/props/door-dim.webp"); }
+  .magnet, .body, .letter { filter: var(--dim); }
+  .note::before { filter: brightness(.77) saturate(1.04); }
+  .roll { filter: brightness(.74); }
+  .card .print { filter: brightness(.93); }
+  .shine { opacity: .3; }
+  .note.write:focus-within { outline-color: #9DB2FF; }
+}
+@media screen and (prefers-color-scheme: dark) and (max-width: 699px) {
+  .note { background: #C7B66C; }
+  .note.write textarea { background: var(--paper); }
+  .notes { box-shadow: 0 -6px 16px rgb(0 0 0 / .4); }
+  .notes .send { border-color: #EDF1EF; background: #EDF1EF; color: #14191B; }
+}
+@media print { .door, .lower, .seam { display: none; } }

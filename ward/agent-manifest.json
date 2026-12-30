@@ -1,0 +1,78 @@
+{
+  "brand": "Marrow Point General, Ward 5 West",
+  "networks": [
+    {
+      "name": "ward_desk",
+      "front_man": "ward_desk",
+      "hocon": "./ward_desk.network.json",
+      "description": "Ask whether a take-home sheet is still current, when to visit, how to find the ward, or for a call back.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Is my sheet 5W-0108-07 still current?",
+        "I have sheet 5W-0106-02 at home. Can I keep using it?",
+        "Can I visit at 2 pm with my two children, and how do I find the ward?",
+        "Please ask the ward to call me back in Korean about sheet 5W-0108-07. It is about the salt limit.",
+        "How many water pills should I take tonight?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "ward_desk",
+    "front_man": "ward_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1F46C8"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "ward_desk",
+        "front_man": "ward_desk",
+        "aliases": [
+          "ward_desk"
+        ],
+        "url": "ward_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "ward_facts",
+      "check_sheet",
+      "callback_slots",
+      "ask_for_call"
+    ]
+  }
+}

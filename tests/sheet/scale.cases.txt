@@ -1,0 +1,44 @@
+# Weights day by day, on Saturday 9 January 2027. want | sentence. open: nobody can be sure. none: nothing is said about weight.
+# three weights, each with its day
+under | 172 this morning, 171 yesterday, 170 this time last week. Same scale same pajamas.
+under | I was 170 lb last week, 171 yesterday and 172 today.
+over | 174 this morning, 170 yesterday, 170 this time last week.
+over | 172 this morning, 171 yesterday, 166 this time last week.
+under | 오늘 아침 61.2kg, 어제 61.0, 지난주 이맘때 60.7. 늘 같은 체중계에 일어나자마자 잽니다.
+over | 오늘 아침 62.6kg, 어제 61.0, 지난주 이맘때 60.7
+over | 오늘 아침 63.2kg, 어제 62.9, 지난주 이맘때 60.7
+under | Hoy 71.2 kilos, ayer 71.0 y hace una semana 70.5. Siempre la misma báscula, en ayunas y en bata.
+over | Hoy 72.6 kilos, ayer 71.0 y hace una semana 70.5.
+over | Hoy 73 kilos, ayer 72.8 y hace una semana 70.5.
+open | 今早61.3公斤，昨天61.0，上禮拜同一天60.6，都是起床上完廁所量的，同一台。
+over | 今早62.6公斤，昨天61.0，上禮拜同一天60.6
+over | 今早63.1公斤，昨天62.8，上禮拜同一天60.6
+open | Bố cháu sáng nay 68,4 kg, hôm qua 68,1, đúng tuần trước 67,9. Vẫn cái cân ấy, vẫn giờ ấy, chưa ăn sáng.
+over | Bố cháu sáng nay 69,8 kg, hôm qua 68,1, đúng tuần trước 67,9.
+over | Bố cháu sáng nay 70,4 kg, hôm qua 70,1, đúng tuần trước 67,9.
+under | Сегодня 72,3, вчера 72,0, неделю назад 71,6 кг.
+over | Сегодня 73,7, вчера 72,0, неделю назад 71,6 кг.
+over | Сегодня 74,1, вчера 73,8, неделю назад 71,6 кг.
+# more days, days by name
+under | Mon 170.2, Tue 170.8, Wed 171, Thu 170.6, Fri 171.2, today 171.4 lb
+over | Mon 170.2, Tue 170.8, Wed 171, Thu 173, Fri 174.8, today 175.6 lb
+under | 월요일 60.2, 화요일 60.4, 수요일 60.3, 오늘 60.6 kg
+over | 월요일 60.2, 화요일 61, 수요일 61.9, 오늘 62.8 kg
+under | Lunes 70.1, martes 70.3, miércoles 70.2, hoy 70.6 kilos
+under | 星期一60.2，星期二60.4，星期三60.3，今天60.6公斤
+under | Thứ hai 60,2, thứ ba 60,4, thứ tư 60,3, hôm nay 60,6 kg
+under | Понедельник 60,2, вторник 60,4, среда 60,3, сегодня 60,6 кг
+# two
+under | 172 this morning, 171 yesterday
+over | 175 this morning, 171 yesterday
+under | Hoy 71.2 kilos, ayer 71.0
+under | 오늘 61.2kg, 어제 61.0
+# came down again, a gap, a jump in the middle
+over | Mon 170, Tue 173.5, Wed 173.4, Thu 173.2, Fri 173.1, today 173 lb
+open | Mon 170, Tue 173.5, Wed 172, Thu 171, Fri 170.5, today 170.2 lb
+open | 172.9 today, 171.5 yesterday, 168.5 last week, all lb
+# other numbers beside it
+open | I'm 74. My weight was 170 lb on Monday, 171 on Wednesday and 171.5 today. My pressure is 130 over 80.
+open | 170.1 Monday, 170.4 Tuesday, 170.2 Wednesday, 170.9 today. But the scale jumps around, it's broken.
+# lists of something else
+none | Yesterday 120, today 118, last week 125, is my pressure ok?

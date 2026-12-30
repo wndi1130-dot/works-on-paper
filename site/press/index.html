@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>The press: Works on Paper</title>
+<meta name="description" content="Turn a discharge note into a printed sheet that answers questions at home. A person ticks every line.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#E8EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#20282B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../door/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="../fonts/atkinson-next.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../ui/tokens.css">
+<link rel="stylesheet" href="../ui/fonts.css">
+<link rel="stylesheet" href="../paper/paper.css">
+<link rel="stylesheet" href="../ui/base.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="press.css">
+<link rel="modulepreload" href="table.js">
+<link rel="modulepreload" href="draft.js">
+<link rel="modulepreload" href="readback.js">
+<link rel="modulepreload" href="../sheet/lines.js">
+<link rel="modulepreload" href="../paper/paper.js">
+<link rel="modulepreload" href="../ink/ink.js">
+<script type="module" src="press.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="../">Works on Paper</a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">The press</a>
+    <a href="../any/">Any agent on paper</a>
+    <a href="../spec/">How it works</a>
+  </nav>
+</header>
+
+<main>
+  <div class="intro">
+    <h1>A ward, 2:40 in the afternoon</h1>
+    <p>A nurse has a note and needs to print a take-home sheet from it. This one can also answer questions at home.</p>
+  </div>
+
+  <div class="table">
+    <section class="note-side" aria-labelledby="note-title">
+      <div class="side-head">
+        <h2 id="note-title">The note</h2>
+        <p class="pick"><span class="sr">Put another note here: </span><span id="notes"><button type="button" class="text-button" data-note="heart" aria-pressed="true">Heart failure</button><button type="button" class="text-button" data-note="lungs" aria-pressed="false">One with gaps</button><button type="button" class="text-button" data-note="own" aria-pressed="false">Your own</button></span></p>
+      </div>
+      <div class="note-paper on-paper">
+        <div id="marks" class="note-marks" aria-hidden="true">MARROW POINT GENERAL, 5 WEST
+D/C NOTE  01/08/2027 14:40
+
+78M adm 1/4, acute on chronic HFrEF, EF 30%. IV diuresis, net neg 4.2 L. D/c wt 70.1 kg. K 4.1, Cr 1.2. Home w/ daughter.
+
+MEDS
+furosemide 40 mg tab, 80 mg PO qAM (was 40)
+metoprolol 50 mg PO BID, AM + HS
+lisinopril 10 mg PO qAM
+atorvastatin 40 mg PO qHS
+no NSAIDs: ibuprofen, naproxen
+
+DIET  2 g Na, FR 2 L/d
+Daily wt qAM. Call if ≥3 lb/24h or ≥5 lb/wk
+911: CP, SOB, syncope
+
+F/U  heart clinic Fri 1/15 10:30a, Rm 210
+Pt questions 24/7: 5 West 555-0142
+</div>
+        <textarea id="note" class="note-text" aria-labelledby="note-title" aria-describedby="note-help" spellcheck="false" autocomplete="off" placeholder="Paste a discharge note here.">MARROW POINT GENERAL, 5 WEST
+D/C NOTE  01/08/2027 14:40
+
+78M adm 1/4, acute on chronic HFrEF, EF 30%. IV diuresis, net neg 4.2 L. D/c wt 70.1 kg. K 4.1, Cr 1.2. Home w/ daughter.
+
+MEDS
+furosemide 40 mg tab, 80 mg PO qAM (was 40)
+metoprolol 50 mg PO BID, AM + HS
+lisinopril 10 mg PO qAM
+atorvastatin 40 mg PO qHS
+no NSAIDs: ibuprofen, naproxen
+
+DIET  2 g Na, FR 2 L/d
+Daily wt qAM. Call if ≥3 lb/24h or ≥5 lb/wk
+911: CP, SOB, syncope
+
+F/U  heart clinic Fri 1/15 10:30a, Rm 210
+Pt questions 24/7: 5 West 555-0142</textarea>
+      </div>
+      <p id="note-help" class="small">Leave names out. Whoever holds the paper can read the square.</p>
+      <div id="after-note" class="turn" hidden>
+        <button type="button" id="again" class="button quiet">Read the note again</button>
+        <p class="small who">An agent named press_clerk reads the note. The note goes to this site's model.</p>
+        <button type="button" class="text-button settings-of" aria-haspopup="dialog">Model settings</button>
+      </div>
+      <div id="log" class="log"></div>
+    </section>
+
+    <div class="work">
+    <section class="line-side" aria-labelledby="lines-title">
+      <div class="side-head">
+        <h2 id="lines-title" tabindex="-1">The lines</h2>
+        <p id="count" class="small"></p>
+      </div>
+      <div id="gaps" class="gaps" hidden></div>
+      <div id="start" class="start">
+        <p>No lines yet. Each one will be a short sentence with a fixed form, so that a family, a program and an agent can all work from it.</p>
+        <button type="button" id="turn" class="button">Turn the note into lines</button>
+        <button type="button" id="by-hand" class="button" hidden>Put in our lines</button>
+        <p class="small who">An agent named press_clerk reads the note. The note goes to this site's model.</p>
+        <button type="button" class="text-button settings-of" aria-haspopup="dialog">Model settings</button>
+      </div>
+      <ol id="rows" class="rows" role="list"></ol>
+      <button type="button" id="add" class="text-button" aria-haspopup="dialog">Add a line from the book</button>
+      <details id="head" class="head-fields">
+        <summary><span id="head-said">Sheet 5W-0108-07 from Marrow Point General, Ward 5 West, good until April 8, 2027.</span> <span class="like-link">Change</span></summary>
+        <div class="head-grid">
+          <label class="wide">Hospital<input class="field" name="from" maxlength="80" autocomplete="off"></label>
+          <label>Ward<input class="field" name="unit" maxlength="60" autocomplete="off"></label>
+          <label>Sheet number<input class="field" name="id" maxlength="32" autocomplete="off"></label>
+          <label>Printed<input class="field" name="printed" type="date"></label>
+          <label>Good until<input class="field" name="until" type="date"></label>
+        </div>
+        <p id="head-trouble" class="trouble" role="status"></p>
+      </details>
+      <form id="tell" class="tell" hidden>
+        <label for="tell-text">Tell the clerk</label>
+        <div><input id="tell-text" class="field" autocomplete="off" maxlength="600" placeholder="Add a line about alcohol"><button type="submit" class="button quiet">Send</button></div>
+        <p id="clerk-said" class="small" role="status"></p>
+      </form>
+    </section>
+
+    <div id="dock" class="dock" hidden>
+      <button type="button" id="press" class="button" aria-describedby="why">Press this sheet</button>
+      <p id="why" class="small"></p>
+    </div>
+    <div id="after" class="dock ready" hidden></div>
+    </div>
+
+    <section class="paper-side" aria-labelledby="paper-title">
+      <h2 id="paper-title" class="sr">The paper</h2>
+      <div id="bed" class="bed">
+        <div id="paper"></div>
+        <p id="place" class="place" aria-hidden="true">The square goes here</p>
+        <div id="block" class="block" aria-hidden="true" hidden></div>
+      </div>
+      <p class="small legend" id="legend" hidden>Lines stay in pencil until you tick them.</p>
+    </section>
+  </div>
+</main>
+
+<p id="live" class="sr" role="status"></p>
+<dialog id="book" class="question book" aria-labelledby="book-title"></dialog>
+<dialog id="settings" class="settings-sheet" aria-labelledby="settings-title"></dialog>
+<noscript><p class="noscript">The press works inside your browser. Turn on JavaScript to use it.</p></noscript>
+</body>
+</html>

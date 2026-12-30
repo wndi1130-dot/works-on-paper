@@ -1,0 +1,461 @@
+# Simple statements whose verdict is certain, and ordinary talk to put around them. talk.test.mjs fills in the numbers and mixes them.
+#   language kind | text
+# Kinds: sodium, drinks, day and week (weight), fridge, freezer, out (insulin), heat, boil, far: a statement. " / " is where other talk may come in between.
+#   ask:kind a question that quotes the limit. sum:kind a total that comes after its parts. talk a sentence about something else, "talk -kind" never beside that kind.
+# Numbers in braces: see the list in talk.test.mjs. The people and the numbers are made up.
+
+en sodium | I had {mg} mg of sodium today
+en sodium | Lunch had {mg1} mg of sodium / Dinner had {mg2} mg of sodium
+en sodium | The labels say I ate {mg} milligrams of sodium today
+en drinks | I drank {l} liters today
+en drinks | I drank {ml1} ml of water this morning / I drank {ml2} ml of juice this evening
+en drinks | My drinks today came to {ml} ml
+en day | I gained {lb} pounds since yesterday
+en day | Yesterday I weighed {was} kg / Today I weigh {is} kg
+en day | My weight is up {kg} kg since yesterday
+en week | I gained {lbw} pounds in the last week
+en week | My weight went up {kgw} kg in 6 days
+en fridge | The power has been out for {h} hours / Is the milk in the fridge still good?
+en fridge | The power went out at {from} and came back at {to} / Can we keep the meat from the fridge?
+en fridge | Our fridge had no power for {h} hours
+en freezer | The freezer has been without power for {hf} hours
+en freezer | The power was out for {hf} hours / Is the food in the freezer still good?
+en out | My insulin has been out of the fridge for {days} days
+en out | I left the insulin on the counter {days} days ago
+en heat | My insulin is in a room at {f} F
+en heat | The insulin got to {c} degrees Celsius
+en boil | I boiled the tap water for {boil}
+en boil | The tap water boiled for {boil} / Can we drink it?
+en far | The generator is {ft} feet from the window
+en far | We run the generator {m} meters away from the back door
+en ask:sodium | Is that over 2,000 mg?
+en ask:sodium | The sheet says no more than 2,000 mg a day, am I over?
+en ask:drinks | Is that more than 2 liters?
+en ask:drinks | My limit is 2 liters a day, did I go over?
+en ask:day | Is that more than 3 lb in a day?
+en ask:week | Is that 5 lb or more in a week?
+en ask:fridge | The sheet says 4 hours, is it over that?
+en ask:freezer | The sheet says 24 hours for the freezer, is it over that?
+en ask:out | The limit is 28 days, right?
+en ask:heat | The sheet says to stay below 86 F
+en ask:boil | The sheet says 1 minute, was that enough?
+en ask:far | The sheet says 20 feet, is that far enough?
+en sum:sodium | That makes {mg} mg in all
+en sum:sodium | So {mg} mg altogether
+en sum:drinks | That is {ml} ml in total
+en sum:drinks | So {ml} ml all together
+en talk | My mother is {age}
+en talk | My son turned {kid} last month
+en talk | The parking cost {price} dollars
+en talk | We paid ${price} for the groceries
+en talk | I take a {dose} mg pill for my blood pressure
+en talk | I take {dose} mg of metoprolol every morning
+en talk | I took my heart pill at {clock}
+en talk | I have been on a new blood pressure pill for {few} days
+en talk | I walked {steps} steps today
+en talk | I walked for {minutes} minutes after lunch
+en talk | My sister brought {few} bags of groceries
+en talk | You can reach me at 555-0{tel}
+en talk | I slept {hours} hours last night
+en talk | I watched a {minutes} minute show on TV
+en talk | My blood pressure was {sys}/{dia}
+en talk | My pulse was {pulse} this morning
+en talk | My appointment is on Friday at {clock}
+en talk | I have had a cough for {few} days
+en talk | The number {bus} bus was late again
+en talk | There are {few} of us in the house
+en talk -far | The pharmacy is {few} miles away
+en talk | I bought {few} pounds of potatoes
+en talk -boil | I cooked the rice for {minutes} minutes
+en talk | We have lived here for {years} years
+en talk | The fence is {few} feet tall
+en talk | I was on the phone for {minutes} minutes
+en talk | My cousin is staying with us for {few} weeks
+en talk | We had dinner at {clock}
+en talk | I am in room {room}
+en talk | The dog weighs {pets} pounds
+en talk | I take {few} pills in the morning
+en talk | I went to the bathroom {few} times today
+en talk | Checked my blood pressure {few} times already
+en talk -heat | My temperature was 98.6 F this morning
+en talk -drinks | The car needed {few} liters of oil
+
+ko sodium | 오늘 나트륨을 {mg}mg 먹었어요
+ko sodium | 점심에 나트륨이 {mg1}mg이었어요 / 저녁에는 나트륨이 {mg2}mg이었어요
+ko sodium | 라벨을 보니 오늘 나트륨이 {mg}밀리그램이에요
+ko drinks | 오늘 물을 {l}리터 마셨어요
+ko drinks | 아침에 물을 {ml1}ml 마셨어요 / 저녁에 주스를 {ml2}ml 마셨어요
+ko drinks | 오늘 마신 게 전부 {ml}ml예요
+ko day | 어제보다 {kg}kg 늘었어요
+ko day | 어제는 몸무게가 {was}kg였어요 / 오늘은 {is}kg예요
+ko day | 하루 만에 체중이 {lb}파운드 늘었어요
+ko week | 일주일 동안 체중이 {kgw}kg 늘었어요
+ko week | 엿새 동안 몸무게가 {lbw}파운드 늘었어요
+ko fridge | 정전된 지 {h}시간 됐어요 / 냉장고에 있는 우유 먹어도 돼요?
+ko fridge | {from}에 전기가 나갔다가 {to}에 들어왔어요 / 냉장고 고기 먹어도 되나요?
+ko fridge | 냉장고가 {h}시간 동안 꺼져 있었어요
+ko freezer | 냉동실이 {hf}시간 동안 꺼져 있었어요
+ko freezer | 정전이 {hf}시간 됐어요 / 냉동실 음식 먹어도 되나요?
+ko out | 인슐린을 냉장고 밖에 둔 지 {days}일 됐어요
+ko out | 인슐린이 {days}일 동안 식탁에 있었어요
+ko heat | 인슐린을 둔 방이 화씨 {f}도예요
+ko heat | 인슐린을 섭씨 {c}도에 뒀어요
+ko boil | 수돗물을 {boil} 끓였어요
+ko boil | 수돗물이 {boil} 끓었어요 / 마셔도 돼요?
+ko far | 발전기가 창문에서 {ft}피트 떨어져 있어요
+ko far | 발전기를 문에서 {m}미터 떨어진 곳에 뒀어요
+ko ask:sodium | 2,000mg을 넘은 건가요?
+ko ask:sodium | 하루 2,000mg까지라는데 넘었나요?
+ko ask:drinks | 2리터 넘은 건가요?
+ko ask:drinks | 하루 2리터가 한도라는데 괜찮아요?
+ko ask:day | 하루에 3파운드 넘은 건가요?
+ko ask:week | 일주일에 5파운드 넘은 건가요?
+ko ask:fridge | 종이에는 4시간이라고 돼 있던데 넘은 건가요?
+ko ask:freezer | 종이에는 24시간이라고 돼 있던데 넘은 건가요?
+ko ask:out | 28일까지라고 적혀 있죠?
+ko ask:heat | 종이에는 화씨 86도라고 돼 있어요
+ko ask:boil | 종이에는 1분이라고 돼 있는데 충분한가요?
+ko ask:far | 종이에는 20피트라고 돼 있는데 충분한가요?
+ko sum:sodium | 합치면 {mg}mg이에요
+ko sum:sodium | 총 {mg}mg이네요
+ko sum:drinks | 다 합쳐서 {ml}ml예요
+ko sum:drinks | 그러니까 모두 {ml}ml예요
+ko talk | 어머니는 {age}세예요
+ko talk | 아들이 지난달에 {kid}살이 됐어요
+ko talk | 주차비가 {price}달러 나왔어요
+ko talk | 장 보는 데 {won}만 원 들었어요
+ko talk | 혈압약 {dose}mg을 먹고 있어요
+ko talk | 메토프롤롤 {dose}mg을 매일 아침 먹어요
+ko talk | 심장약은 {clock}에 먹었어요
+ko talk | {few}일 전부터 새 혈압약을 먹어요
+ko talk | 오늘 {steps}보 걸었어요
+ko talk | 점심 먹고 {minutes}분 걸었어요
+ko talk | 동생이 장바구니 {few}개를 들고 왔어요
+ko talk | 제 번호는 555-0{tel}이에요
+ko talk | 어젯밤에 {hours}시간 잤어요
+ko talk | 텔레비전을 {minutes}분 봤어요
+ko talk | 혈압은 {sys}/{dia}이었어요
+ko talk | 오늘 아침 맥박은 {pulse}이었어요
+ko talk | 예약은 금요일 {clock}이에요
+ko talk | 기침한 지 {few}일 됐어요
+ko talk | {bus}번 버스가 또 늦었어요
+ko talk | 집에 {few}명이 살아요
+ko talk -far | 약국은 {few}킬로미터 떨어져 있어요
+ko talk | 감자를 {few}킬로 샀어요
+ko talk -boil | 밥을 {minutes}분 동안 했어요
+ko talk | 이 집에서 {years}년 살았어요
+ko talk | 울타리 높이가 {few}피트예요
+ko talk | 전화를 {minutes}분 했어요
+ko talk | 사촌이 {few}주 동안 와 있어요
+ko talk | 저녁은 {clock}에 먹었어요
+ko talk | 저는 {room}호에 있어요
+ko talk | 강아지 몸무게는 {pets}파운드예요
+ko talk | 아침에 약을 {few}알 먹어요
+ko talk | 오늘 화장실은 {few}번 갔어요
+ko talk | 혈압은 {few}번 쟀어요
+ko talk -heat | 오늘 아침 체온은 36.5도였어요
+ko talk -drinks | 차에 엔진오일을 {few}리터 넣었어요
+
+es sodium | Hoy comí {mg} mg de sodio
+es sodium | El almuerzo tenía {mg1} mg de sodio / La cena tenía {mg2} mg de sodio
+es sodium | Según las etiquetas hoy comí {mg} miligramos de sodio
+es drinks | Hoy tomé {l} litros de agua
+es drinks | En la mañana tomé {ml1} ml de agua / En la noche tomé {ml2} ml de jugo
+es drinks | Hoy he bebido {ml} ml
+es day | Subí {lb} libras desde ayer
+es day | Ayer pesaba {was} kg / Hoy peso {is} kg
+es day | Peso {kg} kg más que ayer
+es week | Subí {lbw} libras en una semana
+es week | Mi peso subió {kgw} kg en 6 días
+es fridge | Llevamos {h} horas sin luz / ¿Todavía sirve la leche de la nevera?
+es fridge | La luz se fue a las {from} y volvió a las {to} / ¿Puedo comer la carne del refrigerador?
+es fridge | La nevera estuvo {h} horas sin electricidad
+es freezer | El congelador lleva {hf} horas sin luz
+es freezer | Estuvimos {hf} horas sin luz / ¿Sirve la comida del congelador?
+es out | La insulina lleva {days} días fuera de la nevera
+es out | Dejé la insulina en la mesa hace {days} días
+es heat | La insulina está en un cuarto a {f} grados Fahrenheit
+es heat | La insulina llegó a {c} °C
+es boil | Herví el agua de la llave {boil}
+es boil | El agua de la llave hirvió {boil} / ¿Se puede tomar?
+es far | El generador está a {ft} pies de la ventana
+es far | Pusimos el generador a {m} metros de la puerta
+es ask:sodium | ¿Eso es más de 2,000 mg?
+es ask:sodium | La hoja dice que no pase de 2,000 mg al día, ¿me pasé?
+es ask:drinks | ¿Eso es más de 2 litros?
+es ask:drinks | Mi límite es de 2 litros al día, ¿me pasé?
+es ask:day | ¿Eso es más de 3 libras en un día?
+es ask:week | ¿Eso es más de 5 libras en una semana?
+es ask:fridge | La hoja dice 4 horas, ¿ya se pasó?
+es ask:freezer | La hoja dice 24 horas para el congelador, ¿ya se pasó?
+es ask:out | El límite es de 28 días, ¿verdad?
+es ask:heat | La hoja dice menos de 86 F
+es ask:boil | La hoja dice 1 minuto, ¿fue suficiente?
+es ask:far | La hoja dice 20 pies, ¿está bien así?
+es sum:sodium | En total son {mg} mg
+es sum:sodium | Sumando todo son {mg} mg
+es sum:drinks | En total son {ml} ml
+es sum:drinks | O sea {ml} ml en total
+es talk | Mi mamá tiene {age} años
+es talk | Mi hijo cumplió {kid} años el mes pasado
+es talk | El estacionamiento costó {price} dólares
+es talk | Pagamos ${price} por el mandado
+es talk | Tomo una pastilla de {dose} mg para la presión
+es talk | Tomo {dose} mg de metoprolol cada mañana
+es talk | Me tomé la pastilla del corazón a las {clock}
+es talk | Llevo {few} días con una pastilla nueva para la presión
+es talk | Hoy caminé {steps} pasos
+es talk | Caminé {minutes} minutos después de almorzar
+es talk | Mi hermana trajo {few} bolsas del mercado
+es talk | Mi teléfono es 555-0{tel}
+es talk | Anoche dormí {hours} horas
+es talk | Vi un programa de {minutes} minutos
+es talk | Mi presión estaba en {sys}/{dia}
+es talk | Mi pulso estaba en {pulse} esta mañana
+es talk | Mi cita es el viernes a las {clock}
+es talk | Tengo tos desde hace {few} días
+es talk | El autobús {bus} llegó tarde otra vez
+es talk | Somos {few} en la casa
+es talk -far | La farmacia queda a {few} millas
+es talk | Compré {few} libras de papas
+es talk -boil | Cociné el arroz {minutes} minutos
+es talk | Vivimos aquí desde hace {years} años
+es talk | La cerca mide {few} pies de alto
+es talk | Hablé por teléfono {minutes} minutos
+es talk | Mi prima se queda con nosotros {few} semanas
+es talk | Cenamos a las {clock}
+es talk | Estoy en la habitación {room}
+es talk | El perro pesa {pets} libras
+es talk | Tomo {few} pastillas en la mañana
+es talk | Hoy fui al baño {few} veces
+es talk | Me tomé la presión {few} veces
+es talk -heat | Esta mañana tenía 36.6 °C de temperatura
+es talk -drinks | El carro necesitaba {few} litros de aceite
+
+zh sodium | 我今天吃了{mg}毫克的鈉
+zh sodium | 午餐的鈉是{mg1}毫克 / 晚餐的鈉是{mg2}毫克
+zh sodium | 看標示我今天吃進{mg}毫克鈉
+zh drinks | 我今天喝了{l}公升的水
+zh drinks | 早上喝了{ml1}毫升的水 / 晚上喝了{ml2}毫升的果汁
+zh drinks | 今天喝的東西一共{ml}毫升
+zh day | 我比昨天重了{kg}公斤
+zh day | 昨天體重{was}公斤 / 今天體重{is}公斤
+zh day | 從昨天到今天胖了{lb}磅
+zh week | 我一個星期胖了{kgw}公斤
+zh week | 體重六天增加了{lbw}磅
+zh fridge | 已經停電{h}個小時了 / 冰箱裡的牛奶還能喝嗎？
+zh fridge | {from}停電，{to}電才來 / 冰箱裡的肉還能吃嗎？
+zh fridge | 冰箱斷電{h}小時了
+zh freezer | 冷凍庫已經停電{hf}個小時
+zh freezer | 停電停了{hf}小時 / 冷凍庫的東西還能吃嗎？
+zh out | 胰島素從冰箱拿出來已經{days}天了
+zh out | 胰島素放在桌上{days}天了
+zh heat | 放胰島素的房間是華氏{f}度
+zh heat | 胰島素放在攝氏{c}度的地方
+zh boil | 自來水煮沸了{boil}
+zh boil | 自來水滾了{boil} / 可以喝嗎？
+zh far | 發電機離窗戶{ft}英尺
+zh far | 發電機放在離門{m}公尺的地方
+zh ask:sodium | 這樣有超過2,000毫克嗎？
+zh ask:sodium | 單子上寫一天不超過2,000毫克，我超過了嗎？
+zh ask:drinks | 這樣有超過2公升嗎？
+zh ask:drinks | 我一天的上限是2公升，超過了嗎？
+zh ask:day | 這樣有超過一天3磅嗎？
+zh ask:week | 這樣有超過一週5磅嗎？
+zh ask:fridge | 單子上寫4小時，超過了嗎？
+zh ask:freezer | 單子上寫冷凍庫24小時，超過了嗎？
+zh ask:out | 上限是28天對吧？
+zh ask:heat | 單子上寫要低於華氏86度
+zh ask:boil | 單子上寫1分鐘，這樣夠嗎？
+zh ask:far | 單子上寫20英尺，這樣夠遠嗎？
+zh sum:sodium | 加起來一共{mg}毫克
+zh sum:sodium | 總共{mg}毫克
+zh sum:drinks | 加起來是{ml}毫升
+zh sum:drinks | 今天總共{ml}毫升
+zh talk | 我媽媽{age}歲
+zh talk | 我兒子上個月滿{kid}歲
+zh talk | 停車花了{price}塊錢
+zh talk | 買菜花了{price}元
+zh talk | 我吃一顆{dose}毫克的血壓藥
+zh talk | 我每天早上吃{dose}毫克的美托洛爾
+zh talk | 心臟的藥我{clock}吃了
+zh talk | 我{few}天前開始吃新的血壓藥
+zh talk | 我今天走了{steps}步
+zh talk | 午飯後散步{minutes}分鐘
+zh talk | 妹妹提了{few}袋菜來
+zh talk | 我的電話是555-0{tel}
+zh talk | 我昨晚睡了{hours}個小時
+zh talk | 我看了{minutes}分鐘的電視
+zh talk | 我的血壓是{sys}/{dia}
+zh talk | 今天早上脈搏{pulse}
+zh talk | 我的門診是星期五{clock}
+zh talk | 我咳嗽{few}天了
+zh talk | {bus}號公車又遲到了
+zh talk | 家裡有{few}個人
+zh talk -far | 藥局離這裡{few}公里
+zh talk | 我買了{few}公斤馬鈴薯
+zh talk -boil | 飯煮了{minutes}分鐘
+zh talk | 我們在這裡住了{years}年
+zh talk | 圍籬有{few}英尺高
+zh talk | 我講電話講了{minutes}分鐘
+zh talk | 表妹要來住{few}個星期
+zh talk | 我們{clock}吃晚飯
+zh talk | 我住{room}號房
+zh talk | 我家的狗{pets}磅重
+zh talk | 我早上吃{few}顆藥
+zh talk | 今天上廁所{few}次
+zh talk | 血壓量了{few}次
+zh talk -heat | 今天早上體溫36.5度
+zh talk -drinks | 車子加了{few}公升機油
+
+vi sodium | Hôm nay tôi ăn {mg} mg natri
+vi sodium | Bữa trưa có {mg1} mg natri / Bữa tối có {mg2} mg natri
+vi sodium | Xem nhãn thì hôm nay tôi ăn {mg} miligam natri
+vi drinks | Hôm nay tôi uống {l} lít nước
+vi drinks | Buổi sáng tôi uống {ml1} ml nước / Buổi tối tôi uống {ml2} ml nước cam
+vi drinks | Hôm nay tôi đã uống {ml} ml
+vi day | Tôi tăng {kg} kg từ hôm qua
+vi day | Hôm qua tôi cân nặng {was} kg / Hôm nay tôi cân nặng {is} kg
+vi day | Tôi nặng hơn hôm qua {lb} pound
+vi week | Một tuần tôi tăng {kgw} kg
+vi week | Trong 6 ngày tôi tăng {lbw} pound
+vi fridge | Nhà tôi mất điện {h} tiếng rồi / Sữa trong tủ lạnh còn dùng được không?
+vi fridge | Mất điện từ {from} đến {to} / Thịt trong tủ lạnh có ăn được không?
+vi fridge | Tủ lạnh mất điện {h} tiếng
+vi freezer | Tủ đông mất điện {hf} tiếng rồi
+vi freezer | Mất điện {hf} tiếng rồi / Đồ trong ngăn đá có ăn được không?
+vi out | Insulin để ngoài tủ lạnh {days} ngày rồi
+vi out | Tôi để insulin trên bàn {days} ngày rồi
+vi heat | Insulin để trong phòng {f} độ F
+vi heat | Insulin để chỗ {c} độ C
+vi boil | Tôi đun sôi nước máy {boil}
+vi boil | Nước máy sôi được {boil} / Uống được chưa?
+vi far | Máy phát điện cách cửa sổ {ft} feet
+vi far | Máy phát điện đặt cách cửa {m} mét
+vi ask:sodium | Vậy có quá 2.000 mg không?
+vi ask:sodium | Giấy ghi không quá 2.000 mg một ngày, tôi có vượt không?
+vi ask:drinks | Vậy có quá 2 lít không?
+vi ask:drinks | Giới hạn của tôi là 2 lít một ngày, tôi có vượt không?
+vi ask:day | Vậy có quá 3 pound một ngày không?
+vi ask:week | Vậy có quá 5 pound một tuần không?
+vi ask:fridge | Giấy ghi 4 tiếng, vậy có quá không?
+vi ask:freezer | Giấy ghi tủ đông là 24 tiếng, vậy có quá không?
+vi ask:out | Giới hạn là 28 ngày phải không?
+vi ask:heat | Giấy ghi phải dưới 86 độ F
+vi ask:boil | Giấy ghi 1 phút, vậy đủ chưa?
+vi ask:far | Giấy ghi 20 feet, vậy đủ xa chưa?
+vi sum:sodium | Tổng cộng là {mg} mg
+vi sum:sodium | Cộng lại là {mg} mg
+vi sum:drinks | Tổng cộng {ml} ml
+vi sum:drinks | Tất cả là {ml} ml
+vi talk | Mẹ tôi {age} tuổi
+vi talk | Con trai tôi mới tròn {kid} tuổi tháng trước
+vi talk | Tiền gửi xe hết {price} đô
+vi talk | Tôi đi chợ hết {price} đô la
+vi talk | Tôi uống viên thuốc huyết áp {dose} mg
+vi talk | Sáng nào tôi cũng uống {dose} mg metoprolol
+vi talk | Tôi uống thuốc tim lúc {clock}
+vi talk | Tôi uống thuốc huyết áp mới được {few} ngày
+vi talk | Hôm nay tôi đi bộ {steps} bước
+vi talk | Ăn trưa xong tôi đi bộ {minutes} phút
+vi talk | Em gái tôi mang tới {few} túi đồ
+vi talk | Số của tôi là 555-0{tel}
+vi talk | Tối qua tôi ngủ {hours} tiếng
+vi talk | Tôi xem ti vi {minutes} phút
+vi talk | Huyết áp của tôi là {sys}/{dia}
+vi talk | Sáng nay mạch của tôi là {pulse}
+vi talk | Lịch hẹn của tôi là thứ sáu lúc {clock}
+vi talk | Tôi bị ho {few} ngày nay
+vi talk | Xe buýt số {bus} lại đến trễ
+vi talk | Nhà tôi có {few} người
+vi talk -far | Nhà thuốc cách đây {few} dặm
+vi talk | Tôi mua {few} kg khoai tây
+vi talk -boil | Tôi nấu cơm {minutes} phút
+vi talk | Chúng tôi sống ở đây {years} năm rồi
+vi talk | Hàng rào cao {few} feet
+vi talk | Tôi nói chuyện điện thoại {minutes} phút
+vi talk | Em họ tôi ở chơi {few} tuần
+vi talk | Chúng tôi ăn tối lúc {clock}
+vi talk | Tôi ở phòng {room}
+vi talk | Con chó nặng {pets} pound
+vi talk | Buổi sáng tôi uống {few} viên thuốc
+vi talk | Hôm nay tôi đi vệ sinh {few} lần
+vi talk | Tôi đã đo huyết áp {few} lần
+vi talk -heat | Sáng nay nhiệt độ cơ thể tôi là 36,6 độ C
+vi talk -drinks | Xe phải thay {few} lít dầu nhớt
+
+ru sodium | Сегодня я съела {mg} мг натрия
+ru sodium | В обеде было {mg1} мг натрия / В ужине было {mg2} мг натрия
+ru sodium | По этикеткам за сегодня {mg} миллиграммов натрия
+ru drinks | Сегодня я выпила {l} л воды
+ru drinks | Утром я выпила {ml1} мл воды / Вечером я выпила {ml2} мл сока
+ru drinks | За сегодня я выпила {ml} мл
+ru day | Я поправилась на {kg} кг со вчерашнего дня
+ru day | Вчера я весила {was} кг / Сегодня я вешу {is} кг
+ru day | Вес вырос на {lb} фунта за сутки
+ru week | За неделю я набрала {kgw} кг
+ru week | За 6 дней вес вырос на {lbw} фунтов
+ru fridge | Света нет уже {h} часов / Молоко из холодильника ещё можно пить?
+ru fridge | Свет отключили в {from}, а дали в {to} / Мясо из холодильника можно есть?
+ru fridge | Холодильник простоял без света {h} часов
+ru freezer | Морозилка без света уже {hf} часов
+ru freezer | Света не было {hf} часов / Продукты в морозилке ещё годятся?
+ru out | Инсулин лежит не в холодильнике уже {days} дней
+ru out | Инсулин лежит на столе {days} дней
+ru heat | Инсулин лежит в комнате, где {f} градусов по Фаренгейту
+ru heat | Инсулин нагрелся до {c} °C
+ru boil | Вода из-под крана кипела {boil}
+ru boil | Я кипятила воду из-под крана {boil} / Её можно пить?
+ru far | Генератор стоит в {ft} футах от окна
+ru far | Генератор стоит в {m} метрах от двери
+ru ask:sodium | Это больше 2000 мг?
+ru ask:sodium | В листке написано не больше 2000 мг в день, я превысила?
+ru ask:drinks | Это больше 2 литров?
+ru ask:drinks | Моя норма 2 литра в день, я превысила?
+ru ask:day | Это больше 3 фунтов за день?
+ru ask:week | Это больше 5 фунтов за неделю?
+ru ask:fridge | В листке написано 4 часа, это уже больше?
+ru ask:freezer | В листке для морозилки написано 24 часа, это уже больше?
+ru ask:out | Предел 28 дней, верно?
+ru ask:heat | В листке написано ниже 86 F
+ru ask:boil | В листке написано 1 минута, этого хватит?
+ru ask:far | В листке написано 20 футов, этого хватит?
+ru sum:sodium | Всего {mg} мг
+ru sum:sodium | Итого вышло {mg} мг
+ru sum:drinks | Всего {ml} мл
+ru sum:drinks | В сумме {ml} мл
+ru talk | Моей маме {age} лет
+ru talk | Сыну в прошлом месяце исполнилось {kid} лет
+ru talk | Парковка стоила {price} долларов
+ru talk | За продукты заплатили {price} рублей
+ru talk | Я пью таблетку {dose} мг от давления
+ru talk | Каждое утро принимаю {dose} мг метопролола
+ru talk | Таблетку от сердца я выпила в {clock}
+ru talk | Я уже {few} дней пью новые таблетки от давления
+ru talk | Сегодня я прошла {steps} шагов
+ru talk | После обеда гуляла {minutes} минут
+ru talk | Сестра принесла {few} пакетов с продуктами
+ru talk | Мой телефон 555-0{tel}
+ru talk | Ночью я спала {hours} часов
+ru talk | Смотрела передачу {minutes} минут
+ru talk | Давление было {sys}/{dia}
+ru talk | Пульс утром был {pulse}
+ru talk | Приём у врача в пятницу в {clock}
+ru talk | Я кашляю уже {few} дней
+ru talk | Автобус номер {bus} опять опоздал
+ru talk | Нас в доме {few} человек
+ru talk -far | До аптеки {few} километров
+ru talk | Я купила {few} кг картошки
+ru talk -boil | Рис варила {minutes} минут
+ru talk | Мы живём здесь {years} лет
+ru talk | Забор высотой {few} футов
+ru talk | Говорила по телефону {minutes} минут
+ru talk | Двоюродная сестра гостит у нас {few} недели
+ru talk | Ужинали в {clock}
+ru talk | Я в палате {room}
+ru talk | Собака весит {pets} фунтов
+ru talk | Утром я пью {few} таблетки
+ru talk | Сегодня ходила в туалет {few} раз
+ru talk | Давление мерила {few} раз
+ru talk -heat | Утром температура тела была 36,6
+ru talk -drinks | В машину залили {few} литра масла
