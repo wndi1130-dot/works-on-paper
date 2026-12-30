@@ -248,6 +248,7 @@ html { scrollbar-gutter: auto; } /* this page always scrolls */
   .thing[data-paper="storm_sheet"][data-place="side"], .thing[data-paper="take_home_sheet"][data-place="side"] { --tx: calc(100cqw - 4.6 * var(--in)); --ty: calc(100cqh - 1.15 * var(--in)); --turn: 1.4deg; }
 }
 @media (min-width: 1021px) and (max-width: 1240px) and (min-aspect-ratio: 1/1) {
+  .how { min-height: 2.9em; } /* here one of the sentences takes two lines, and the notes below stay where they are */
   .door { --note-size: clamp(128px, calc(2.2 * var(--in)), 150px); --gap: 2vw; }
   .beside { width: calc(var(--note-size) * 2 + 24px); }
   .letters { --sign: calc(.82 * var(--in)); }

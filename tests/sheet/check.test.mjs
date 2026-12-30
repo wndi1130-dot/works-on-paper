@@ -228,6 +228,6 @@ test("a zero that a helper filled in changes nothing", () => {
     assert.deepEqual(run(home, said, { what, amounts: [{ amount, unit }], was: 0, is: amount, unit }), run(home, said, { what, amounts: [{ amount, unit }] }), said);
   }
   // Two readings stay two readings, and a second number that is not the first is still refused.
-  assert.equal(verdict(run(home, "was 70 kg is 71.5 kg since yesterday", { what: "weight", was: 70, is: 71.5, unit: "kg", over: "since yesterday" })), "over 9");
+  for (const [more, want] of [[{}, "over 9"], [{ amounts: kg(71.5) }, "not-said"], [{ amounts: kg(70) }, "not-said"]]) assert.equal(verdict(run(home, "was 70 kg is 71.5 kg since yesterday", { what: "weight", ...more, was: 70, is: 71.5, unit: "kg", over: "since yesterday" })), want);
   assert.equal(verdict(run(home, "He gained 1.5 kg since yesterday.", { what: "weight", amounts: kg(1.5), was: 0, is: 2, unit: "kg", over: "yesterday" })), "need-amount");
 });

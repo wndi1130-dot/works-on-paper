@@ -36,6 +36,21 @@ test("a question sent in the first moment reads the sheet first and then runs it
   await close();
 });
 
+test("the notes stay where they are while the page comes in and reads", options, async () => {
+  for (const width of [1100, 1440]) {
+    const { page, close } = await visit(browser, { width, height: 900 });
+    await page.evaluateOnNewDocument(() => {
+      /** @type {Set<string>} */ const places = (/** @type {any} */ (globalThis).places = new Set());
+      const watch = () => { const b = document.querySelector("#ask .send")?.getBoundingClientRect(); if (b) places.add(`${Math.round(b.x)},${Math.round(b.y)}`); requestAnimationFrame(watch); };
+      watch();
+    });
+    await page.goto(here.url, { waitUntil: "load" });
+    await shows(page, "lens", 30000);
+    assert.equal((await page.evaluate(() => [.../** @type {any} */ (globalThis).places])).length, 1, "a press on Ask would miss otherwise");
+    await close();
+  }
+});
+
 test("a question sent while the name on the corner is still being read keeps its place", options, async () => {
   const { page, problems, close } = await visit(browser, { ...DESK, calm: true });
   await page.evaluateOnNewDocument(() => addEventListener("DOMContentLoaded", () => {

@@ -35,17 +35,18 @@ export const tongueOf = (question) => (question.startsWith("¿") ? "es" : "en");
 export const NAMES = { take_home_sheet: "the hospital sheet", storm_sheet: "the storm sheet", little_oven_pizza: "the pizza magnet" };
 
 /** What the door says to the visitor, one sentence at a time. */
+// Each fits on one line on a computer. A second line would push the notes down, and a press on them would miss.
 export const DOOR = {
-  first: "Drag the phone over the paper, or ask on a note.",
+  first: "Drag the phone, or ask on a note.",
   hold: "Hold the phone over the square.",
   reading: "Reading the square.",
   lens: "Drag it. The lines stay, the words change.",
   answered: "One printed line decided. It is marked.",
   covered: "Covered. No square, no agent.",
   refused: "It was read, and refused.",
-  folded: "The name is folded away. The helper lost it too.",
+  folded: "Folded. The helper lost the name too.",
   unfolded: "The corner is open again.",
-  card: "Another agent, another square, the same reader.",
+  card: "Another agent, and the same reader.",
 };
 
 /** On a real phone there is no phone to drag, only a strip of glass. @type {Record<string, string>} */
