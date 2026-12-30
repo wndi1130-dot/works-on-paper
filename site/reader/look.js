@@ -125,7 +125,9 @@ export async function cleared(ask, said, { what, given }) {
   const about = ABOUT[what];
   if (!about || !given) return false;
   const answer = await ask(CLEAR, `Number: ${given.amount} ${UNITS[given.unit] ?? given.unit}, ${about[0]}. Hold when: ${about[1]}.\nMessage: ${said.join(" // ")}\nSuspicious:`);
-  return /\bSAY\b/.test(answer) && !/\bHOLD\b/.test(answer);
+  // The message itself is quoted in the answer, and it may have these words in it. Only the last line decides, and any line that begins with HOLD stops it.
+  const lines = String(answer ?? "").split("\n").filter((l) => l.trim());
+  return /^\W*(?:Answer\W+)?SAY\W*$/.test(lines.at(-1) ?? "") && !lines.some((l) => /^\W*(?:answer\W+)?hold\b/i.test(l));
 }
 
 const UNITS = /** @type {Record<string, string>} */ ({ L: "liters", mL: "ml", F: "°F", C: "°C" });

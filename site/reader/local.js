@@ -73,7 +73,7 @@ export function settle(claimed, own, { refused, missing, agreed = false, dispute
   // The helper read something in the question that code could not.
   if (claimed) {
     const mine = refused.has(claimed.what) && !agreed ? doubted(claimed) : claimed;
-    return own?.word === "unsure" && own.what === claimed.what ? kept(own) : kept(mine);
+    return own?.word === "unsure" && own.what === claimed.what ? kept(mine === claimed ? own : doubted(own)) : kept(mine);
   }
   if (!own || !refused.size || apart) return own;
   return missing ? null : agreed ? own : doubted(own);
@@ -216,7 +216,7 @@ export function hearSheet(text, sheet, { now = new Date(), before = null } = {})
     if (result?.ok && (what === main || !main)) {
       const found = verdictOf({ ...result, because: (result.because && quote(result.because, said)) || undefined }, what);
       // Two things measured in one question: a broken line first, then the one that nobody can judge.
-      if (!verdict || (found.over && !verdict.over) || (found.word === "unsure" && !verdict.over && verdict.word !== "unsure")) verdict = found;
+      if (!verdict || (found.over && !verdict.over) || (found.word === "unsure" && !verdict.over && (verdict.word !== "unsure" || (verdict.held && !found.held)))) verdict = found;
       add(linesOf(found));
     } else {
       // Asked about a measure without giving one: the lines themselves are the answer.

@@ -3,8 +3,8 @@ import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { call, network, offline, sample, scripted, storm, takeHome, words } from "./page.mjs";
-import { answerAlone, hearSheet } from "../../site/reader/local.js";
-import { asksIt, kindOf, piecesOf, sayBack, secondLook } from "../../site/reader/look.js";
+import { answerAlone, hearSheet, settle } from "../../site/reader/local.js";
+import { asksIt, cleared, kindOf, piecesOf, sayBack, secondLook } from "../../site/reader/look.js";
 import { Models } from "../../site/reader/models.js";
 import { open } from "../../site/reader/open.js";
 import { AGAIN, LOOK, WEIGH } from "../../site/reader/openings.js";
@@ -273,3 +273,26 @@ test("a broken limit stays broken, and the helper's own count still objects", as
   const other = await sit(ODD, drank(1.2, { comes_to: { amount: 2.6, unit: "L" } }), reads("Answer: SAY"));
   assert.deepEqual([other.answer.verdict?.word, other.answer.verdict?.disputed], ["unsure", true]);
 });
+
+test("only a last line that says SAY is a yes, whatever the message itself says", async () => {
+  const v = /** @type {any} */ ({ what: "power-out", given: { amount: 2, unit: "hours" } }), says = (/** @type {string} */ said) => cleared(async () => said, ["I CANT SAY WHEN THE POWER WENT OUT, 2 HOURS"], v);
+  for (const yes of ["\"x\" is chatter.\nAnswer: SAY", "Answer: **SAY**", "SAY", "\"x\" is chatter.\n\nAnswer: SAY.\n"]) assert.equal(await says(yes), true, yes);
+  for (const no of ['"I CANT SAY WHEN" means that nobody knows.\nAnswer: Hold', '"I CANT SAY WHEN" means that', "Answer: Do not SAY", "Cannot SAY", "Answer: SAY\nAnswer: HOLD", "Answer: HOLD\nAnswer: SAY", "answer: hold", "say", "", "OK"]) assert.equal(await says(no), false, no);
+});
+
+test("what is open for another reason comes before a word that nobody knows", async () => {
+  const v = (/** @type {string} */ what, more = {}) => /** @type {any} */ ({ what, over: false, line: 8, word: "unsure", why: "number", unsure: [8], also: [], given: { amount: 1, unit: "L" }, limit: { amount: 2, unit: "L", span: null }, then: null, call: null, ...more }), held = { held: { word: "under", unsure: [], then: null } };
+  // The helper's second call for the same matter was turned down: no reading of words makes up for that.
+  assert.equal(settle(v("drinks", held), v("drinks", held), { refused: new Set(["drinks"]), missing: false })?.held, undefined);
+  assert.equal(settle(v("drinks", held), v("drinks"), { refused: new Set(), missing: false })?.held, undefined);
+  assert.ok(settle(v("drinks", held), v("drinks", held), { refused: new Set(), missing: false })?.held);
+  // Two matters in one message: the chips stay open, though the water is held by a word only.
+  const both = "I drank 1 liter of water and had 500 mg of sodium plus chips I didn't check, and my sister zorbled";
+  assert.notEqual(answerAlone(both, sheet, { now: now() })?.verdict?.held?.word, "under");
+  const check = (/** @type {string} */ what, /** @type {number} */ amount, /** @type {string} */ unit) => call("website_check_limit", { what, amounts: [{ amount, unit }] });
+  const { answer, events, seen } = await sit(both, [call("limit_watch", { request: "x" }), check("sodium", 500, "mg"), check("drinks", 1, "L"), words("[8]"), words("[8]")], reads("Answer: SAY"));
+  assert.equal(answer.verdict?.word, "unsure");
+  // What code would have said is nobody's business but its own.
+  assert.ok(!JSON.stringify([answer, events, seen]).includes('"held"') && !JSON.stringify(seen).includes('\\"held\\"'));
+});
+

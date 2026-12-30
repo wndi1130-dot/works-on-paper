@@ -214,6 +214,7 @@ export class Session extends EventTarget {
     const done = sheet ? this.#onSheet(run, spoken, ear) : this.#onCard(run, spoken, text ? answerFromCopies(text, copies) : null);
     if (calm(done.verdict)) done.verdict = await this.#twice(run, /** @type {Verdict} */ (done.verdict));
     else if (held(done.verdict)) done.verdict = await this.#words(run, /** @type {Verdict} */ (done.verdict));
+    if (done.verdict?.held) done.verdict = doubted(done.verdict);
     if (run.over) throw run.stop.signal.reason;
     // No second look came, so nobody has weighed what stands beside the number.
     if (sheet && done.verdict && !run.known.has(about(done.verdict))) done.counted = onlyCounted(text, sheet, done.verdict, { now: this.now(), before: run.said.length > 1 ? run.said[0] : null });
@@ -245,7 +246,7 @@ export class Session extends EventTarget {
     // What is counted of a glass of wine is not said, and it does not stand in the way of the salt that was counted beside it.
     const before = run.said.length > 1 ? run.said[0] : null, sayable = run.verdicts.length > 1 ? run.verdicts.filter((v) => !takenBack(v, run.text, sheet, this.now(), before)) : run.verdicts;
     // Of two matters the one that is open comes before the one that is not over.
-    const latest = [...new Map(sayable.map((v) => [v.what, v])).values()], claimed = run.verdicts.find((v) => v.over && !disputed.has(v.what)) ?? run.verdicts.findLast((v) => v.disputed) ?? latest.findLast((v) => v.word === "unsure") ?? sayable.at(-1) ?? run.verdicts.at(-1) ?? null, { refused } = run;
+    const latest = [...new Map(sayable.map((v) => [v.what, v])).values()], claimed = run.verdicts.find((v) => v.over && !disputed.has(v.what)) ?? run.verdicts.findLast((v) => v.disputed) ?? latest.findLast((v) => v.word === "unsure" && !v.held) ?? latest.findLast((v) => v.word === "unsure") ?? sayable.at(-1) ?? run.verdicts.at(-1) ?? null, { refused } = run;
     // Code listens too. What it hears for itself counts next to what the helper asked.
     // A call that was refused proves nothing, but the count that came with it may. When it is the very number that code compared, there was nothing else to read. On the other side of the limit it leaves the answer open, also when the helper asks again without it.
     const first = claimed?.over ? claimed : own?.over ? own : claimed ?? own, side = (/** @type {any} */ count) => (first ? sideOf(sheet, first.what, { ...first, passed: first.over }, count) : null);
@@ -401,7 +402,8 @@ export class Session extends EventTarget {
       const at = actor(trace);
       const receipts = await execute(plan, confirm, id);
       if (receipts?.[0] && !stop.aborted) this.#ran(run, plan[0].entry, plan[0].args, receipts[0], at, base);
-      return receipts;
+      // What code would have said without the words it does not know is for the reader, and not for a model.
+      return receipts?.map((/** @type {any} */ r) => { if (!r?.result?.held) return r; const { held: _, ...result } = r.result; return { ...r, result }; }) ?? receipts;
     };
     trace.addEventListener("event", (event) => { if (!stop.aborted) this.#traced(run, /** @type {CustomEvent} */ (event).detail, trace); });
     return engine;
@@ -502,7 +504,7 @@ export class Session extends EventTarget {
   /** @param {Run} run @param {Verdict} verdict @param {{ who: string, depth: number }} at */
   #verdict(run, verdict, at) {
     this.#step(run, "found", at, sayVerdict(verdict, this.lang), { line: verdict.line });
-    if (!run.over) this.dispatchEvent(new CustomEvent("verdict", { detail: verdict }));
+    if (!run.over) this.dispatchEvent(new CustomEvent("verdict", { detail: verdict.held ? doubted(verdict) : verdict }));
   }
 
   /** The runtime's own trace, for who asked whom. @param {Run} run @param {any} event @param {any} trace */
