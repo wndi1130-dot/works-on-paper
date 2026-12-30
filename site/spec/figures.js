@@ -125,6 +125,6 @@ export function questions(qa) {
     ...both(qa.small, "Small numbers that leave something out, and small numbers that do not", ["", "Caught", "Missed", "Answered", "Not answered"], (r) => [r.caught, r.missed, r.answered, r.open + r.falseAlarm], (sets) => [
       `A number can be small and still say nothing: \u201CI had a liter, the rest I couldn’t tell you.\u201D ${list(sets.map((s) => number(s.alone.gaps)))} new messages have such a number, and the screen must not call them \u201Cnot over\u201D. In ${list(sets.map((s) => number(s.alone.whole)))} others the number is all there is, and they deserve an answer.`,
       ...(sets.length > 1 ? ["After the first of these sets the model got one more question, just before the screen says \u201Cnot over\u201D: does a piece of what was typed speak against this number? The second set shows what that is worth."] : [])]),
-    el("p", { class: "aside" }, `Half of the last verdicts came within ${seconds(half)} seconds, nine in ten within ${seconds(most)}, with six questions at a time. No real person wrote these questions.`),
+    el("p", { class: "aside" }, `Half of the last verdicts came within ${seconds(half)} seconds, nine in ten within ${seconds(most)}, with four questions at a time. No real person wrote these questions.`),
   ];
 }

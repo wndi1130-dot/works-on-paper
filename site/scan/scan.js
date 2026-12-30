@@ -117,7 +117,7 @@ export async function flatten(source, code, geometry, { width = 1275 } = {}) {
   const corners = code.corners.map((p) => ({ x: p.x / scale, y: p.y / scale }));
   const { flat, quality, map } = await ask("flatten", { source: sent, code: { version: code.version, corners }, geometry: plain, width: Math.round(width) }, move);
   const canvas = newCanvas(flat.width, flat.height);
-  const pen = /** @type {CanvasRenderingContext2D | null} */ (canvas.getContext("2d"));
+  const pen = /** @type {CanvasRenderingContext2D | null} */ (canvas.getContext("2d", { willReadFrequently: true }));
   if (!pen) throw new ScanError("too-big", "The flat page is too big for this device.");
   pen.putImageData(new ImageData(flat.data, flat.width, flat.height), 0, 0);
   return { canvas, quality, map: scale === 1 ? map : map.map((/** @type {number} */ v, /** @type {number} */ i) => (i < 6 ? v * scale : v)) };

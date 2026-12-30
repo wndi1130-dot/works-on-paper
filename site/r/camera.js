@@ -78,7 +78,7 @@ export class CameraView {
   #freeze(frame) {
     const { size, scale, at } = this.toScreen(frame);
     const still = /** @type {HTMLCanvasElement} */ (el("canvas", { class: "still", "aria-hidden": "true", width: size.w, height: size.h }));
-    still.getContext("2d")?.drawImage(frame, 0, 0);
+    still.getContext("2d", { willReadFrequently: true })?.drawImage(frame, 0, 0);
     still.style.width = `${size.w * scale}px`;
     still.style.height = `${size.h * scale}px`;
     const { x, y } = at({ x: 0, y: 0 });
