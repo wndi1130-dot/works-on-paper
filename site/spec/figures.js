@@ -125,6 +125,7 @@ export function questions(qa) {
     ...both(qa.small, "Small numbers that leave something out, and small numbers that do not", ["", "Caught", "Missed", "Answered", "Not answered"], (r) => [r.caught, r.missed, r.answered, r.open + r.falseAlarm], (sets) => [
       `A number can be small and still say nothing: \u201CI had a liter, the rest I couldn’t tell you.\u201D ${list(sets.map((s) => number(s.alone.gaps)))} new messages have such a number, and the screen must not call them \u201Cnot over\u201D. In ${list(sets.map((s) => number(s.alone.whole)))} others the number is all there is, and they deserve an answer.`,
       ...(sets.length > 1 ? ["After the first of these sets the model got one more question, just before the screen says \u201Cnot over\u201D: does a piece of what was typed speak against this number? The second set shows what that is worth."] : [])]),
+    el("p", {}, `The scores are from ${qa.model}. This site now runs DeepSeek V4.1 Flash. We put the last 240 questions and the last 216 hard sentences to it again, and it never called a passed limit \u201Cnot over\u201D. That is a check and not a score: the questions were no longer new, and DeepSeek had written them.`),
     el("p", { class: "aside" }, `Half of the last verdicts came within ${seconds(half)} seconds, nine in ten within ${seconds(most)}, with four questions at a time. No real person wrote these questions.`),
   ];
 }

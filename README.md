@@ -86,6 +86,7 @@ The site has a button for each of these. You can also do all of them with a prin
 | Sheet in a slanted picture (45°, blur, noise), version 20 square | 100 of 100. One pass of an ordinary reader: 26 | `bench/scan/results.json` |
 | Fresh questions in six languages, written and labelled by other models, six sets of 240, each asked once | A broken limit was called "not over" 7 times in the first set, once in the second and never in the last four. The last set: 236 right lines, 97 of 144 right verdicts, 45 left open, 2 false alarms | `node bench/qa/rounds.mjs` |
 | Sentences written to fool a program, four sets of 216, each asked once | 3, 3, 0 and 0 broken limits called "not over" | `node bench/qa/rounds.mjs` |
+| The last 456 of these questions, put again to the model that the public site runs | 0 broken limits called "not over", 224 of 359 right verdicts. A check, not a score | `bench/qa/README.md` |
 | Everyday messages made by rule, in six languages, answered by code alone | 27,000. None of the broken limits was called "not over", there was no false alarm, and 366 were left open | `node bench/qa/known.mjs 750` |
 | Messages that code stopped at for their words alone, read once more by the model | 0 of 76 with something hidden got through, 152 of 232 harmless ones got an answer | `node bench/qa/words.mjs` |
 | Names of food and drink that change the number beside them ("두유 190ml" is one carton, not two) | 0 of 3,510 | `tests/sheet/names.test.mjs` |

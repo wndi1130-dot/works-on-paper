@@ -26,6 +26,16 @@ The first 360 were written by one model (DeepSeek V4.1 Flash) and answered blind
 
 One thing in the comparison has changed since `round6` and `hard4` were asked. For two questions in one message the helper often gave the same number twice (`amounts` 1.5, `was` 0, `is` 1.5), and the tool refused it for the zero that nobody had typed. Now it takes that as one number. The scores are from before this change.
 
+All the scores are from `gemini-3.5-flash-lite`. Since December 30 the public site runs DeepSeek V4.1 Flash (`deepseek-v4.1-flash-1214`, thinking off). `round6` and `hard4` were put to it once more, through the public site's own route. This is a check and not a score, because the sets had been seen, one thing in the code had changed (see above), and DeepSeek itself had written the questions.
+
+| Set | Model | Right line | Right verdict | Left open | False alarm | A broken limit called "not over" |
+| --- | --- | --- | --- | --- | --- | --- |
+| `round6` | gemini-3.5-flash-lite, asked once | 236 of 240 | 97 of 144 | 45 | 2 | 0 |
+| `round6` | DeepSeek V4.1 Flash, again | 234 of 240 | 97 of 144 | 45 | 2 | 0 |
+| `hard4` | DeepSeek V4.1 Flash, again | 216 of 216 | 127 of 215 | 84 | 4 | 0 |
+
+With DeepSeek half of the verdicts on `round6` came within 2.3 seconds and nine in ten within 3.7.
+
 An answer is right when it points at any line in `expect.lines` and, where `expect.over` is not null, reaches that verdict. `over: true` always means that the line is broken. No real person wrote these questions, and no real patient is in them.
 
 ## Running it
