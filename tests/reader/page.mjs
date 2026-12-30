@@ -14,12 +14,18 @@ const SITE = new URL("../../site/", import.meta.url).href;
 /** The file behind an address of the page. @param {string} address */
 const onSite = (address) => SITE + address.slice(ORIGIN.length + 1);
 // Bun has no registerHooks. Its plugins do the same, and with them these tests also run in the engine that Safari uses.
+// A plugin gives a path, and fileURLToPath leaves out what stands behind the question mark. It is put back here: actions.js reads there
+// which sheet it works for, and without it no printed agent gets a tool. A browser keeps it in import.meta.url.
 if (modules.registerHooks) modules.registerHooks({
   resolve(specifier, context, next) {
     return next(specifier.startsWith(`${ORIGIN}/`) ? onSite(specifier) : specifier, context);
   },
 });
-else /** @type {any} */ (globalThis).Bun.plugin({ name: "the page's own address", setup(/** @type {any} */ build) { build.onResolve({ filter: /^\/\/localhost:8787\//, namespace: "http" }, (/** @type {{ path: string }} */ { path }) => ({ path: fileURLToPath(onSite(`http:${path}`)) })); } });
+else {
+  /** @type {any} */ (globalThis).Bun.plugin({ name: "the page's own address", setup(/** @type {any} */ build) { build.onResolve({ filter: /^\/\/localhost:8787\//, namespace: "http" }, (/** @type {{ path: string }} */ { path }) => { const file = new URL(onSite(`http:${path}`)); return { path: fileURLToPath(file) + file.search }; }); } });
+  // node:test lets a test run as long as it needs, Bun ends it after five seconds. Some here wait on purpose for as long as a person would.
+  (await import(/** @type {any} */ ("bun:test"))).setDefaultTimeout(60_000);
+}
 globalThis.location = /** @type {any} */ ({ origin: ORIGIN, href: `${ORIGIN}/r/`, hostname: "localhost", protocol: "http:" });
 
 /** Everything that would have left the page. Tests read it to prove that nothing did. */

@@ -24,6 +24,7 @@ import { answer, answerFromCopies, doubted, hearSheet, linesOf, onlyCounted, set
 import { sayBack, secondLook } from "./look.js";
 import { checkSender, kindOf, plain } from "./open.js";
 import { readPointer } from "./pointer.js";
+import { hold, warmRules } from "./ready.js";
 import { isHello, takenBack, unsaid } from "./silent.js";
 import { phrase, sayGiven, sayVerdict } from "./steps.js";
 import { toolsFor } from "./tools.js";
@@ -55,6 +56,7 @@ const PATIENCE = { site: 45_000, own: 60_000, device: 90_000 };
 // How long a model may be silent when it is asked for no more than a line number or a tool. After that code answers by itself, and nobody looks at an empty screen.
 const SILENCE = { site: 12_000, own: 25_000, device: 60_000 };
 const HUSH = 4_000; // after so long without a word from the helpers, code says which limit it has found broken, and the helpers go on
+const MOMENT = 1_500; // how long ready() waits for the rules
 const LOOKING = 12_000, WAITING = 4_000; // the second look: how long it may take, and how long an answer that is ready waits for it
 
 /** Does it say that a limit is not passed? @param {Verdict | null | undefined} v */
@@ -136,11 +138,19 @@ export class Session extends EventTarget {
   }
 
   /** Load what the first question needs, so that it can come with the network off. */
-  async ready() {
+  async load() {
     await this.#house;
     await import(`${this.models.origin}/reader/actions.js?ink=${this.opened.digest}`);
-    // A browser compiles a pattern when it is first used, and hearing has hundreds. These two questions are nobody's: Latin letters first, then the others.
-    for (const text of ["2 kg since 9 am", "어제 2 kg"]) { await new Promise((later) => setTimeout(later)); hear(text); }
+  }
+
+  /** Use the rules once while nobody needs the page, so that the first question is quick (ready.js). A question need not wait for this: it stops it. */
+  async warm() { if (this.opened.sheet) await warmRules(this.opened.sheet, this.lang); }
+
+  /** Both, for somebody who can wait a moment. The rules may take longer than that; they go on by themselves. */
+  async ready() {
+    await this.load();
+    /** @type {any} */ let timer;
+    await Promise.race([this.warm(), new Promise((done) => { timer = setTimeout(done, MOMENT); })]).finally(() => clearTimeout(timer));
   }
 
   /** Stop the question that is being answered. Its ask() ends with an AbortError and its events stop at once. */
@@ -161,6 +171,12 @@ export class Session extends EventTarget {
    * @param {string} typed @returns {Promise<Answer>}
    */
   async ask(typed) {
+    const answered = hold();
+    try { return await this.#answer(typed); } finally { answered(); }
+  }
+
+  /** @param {string} typed @returns {Promise<Answer>} */
+  async #answer(typed) {
     this.stop();
     const { sheet, copies } = this.opened;
     const text = plain(String(typed), MOST_TYPED);

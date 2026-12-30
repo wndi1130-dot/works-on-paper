@@ -367,7 +367,8 @@ async function newSession(opened) {
     confirm: (/** @type {any} */ items, /** @type {any} */ { signal } = {}) => dialogs.askConfirm(items, { lang: now.lang, sheet: opened.sheet, signal }),
     dial: (/** @type {string} */ tel) => { location.href = `tel:${tel}`; },
   } });
-  await session.ready();
+  await session.load();
+  session.warm().catch(() => {}); // the first question is slower without it, and comes all the same
   return session;
 }
 
