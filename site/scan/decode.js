@@ -76,14 +76,15 @@ function same(a, b) {
 /**
  * All the looks, cheapest first, until there is something and nothing seen is left unread.
  * @param {import("./pixels.js").Gray} gray
- * @param {{ max?: number, budget?: number }} [options] budget: milliseconds after which no new look is started
+ * @param {{ max?: number, budget?: number }} [options] budget: milliseconds after which no new look is started. Without one, a picture gets 2.5 seconds once something was found, and 12 until then: a slow phone needs them, and a photograph does not come again
  * @returns {Promise<Code[]>}
  */
-export async function decode(gray, { max = 4, budget = 2500 } = {}) {
+export async function decode(gray, { max = 4, budget } = {}) {
   await load();
   const start = performance.now();
   /** @type {Code[]} */ const codes = [];
   /** @type {Point[][]} */ let failed = [];
+  const late = () => performance.now() - start > (budget ?? (codes.length ? 2500 : 12_000));
 
   /** @param {import("./pixels.js").Gray} picture @param {number} binarizer @param {(p: Point) => Point} back into source pixels */
   const attempt = async (picture, binarizer, back) => {
@@ -100,7 +101,7 @@ export async function decode(gray, { max = 4, budget = 2500 } = {}) {
     failed = failed.filter((f) => !codes.some((c) => same(f, c.corners)));
   };
   // A small code by itself may be the name on the corner of a sheet whose large square was missed. So it is not yet all there is.
-  const done = () => codes.length >= max || (failed.length === 0 && codes.some((c) => c.version >= LARGE)) || performance.now() - start > budget;
+  const done = () => codes.length >= max || (failed.length === 0 && codes.some((c) => c.version >= LARGE)) || late();
 
   await attempt(gray, LOCAL, (p) => p);
   const short = Math.min(gray.width, gray.height);
@@ -112,7 +113,7 @@ export async function decode(gray, { max = 4, budget = 2500 } = {}) {
   /** Grids tried in vain; the closer search finds most of them again. @type {{ flat: Point[], version: number }[]} */ const tried = [];
   // Small, slanted or creased: find the grid ourselves, read it square by square and hand over a clean drawing.
   for (const closer of [false, true]) if (!done()) for (const grid of findGrids(gray, closer)) {
-    if (performance.now() - start > budget || codes.length >= max) break;
+    if (late() || codes.length >= max) break;
     await regrid(grid, codes);
   }
   failed = failed.filter((f) => !codes.some((c) => same(f, c.corners)));

@@ -87,7 +87,7 @@ export async function warm(options) {
 /**
  * Find and read the QR codes in a picture, the largest first. No code: an empty list. Not a picture: a ScanError.
  * @param {Source} source
- * @param {{ max?: number, budget?: number }} [options] budget: milliseconds after which no new attempt starts
+ * @param {{ max?: number, budget?: number }} [options] budget: milliseconds after which no new attempt starts, as in decode.js
  * @returns {Promise<Code[]>} corners are top left, top right, bottom right, bottom left of the code itself, in source pixels
  */
 export async function readCodes(source, { max = 4, budget } = {}) {

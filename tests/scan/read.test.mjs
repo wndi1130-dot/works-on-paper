@@ -39,6 +39,14 @@ for (const [name, view] of Object.entries({
   assert.ok(offBy(one, truth) < 4, `corners off by ${offBy(one, truth)}`);
 });
 
+test("a slow phone looks at a photograph until it finds something, and at a frame of the camera no longer than it was told", async (t) => {
+  const { gray } = shoot(geo, page, { ...usual, tilt: 20, light: 0.85 }, 3), clock = performance.now.bind(performance);
+  assert.equal((await readCodes(rgba(gray), forever))[0]?.text, code.text);
+  let late = 0; t.mock.method(performance, "now", () => clock() + (late += 700)); // every look at the clock comes 0.7 seconds later
+  assert.equal((await readCodes(rgba(gray)))[0]?.text, code.text);
+  assert.equal((await readCodes(rgba(gray), { budget: 600 })).length, 0);
+});
+
 test("a coffee ring over the code", async () => {
   const { gray } = shoot(geo, stain(page, geo, 0.1, 4), { ...usual, tilt: 10 }, 4);
   assert.equal((await readCodes(rgba(gray), forever))[0]?.text, code.text);

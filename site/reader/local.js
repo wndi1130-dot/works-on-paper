@@ -210,7 +210,8 @@ export function hearSheet(text, sheet, { now = new Date(), before = null } = {})
     // With one thing clearly meant, a number is not compared with the others.
     if (result?.ok && (what === main || !main)) {
       const found = verdictOf({ ...result, because: (result.because && quote(result.because, said)) || undefined }, what);
-      if (!verdict || (found.over && !verdict.over)) verdict = found;
+      // Two things measured in one question: a broken line first, then the one that nobody can judge.
+      if (!verdict || (found.over && !verdict.over) || (found.word === "unsure" && !verdict.over && verdict.word !== "unsure")) verdict = found;
       add(linesOf(found));
     } else {
       // Asked about a measure without giving one: the lines themselves are the answer.

@@ -99,3 +99,17 @@ t not tomé 500 ml de agua y otra botella de jugo, 300 ml
 t open I drank 1.5 L of water, another bottle of water, 200 ml of tea
 t open I drank 1.5 L of water, another bottle of water, juice, 200 ml
 t open tomé 1,5 litros de agua, otra botella de agua, 200 ml de té
+
+a strength is no zero, and other drinks with alcohol in them
+t open He drank 355 ml of 5.0% beer
+t open He drank 150 ml of 12.0% wine
+t open 355 ml of 10% beer
+t open Tomó 150 ml de vino hoy
+t open Bebió 200 ml de vino ayer
+t open Tomó 355 ml de cerveza sin gluten
+t open Ông ấy uống bia 0,5 lít hôm nay
+t open 他喝了 330 ml 蘋果酒
+t not Tomó 355 ml de cerveza sin alcohol
+t not He drank 333 ml of water
+t not Tomó 333 ml de agua
+t not Ông ấy uống 333 ml nước

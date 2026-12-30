@@ -201,3 +201,33 @@ test("a question taken back before the engine is there is never put", async () =
   await answered(page, 200).catch(() => {});
   await close();
 });
+
+test("a sheet that is closed before the engine was fetched for it leaves no error behind", async () => {
+  const phone = await freshPage(browser, { size: "phone", lang: "en", at: EVENING }), { page, problems, close } = phone;
+  // What waits for a quiet moment is held back until the sheet is gone.
+  await page.evaluateOnNewDocument(() => { const held = /** @type {any[]} */ ([]); Object.assign(globalThis, { requestIdleCallback: (/** @type {any} */ work) => held.push(work), quietNow: () => held.splice(0).forEach((work) => work({ didTimeout: false, timeRemaining: () => 9 })) }); });
+  await page.goto(`${server.origin}/r/#${inks.going.text}`);
+  await page.waitForFunction(() => document.body.dataset.view === "sheet", { timeout: 36000 });
+  await pause(600);
+  await page.evaluate(() => /** @type {HTMLElement} */ ([...document.querySelectorAll("#view button.text-button")].at(-1)).click());
+  await page.waitForFunction(() => document.body.dataset.view === "empty");
+  await page.evaluate(() => /** @type {any} */ (globalThis).quietNow());
+  await pause(900);
+  assert.deepEqual(problems, []);
+  await close();
+});
+
+test("the settings open after the network was gone for a moment", async () => {
+  const { page, close } = await freshPage(browser, { size: "phone", lang: "en", at: EVENING });
+  let gone = true;
+  await page.setRequestInterception(true);
+  page.on("request", (request) => (gone && request.url().endsWith("/reader/models.js") ? request.abort("internetdisconnected") : request.continue()));
+  await page.goto(`${server.origin}/r/`);
+  await page.waitForSelector("#open-settings");
+  await page.click("#open-settings"); await pause(1500);
+  assert.equal(await page.$("dialog#settings[open]"), null);
+  gone = false;
+  await page.click("#open-settings");
+  await page.waitForSelector("dialog#settings[open]", { timeout: 9000 });
+  await close();
+});

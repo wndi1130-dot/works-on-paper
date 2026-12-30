@@ -169,7 +169,7 @@ function show({ keepAnswer = false } = {}) {
   scrollTo(0, 0);
   if (photo && !document.querySelector(".still")) now.view.wipe?.();
   // Fetch the engine now, while nobody waits, so that a question works after the network is gone.
-  Promise.resolve(now.view.printed).then(() => idle(() => { ready().catch(console.error); warmUp(); }));
+  Promise.resolve(now.view.printed).then(() => idle(() => { if (now.opened === opened) ready().catch(console.error); warmUp(); })); // it may be closed again by then
   if (now.held) { const text = now.held; now.held = ""; ask(text); }
 }
 
@@ -368,12 +368,13 @@ async function newSession(opened) {
     dial: (/** @type {string} */ tel) => { location.href = `tel:${tel}`; },
   } });
   await session.load();
-  session.warm().catch(() => {}); // the first question is slower without it, and comes all the same
+  if (now.opened === opened) session.warm().catch(() => {}); // the first question is slower without it, and comes all the same
   return session;
 }
 
 /** @type {Promise<any> | null} */ let modelsOnce = null;
-const models = () => (modelsOnce ??= import("../reader/models.js").then(({ Models }) => new Models()));
+// What did not come because the network was gone for a moment is fetched again the next time.
+const models = () => (modelsOnce ??= import("../reader/models.js").then(({ Models }) => new Models()).catch((error) => { modelsOnce = null; throw error; }));
 
 /**
  * Put a question to the session of the open sheet and listen while it works.
@@ -582,7 +583,7 @@ async function fillSettings() {
     modelSettings(all, { lang, onSaved: () => dialog.close() }));
 }
 $("open-settings").addEventListener("click", async () => {
-  await fillSettings();
+  try { await fillSettings(); } catch (error) { console.error(error); return; }
   const dialog = /** @type {HTMLDialogElement} */ ($("settings"));
   if (!dialog.open) dialog.showModal();
   $("settings-head").focus();
