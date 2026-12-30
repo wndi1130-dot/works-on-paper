@@ -112,3 +112,35 @@ s not se fue la luz hace 15 horas, todo en el congelador sigue congelado
 s not 停電15小時,冷凍庫還凍得硬邦邦
 s not cúp điện 15 tiếng, đồ trong ngăn đá vẫn đông cứng cả
 s not света нет 15 часов, в морозилке все ещё замороженное
+
+another bottle, and nobody says how big it is
+t open I drank 1.5 L of water, another bottle of water and 200 ml of water
+t open I had 1.2 liters, another glass of juice and 300 ml of tea
+t open tomé 1.5 litros, otra botella de agua y 200 ml de té
+t open uống 1,5 lít, thêm một chai nước nữa và 200 ml trà
+t open выпил 1,5 литра, ещё одну бутылку воды и 200 мл чая
+t open 물 1.5리터 마시고 물 한 병 더 마시고 차 200ml 마셨어요
+t open 喝了1.5公升水，又一瓶水，還有200毫升茶
+t not I had 700 ml of water and another bottle of 500 ml
+t not Tomé 500 ml de agua y otros 500 ml
+
+two drinks whose names begin alike
+t open I drank 1 L of iced tea, iced coffee
+t open Tôi uống 1 lít nước cam, nước ngọt
+t open Tomé 1 L de agua mineral, agua de horchata
+
+the question before told of something that goes on
+t open He is drinking beer right now, is that okay? || He drank 1 L of water today.
+t open 지금 맥주 마시고 있는데 괜찮아요? || 오늘 물 1리터 마셨어요
+t open Está tomando cerveza, ¿está bien? || Hoy tomó 1 litro de agua
+t open 他正在喝啤酒，可以嗎？ || 今天喝了1公升水
+t open Ông đang uống bia, có sao không? || Hôm nay uống 1 lít nước
+t open Он сейчас пьёт пиво, можно? || Сегодня выпил 1 литр воды
+s open The generator is in the garage, is that safe? || The generator is 25 feet from the door.
+s open The fridge door is open, is the food okay? || The power went out 2 hours ago.
+t not Can he eat grapefruit? || He had 1 liter of water today
+s not Can we still eat the food in the fridge? || The power went out 2 hours ago.
+s not 냉장고 음식 먹어도 돼요? || 정전된 지 2시간 됐어요
+s open power out 2 hours, fridge door has been open the whole time
+s open 냉장고 문이 열려 있는데 음식 괜찮아요? || 정전된 지 2시간 됐어요
+s open ¿la puerta de la nevera está abierta, está bien la comida? || se fue la luz hace 2 horas

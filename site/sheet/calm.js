@@ -165,7 +165,7 @@ food аджикаEиBыгейский_сырAйранEаAмериканоAпел
 // "Without soup it was 900 mg" is not here: the soup may well be on top of that.
 const END = "(?= ?(?:$|[.,;!?。！？、；|—–)]|(?:today|at all|hoy|hom nay|сегодня)(?![a-zа-я])|오늘))", listed = (/** @type {string} */ n, /** @type {string} */ or) => `(?:${n})(?:(?:${or}) ?(?:${n}))*`;
 const EN = listed("coffee|tea|beer|wine|soda|juice|milk|soup|broth|alcohol|pop|coke|snacks?|chips|bread|salad|dessert|water", ",? and| or|, or|,| nor"), KO = listed("커피|녹차|차|술|맥주|와인|소주|막걸리|주스|우유|국물?|찌개|음료수?|콜라|사이다|간식|라면", "나|이나|랑|이랑|하고|,|도"), ES = listed("cafe|te|cerveza|vino|jugo|refresco|leche|sopa|caldo|alcohol|soda|agua", " ni(?: de)?| y| o|,");
-const ZH = listed("咖啡|茶|啤酒|紅酒|白酒|酒|湯|果汁|飲料|汽水|牛奶|零食|宵夜", "也沒有?[喝吃]?|也不[喝吃]|和|跟|或|、|,"), VN = listed("ca phe|tra|bia ruou|ruou bia|bia|ruou|nuoc ngot|sua|nuoc canh|canh|sup|nuoc ep", ",?(?: khong)?| va| hay| hoac"), RU = listed("кофе|чай|чая|чаем|пиво|пива|вино|вина|алкоголь|алкоголя|сок|сока|соком|суп|супа|супом|молоко|молока|компот|компота", " и| или|,| ни");
+const ZH = listed("咖啡|茶|啤酒|紅酒|白酒|酒|湯|果汁|飲料|汽水|牛奶|零食|宵夜", "也沒有?[喝吃]?|也不[喝吃]|和|跟|或|、|,"), VN = listed("ca phe|tra|bia ruou|ruou bia|bia|ruou|nuoc ngot|sua|nuoc canh|canh|sup|nuoc ep", ",(?: khong)?| khong| va| hay| hoac"), RU = listed("кофе|чай|чая|чаем|пиво|пива|вино|вина|алкоголь|алкоголя|сок|сока|соком|суп|супа|супом|молоко|молока|компот|компота", " и| или|,| ни");
 const ASIDE = [
   `\\b(?:and |but )?no ${EN}${END}`, `(?:\\b(?:and|but) )?(?:\\b(?:i|she|he|we|they|mom|dad) )?\\b(?:do not|does not|did not|don'?t|doesn'?t|didn'?t) (?:drink|have|eat|touch) (?:any )?${EN}${END}`,
   `\\b(?:and |then )?(?:nothing|(?:i |she |he |we )?(?:didn'?t|did not|haven'?t|have not) (?:drink|have|eat|had|drunk|eaten) anything)(?: else| more)?(?: (?:after|since)(?: that| then)?)?${END}`,
@@ -357,8 +357,8 @@ export function uncalmAll(raw, f, what, marks, heard, aside = [], share = 0, sho
     if (w.pill.has(s)) return what === "acetaminophen" ? "never" : "calm";
     if (w.tend.has(s) && adds && medicine(i)) return "calm";
     if (w.only.has(s) && (reach(end, 1, 6) || reach(i, -1, 0))) return "calm";
-    if (adds && w.join.has(s) && first >= 0 && first < i && reach(end, 1, 10)) return "calm";
-    if (adds && w.top.has(s) && first >= 0 && ((first < i && reach(end, 1, 0)) || (all[i - 1]?.kind === "#" && i - 1 > first) || (all[i - 2]?.kind === "#" && i - 2 > first && all[i - 1].kind === "@"))) return "calm";
+    if (adds && w.join.has(s) && first >= 0 && first < i && reach(end, 1, /^(?:another|one_more)_/.test(s) ? 0 : 10)) return "calm";
+    if (adds && w.top.has(s) && first >= 0 && ((first < i && (all[end]?.kind === "#" || reach(end, 1, 0))) || (all[i - 1]?.kind === "#" && i - 1 > first) || (all[i - 2]?.kind === "#" && i - 2 > first && all[i - 1].kind === "@"))) return "calm";
     if (w.now.has(s)) return all.some((t) => t.kind === "@") ? "calm" : "never";
     if (w.lead.has(s) && (first < 0 || i < first)) return "calm";
     if (w.but.has(s) && (first < 0 || i < first)) return "calm";

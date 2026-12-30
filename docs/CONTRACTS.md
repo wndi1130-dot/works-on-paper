@@ -123,6 +123,10 @@ export function gapIn(f, raw, what, told, { hours, share })  // -> the typed wor
 export function allowedBy(f, at, end)            // -> true when an amount is only what a doctor or a sheet of paper allows
 // site/sheet/foods.js: the names of foods and drinks gaps.js looks for
 
+// site/sheet/calm.js, pure: the last step before "not over"
+export function uncalmAll(raw, f, what, marks, heard, aside, share)  // -> the words of the message that nobody knows, or that may change the amount, with their places. None: "not over" may stand
+export function stillOpen(raw, f, what, marks, heard, seen)          // -> { s, at, end } | null: words that are all known and still speak against this one number, such as minutes beside water that nobody says has boiled
+
 // site/sheet/ground.js, pure: the number is right, and it is not the one that counts
 export function groundGone(f, what, told, in_, clauses)  // -> [at, end] of the words that say so, or null: tap water poured into the boiled, a second scale, a power cut that nobody saw begin, a pen that others use too
 

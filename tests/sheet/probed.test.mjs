@@ -16,3 +16,11 @@ for (const [name, ...lines] of blocks) test(name, () => {
   });
   assert.deepEqual(wrong, []);
 });
+
+test("a long row of the same two words is read in no time", () => {
+  for (const [said, row] of [["1 L of water, khong ", "bia ruou "], ["uống 1 lít nước, không ", "bia rượu "], ["I had 1 liter, no ", "beer wine "], ["tomé 1 litro, no ", "cerveza vino "], ["выпил 1 литр, не ", "пиво вино "], ["물 1리터, ", "맥주 소주 "], ["喝了1公升,沒喝", "啤酒紅酒"]]) {
+    answerLocally(said + row, home, {}); // the patterns are made when they are first used
+    const at = performance.now(); answerLocally(said + row.repeat(60) + "x", home, {}); const ms = performance.now() - at;
+    assert.ok(ms < 1500, `${row}: ${Math.round(ms)} ms`);
+  }
+});

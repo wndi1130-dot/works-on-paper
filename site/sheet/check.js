@@ -272,11 +272,19 @@ export function checkLimit(sheet, args, context) {
   if (result.ok && !result.passed && result.word !== "unsure") {
     const line = limitsOf(sheet).find((l) => l.n === result.line && l.what === args.what);
     const share = line ? (turn(result.given.amount, result.given.unit, line.unit) ?? line.amount) / (line.amount || 1) : 1, said = onlyAsked(context.said, args.what, share);
-    if (!line || !withinOriginal(said, line, result.given) || uncalmWord(said, line.what, share) || stillWord({ ...context, said }, line, result.given)) return because({ ...result, word: "unsure", unsure: [...new Set([result.line, ...result.unsure])], why: "number", then: null }, line, { ...context, said }, share);
+    if (!line || !withinOriginal(said, line, result.given) || uncalmWord(said, line.what, share) || stillWord({ ...context, said }, line, result.given) || goneBefore(said, line, share)) return because({ ...result, word: "unsure", unsure: [...new Set([result.line, ...result.unsure])], why: "number", then: null }, line, { ...context, said }, share);
   }
   // An older rule left it open and quoted nothing.
   if (result.ok && result.word === "unsure" && result.why === "number") { const line = limitsOf(sheet).find((l) => l.n === result.line && l.what === args.what); return because(result, line, context, line ? (turn(result.given.amount, result.given.unit, line.unit) ?? line.amount) / (line.amount || 1) : 1); }
   return result.ok && result.word !== "unsure" && sideOf(sheet, args.what, result, args.comes_to) === "other" ? { ...result, passed: false, word: "unsure", unsure: [...new Set([result.line, ...result.unsure])], why: "number", disputed: true, then: null } : result;
+}
+
+/** "The fridge door is open, is the food okay?" and then "the power went out 2 hours ago": what the message before took away is still gone. Food and drink have their own rules for two messages.
+ * @param {string | string[]} said @param {Line} line @param {number} share */
+function goneBefore(said, line, share) {
+  if (!Array.isArray(said) || said.length < 2 || ["drinks", "sodium", "acetaminophen", "weight"].includes(line.what ?? "")) return "";
+  const { f, raw } = plain(said.slice(0, -1).join("; "));
+  return gapIn(f, raw, line.what ?? "", [], { hours: measures(line.unit) === "time" ? convert(line.amount, line.unit, "hours") ?? 0 : 0, share });
 }
 
 /** The same letters and digits in what was typed: "1.6 lít" is "1,6 lít" there. Null when they are not there, or are all of it. @param {string} typed @param {string} words */
@@ -284,7 +292,9 @@ function asTyped(typed, words) {
   const only = (/** @type {string} */ s) => s.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}\p{M}]+/gu, ""), wanted = only(words);
   let all = ""; /** @type {number[]} */ const from = [], /** @type {number[]} */ to = [];
   for (const { 0: piece, index } of typed.matchAll(/\P{M}\p{M}*/gsu)) { const same = only(piece); all += same; for (let i = 0; i < same.length; i++) { from.push(index); to.push(index + piece.length); } }
-  const at = wanted && wanted !== all ? all.indexOf(wanted) : -1;
+  const inWord = (/** @type {number} */ i, /** @type {number} */ j) => i > 0 && j < typed.length + 1 && /[a-zà-ỹа-яё0-9]/i.test(typed[i - 1] ?? "") && /[a-zà-ỹа-яё0-9]/i.test(typed[i] ?? "");
+  let at = wanted && wanted !== all ? all.indexOf(wanted) : -1;
+  for (; at >= 0; at = all.indexOf(wanted, at + 1)) if (!inWord(from[at], from[at]) && !inWord(to[at + wanted.length - 1], to[at + wanted.length - 1])) break;
   return at < 0 ? null : typed.slice(from[at], to[at + wanted.length - 1]);
 }
 
@@ -317,13 +327,16 @@ function because(result, line, context, share) {
 
 /** Something they had, or that happened, told inside a question: "is it ok that he drank some tea?". Folded text. */
 const HAS_HAD = /\b(?:had|has had|have had|drank|drunk|ate|eaten|took|taken|used|finished|got|went|was|were|been|gained|lost|left|again|more|too|also|another|same|both|rest)\b|[았었였했됐갔왔났렀겼졌셨]|드신|마신|먹은|더(?! ?필요)|(?<![어아여해워와줘려써])도 |또|다시|[了過过再又也還还]|\b(?:tom[eo]|bebi|bebio|comi|comio|(?:he|ha|hemos|han|habia) \w+(?:ado|ido|to|cho)|habia|otra|otro|mas|tambien|subi|subio|(?:da|moi) (?:uong|an)|(?:uong|an) them|roi|nua|cung|lai)\b|(?<![а-я])(?:вы?пил[аи]?|(?:съ|по)?ел[аи]?|был[аио]?|принял[аи]?|еще|тоже|снова|опять|набрал[аи]?|осталось)(?![а-я])/;
+/** Somebody has it in the hand: "he is drinking beer right now, is that okay?" Folded text. */
+const GOING_ON = /\b(?:is|are|am|he's|she's|i'm|they're) (?:still |now |already |just )?(?:drinking|having|eating|taking|sipping|holding)\b|(?:마시|드시|먹|잡수)(?:고|는) ?(?:있|계|중)|\b(?:esta|estan|estoy|estamos|anda) (?:tomando|bebiendo|comiendo)\b|(?:正在|在)[喝吃飲]|[喝吃]著|\bdang (?:uong|an|cam)\b|(?<![а-я])(?:пьет|пью|пьют|ест|едят)(?![а-я])(?= (?:сейчас|уже|пиво|вино|чай|кофе|суп))|(?<![а-я])сейчас (?:пьет|ест|пью)/;
 /** A question before this one that told no amount and nothing that was had: "Can he eat grapefruit?" and then "He had 1 liter of water". Where this message names its own matter and its own amount, only its words are weighed.
  * Near the limit a drink or a dish that is asked about may be one that was had: "How about the gatorade?".
  * @param {string | string[]} said @param {string} what @param {number} share how much of the limit was counted @returns {string | string[]} */
 function onlyAsked(said, what, share) {
   if (!Array.isArray(said) || said.length !== 2) return said;
   const before = original(said[0]), now = hear(said[1]);
-  return /[?？]\s*$/.test(said[0]) && !before.amounts.length && !HAS_HAD.test(before.f) && !(share >= 0.8 && [DRINKS, FOODS].some((re) => before.f.search(re) >= 0)) && now.topics.includes(what) && now.amounts.concat(/** @type {any} */ (now.spans)).some((a) => a.unit) ? said[1] : said;
+  const going = GOING_ON.test(before.f) || (!["drinks", "sodium", "weight", "acetaminophen"].includes(what) && hear(said[0]).topics.some((id) => now.topics.includes(id) || (what === "power-out" && ["fridge", "freezer", "food"].includes(id)) || (what === "insulin-warm" && ["insulin", "insulin-temp"].includes(id))));
+  return /[?？]\s*$/.test(said[0]) && !going && !before.amounts.length && !HAS_HAD.test(before.f) && !(share >= 0.8 && [DRINKS, FOODS].some((re) => before.f.search(re) >= 0)) && now.topics.includes(what) && now.amounts.concat(/** @type {any} */ (now.spans)).some((a) => a.unit) ? said[1] : said;
 }
 
 // The two counts share their rewrites. Neither can vouch for a number or a drink
