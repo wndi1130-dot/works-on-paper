@@ -82,3 +82,28 @@ test("390 pixels: a name of 80 letters, and letters twice as large", { timeout: 
     assert.equal(await sideways(page), 0);
   });
 }));
+
+// Which three notes there are depends on the hour. The widest came only at night, so the test above failed only after ten in the evening.
+test("320 pixels: the three notes stay in their row at every hour, in six languages, on both sheets", { timeout: 120000 }, () => seen(async ({ open }) => {
+  const { going, storm } = await pressAll();
+  const wide = await Promise.all([going, storm].map(async ({ text }) => {
+    const page = await open(`/r/#${text}`, NARROW);
+    await page.waitForFunction(() => document.body.dataset.view === "sheet" && document.querySelector("#notes button"));
+    return page.evaluate(async () => {
+      const Real = Date, /** @type {string[]} */ out = [], seen = new Set(), row = /** @type {Element} */ (document.querySelector("#notes")), root = document.documentElement;
+      for (const hour of [8, 13, 18, 23]) {
+        globalThis.Date = /** @type {any} */ (class extends Real { /** @param {any[]} a */ constructor(...a) { super(.../** @type {[]} */ (a)); if (!a.length) this.setHours(hour, 0, 0, 0); } });
+        for (const button of document.querySelectorAll("#languages button")) {
+          /** @type {HTMLElement} */ (button).click();
+          await new Promise((done) => setTimeout(done, 50));
+          seen.add(row.textContent);
+          if (row.scrollWidth > row.clientWidth || root.scrollWidth > root.clientWidth) out.push(`${root.lang}, ${hour} h: ${row.scrollWidth - row.clientWidth} px`);
+        }
+      }
+      globalThis.Date = Real;
+      return { out, kinds: seen.size };
+    });
+  }));
+  assert.deepEqual(wide.map((w) => w.out), [[], []]);
+  assert.ok(wide[0].kinds > 6, "the hour changes the notes of the hospital's sheet"); // else the hour was not heard
+}));

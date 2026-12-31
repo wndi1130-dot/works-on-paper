@@ -175,6 +175,7 @@ summary::-webkit-details-marker { display: none; }
 .asked { font-size: var(--t-21); line-height: 1.35; }
 .working { color: var(--fg-2); font-family: "Hyperlegible Paper Mono", "Noto Sans Paper", var(--mono); }
 @container reach (max-width: 20.5rem) { .ask :is(.field, .button) { padding-inline: .5rem; } } /* the narrowest phone: “Your question” has to fit in Russian */
+@container reach (max-width: 21.5rem) { .notes { gap: .35rem; } .notes button { padding-inline: .3rem; } } /* and three notes side by side, “Что принимать утром?” among them, which is there only at night */
 /* Large letters on a phone: the notes one under the other, and some of the sheet stays in sight above them. */
 @container reach (max-width: 18rem) {
   .notes { grid-template-columns: minmax(0, 1fr); max-height: 17dvh; overflow-y: auto; overscroll-behavior: contain; margin-inline: -4px; padding: 4px; }
