@@ -270,10 +270,13 @@ export class Session extends EventTarget {
       this.#step(run, "ran", { who: this.opened.name, depth: 0 }, phrase("code", this.lang));
       if (!verdict) this.#step(run, "found", { who: this.opened.name, depth: 0 }, run.hello ? ui("askHint", this.lang) : none ? ui("notOnSheet", this.lang) : phrase("found", this.lang, { lines: all.join(", ") }), { line: all[0] });
     }
-    return unsaid(answer({
+    const done = unsaid(answer({
       by: spoken ? "agents" : "code", model: spoken?.kind ?? "none", verdict, lines: all, same: code?.same ?? [], about: spoken?.about ?? null, doses, none, partner: run.partner,
       need: verdict || silent ? null : run.need ?? (spoken ? null : code?.need ?? null), ...(run.hello && none && { hello: true }),
     }), run.text, sheet, whoToCall, this.now(), silent, before);
+    // An agent pointed at a line that would look like a yes, and it is not shown. The receipt says why.
+    if (done.silent && pointed.some((n) => !done.lines.includes(n))) this.#step(run, "found", { who: this.opened.name, depth: 0 }, done.about ? ui("nothingAbout", this.lang, { quote: done.about }) : ui("notOnSheet", this.lang), { line: done.lines[0] });
+    return done;
   }
 
   /** The helpers say nothing. A limit that code has found broken does not wait for them; anything else does. @param {Run} run @param {Verdict | null} own */

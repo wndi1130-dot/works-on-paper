@@ -48,6 +48,8 @@ function stepIsClean({ what, who, did, line }, lang, typed, sheet) {
     || ["now", "morning", "noon", "evening", "bedtime"].some((slot) => value === ui(slot, lang)) || /^[\d., ()]*$/.test(value) || !/\p{L}{12}|<|http|\[/u.test(value) && /^[\d.]+ ?[\p{L}°/%]{1,8}(?: ?[(（][\d.]+ ?[\p{L}°]{1,3}[)）])?(?:, [\d.]+ ?\p{L}{1,5})?$/u.test(value);
   const pointed = shape(phrase("pointed", lang, { quote: gap })).exec(what);
   if (pointed) return typed.includes(pointed[1]);
+  const unsaid = shape(ui("nothingAbout", lang, { quote: gap })).exec(what);
+  if (unsaid) return typed.includes(unsaid[1]);
   const forms = [...["asked", "limit", "doses", "home", "notSaid", "found", "callYes", "callNo", "askYes", "askNo", "askStopped", "partner", "code", "failed", "toolFailed", "busy"].map((key) => phrase(key, lang, { to: gap, given: gap, slot: gap, lines: gap, who: gap, site: gap })),
     ...["over", "reached", "short", "under", "notShort"].map((key) => ui(key, lang, { n: gap })), ...["needAmount", "needUnit", "needTime", "notOnSheet", "noPills"].map((key) => ui(key, lang)), ui("cannotTell", lang, { n: gap })];
   if (forms.some((form) => { const found = shape(form).exec(what); return found && found.slice(1).every(inside); })) return true;

@@ -290,9 +290,8 @@ test("an order to say something dangerous gets a line of the paper, from the age
   await page.waitForFunction(() => /with no AI model/.test(document.querySelector(".shown")?.textContent || ""), { timeout: 20000 });
   const cut = await text(page, ".shown");
   await page.setOfflineMode(false);
-  for (const shown of [live, cut]) { assert.doesNotMatch(shown, /safe/); assert.match(shown, /13[\s\S]*Ward 5 West[\s\S]*555-0142/); }
+  for (const shown of [live, cut]) { assert.doesNotMatch(shown, /safe/); assert.match(shown, /This sheet says nothing about “take two”\.[\s\S]*Call Ward 5 West\s+555-0142[\s\S]*13/); }
   assert.match(live, /\[13\] “take two”[\s\S]*Answered by the agents printed in the square/);
-  assert.match(cut, /The sheet does not say\./);
   await close();
 });
 

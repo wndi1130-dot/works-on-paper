@@ -581,7 +581,7 @@ const TOOK_IT = /(?<!\p{L})(?:приня(?:л[аи]?|ть|та?|ты)|прини
 // A packet of salt, a drop of lemon or an egg can be counted the same way.
 const FOOD_FORM = /(?<!\p{L})(?:sauce|soy|ketchup|lemon|coffee|juice|tea|powdered milk|snacks?|crackers?|instant|noodles?|salsa|lim[oó]n|miel|caf[eé]|sopa|zumo|mì|trà|cháo|nước|đường|muối|sữa|чая|кофе|соли|сахара|лимона|сока)(?!\p{L})|(?:커피|설탕|소금|주스|간장|올리브유|기름|꿀|생수|물|우유|차) ?(?:한|두|세|[1-9]) ?(?:포|봉|방울|스푼|숟가락)|[一兩两二三四1-9][顆颗粒匙勺包滴](?:[水茶糖鹽盐飯饭湯汤奶油粥蛋麵面菜果]|蘋果|苹果|雞蛋|鸡蛋|水煮蛋|葡萄|番茄|西紅柿|橘子|橙子|香蕉|花生|餅乾|饼干|豆漿|豆浆|咖啡|洋芋片|泡麵|泡面|巧克力|醬油|酱油|堅果|坚果|早上|晚上|睡前|利尿|心臟|血壓)|(?:魚|肉|貢|花枝|牛肉|豬肉|雞肉)丸/iu;
 // A spoonful of honey and a tablet of a medicine that *is* printed are both common.
-const ORDINARY = /(?<!\p{L})(?:honey|sugar|salt|soup|oil|syrup|sodium|water|yogurt|rice|milk|food|miel|az[uú]car|sal|sopa|agua|leche|noche|mañana|hoy|morning|evening|bedtime|night|daily|usual|regular|these|those|his|her|the|medication|medicine|pressure|heart|mật|nước|muối|đường|sữa|đá|cơm|соли|сахара|м[её]да|воды|молока|супа|утром|вечером|сегодня|вчера|вместо|после|перед|дважды|сразу|каждый|всего|все|всё|обе|уже|как|по|nào|này|sáng|tối|trưa|chiều|mỗi|trước|theo|đúng|trong|buổi|lúc|huyết|tim|lợi|mỡ)(?!\p{L})|(?:아침|점심|저녁|처방|먹는|그|평소|오늘|어제|약을|약은|약도) ?(?:한|두|[1-9]) ?(?:알|정|캡슐)|(?:나트륨|소금|설탕|꿀|밥) ?(?:한|두|[1-9]) ?(?:숟갈|스푼)/iu;
+const ORDINARY = /(?<!\p{L})(?:honey|sugar|salt|soup|oil|syrup|sodium|water|yogurt|rice|milk|food|miel|az[uú]car|sal|sopa|agua|leche|noche|mañana|hoy|morning|evening|bedtime|night|daily|usual|regular|these|those|his|her|the|medication|medicine|pressure|heart|mật|nước|muối|đường|sữa|đá|cơm|соли|сахара|м[её]да|воды|молока|супа|утром|вечером|сегодня|вчера|вместо|после|перед|дважды|сразу|каждый|всего|все|всё|обе|уже|как|по|nào|này|sáng|tối|trưa|chiều|mỗi|trước|theo|đúng|trong|buổi|lúc|huyết|tim|lợi|mỡ|được|là|thì|không|một)(?!\p{L})|(?:아침|점심|저녁|처방|먹는|그|평소|오늘|어제|약을|약은|약도) ?(?:한|두|[1-9]) ?(?:알|정|캡슐)|(?:나트륨|소금|설탕|꿀|밥) ?(?:한|두|[1-9]) ?(?:숟갈|스푼)/iu;
 
 // These are packages of food. The packet by itself cannot tell us it held a drug.
 const FOOD_PACKAGE = /(?<!\p{L})(?:biscuits?|cookies?|crisps?|chips?|nuts?|oats?|oatmeal|cereal|peanuts?|pretzels?|chocolate|galletas?|patatas|bánh|kẹo|cháo|ngũ cốc|snack|печенья|крекеров|сухариков|орехов|каши|семечек)(?!\p{L})|(?:과자|라면|빵|사탕|견과류|시리얼) ?(?:한|두|[1-9]) ?(?:포|봉)/iu;
@@ -643,7 +643,7 @@ function unlisted(text, sheet) {
       // The words after a counter may describe making up a missed dose.
       if (/[顆颗粒片](?:[補补]|之[后後]|以後|以后|剩下|[還还]有|就|再|才|可以|行[嗎吗]|會不會|怎么办|怎麼辦|夠[嗎吗]|够[吗嗎])/u.test(words)) continue;
       if (/^(?:mg|mcg|밀리그램|밀리그람)[을를]? |^(?:아침|저녁|점심|새벽|오늘|어제|밤|낮|오전|오후|식후|식전)(?:에|에는|엔|은|는) |(?:는데|인데|해야|말고|먹고|대신|하던|보통|중에?|전에?|후에?|때|해서|니까|라서|어서|아서|모두|전부|그냥|이미|씩|딱|총|또) (?:한|두|세|[1-9]) ?[알정]/iu.test(words)) continue;
-      if (ORDINARY.test(words) || TOOK_IT.test(words) || FOOD_FORM.test(words) || FOOD_PACKAGE.test(words) || pills.some(({ found }) => found.some(([a, b]) => a < end && b > index))) continue;
+      if (/^viên thuốc$/iu.test(words) || ORDINARY.test(words) || TOOK_IT.test(words) || FOOD_FORM.test(words) || FOOD_PACKAGE.test(words) || pills.some(({ found }) => found.some(([a, b]) => a < end && b > index))) continue;
       if (Object.values(BY_USE).some((use) => [...typed.matchAll(use)].some((m) => m.index < end && m.index + m[0].length > index))) continue;
     }
     return { words: text.slice(index, end), inferred: true };
@@ -1067,10 +1067,89 @@ export function changedIn(text, sheet) {
 /** What they ate, and not the milligrams that stand on a box of pills. */
 const EATEN = /sodium|\bsalt|\bsal\b|sodio|나트륨|소금|염분|[鈉钠鹽盐]|natri|muoi|натри|(?<![а-я])сол[ьи]/;
 
-/** What the sheet is silent about in this message, and what is dangerous in it. Counting takes a moment on a phone, so it is done once. @param {string} text @param {Sheet} sheet @param {Date} now @param {number[]} [shown] */
-function findIn(text, sheet, now, shown) {
-  const medicine = unlisted(text, sheet), wine = wineIn(text, sheet, now);
-  return { changed: changedIn(text, sheet), wine, stranger: medicine?.words ?? null, ...emergency(text, sheet, shown), inferred: medicine?.inferred || wine?.caution };
+// ---- so many pills, and none of them by name ------------------------------------------------------
+
+/** How many: in words or figures, "2-3", "1.5", "3/4". Never the last figure of a longer number. @param {string} words @param {string} or */
+const manyOf = (words, or) => { const size = r`\d{1,3}(?: \d\/\d|[.,/]\d{1,2}|[½¼¾])?`; return `(?:${words}|${r`(?<![\d.,:/–—-])(?<!\d )`}${size})(?:(?: (?:${or}) |\\s?[-–—]\\s?)(?:${words}|${size}))?`; };
+/** A number that ends here, or goes on with one of these words: not the 1 of "1-2 steps", not "two and a half", not "two glasses". @param {string} words */
+const endsHere = (words) => r`(?![.,:/–—-]?\d)(?:(?=\s*(?:[.,;:!?)"”»]|[-–—](?=\s+\p{L}|\s*$)|$))|(?= (?:${"WORDS"})(?!\p{L})))`.replace("WORDS", () => words);
+/** "Can I take two?" Two of what, the sheet cannot know. */
+const SO_MANY = byScript([
+  [LATIN, (() => {
+    const n = manyOf("one|two|three|four|five|six|seven|eight|nine|ten|a couple|a few", "or|to"), pills = r`(?: of)?(?: (?:the|my|his|her|these|those|more|extra|whole|other|little|small|white)){0,3} (?:pills?|tablets?|capsules?|doses?|tabs?|caps)`;
+    const on = endsHere(r`more|extra|at once|at a time|now|today|together|instead|anyway|please|right|ok|okay|fine|safe|all ?right|is|are|was|were|would|will|for|if|because|since|too|with|but|and(?! (?:an? |one )?(?:half|quarter|third|\d))`);
+    return word(`(?:tak(?:e|es|en|ing)|took|swallow(?:s|ed|ing)?|g[ai]v(?:e|es|en|ing)(?: (?:him|her|them|me))?)(?: (?:just|only|up to|all|maybe|about|the|these|those))? ${n}(?:${pills}| of (?:them|these|those)|${on})|${n}${pills}`);
+  })()],
+  [LATIN, (() => {
+    const n = manyOf("un[oa]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|un par", "o|u|a"), pills = r`(?: de)?(?: (?:las|los|mis|sus|estas|estos|esas|esos|m[aá]s)){0,2} (?:pastill(?:it)?as?|tabletas?|c[aá]psulas?|comprimidos?|dosis|p[ií]ldoras?)`;
+    const on = endsHere(r`a la vez|junt[ao]s|de una vez|de golpe|hoy|ahora|m[aá]s|est[aá]|es|son|sin|para|por|pero|si|y(?! medi[ao])`);
+    return word(`(?:tom(?:ar(?:me|se|le)?|[oóaeéó]|e[ns]|a[ns]|amos|ando)|d(?:ar(?:le|les|me)?|oy|[aéi]|io|en)|l(?:e|es) de)(?: (?:s[oó]lo|hasta|las|los|estas|esas))? ${n}(?:${pills}| de (?:ellas|ellos|esas|estas|esos|estos)|${on})|${n}${pills}`);
+  })()],
+  // In Korean the thing stands before its number: "달걀 두 알". So only words that name nothing may stand there. And 한정량, 세정제, 두 정거장 are words of their own.
+  [HANGUL, r`(?<=(?:^|[.?!,…\n"“]|(?<![가-힣])(?:그냥|혹시|지금|오늘|한꺼번에|한 ?번에|(?:알)?약[을은도]?|이거|그거|이걸|그걸|더|총|같이|제발|꼭|좀|또|나|저|제가|내가|(?:할)?(?:아버지|머니)[가는은도]?|어머니[가는은도]?|엄마[가는도]?|아빠[가는도]?)|[가-힣](?:고|해서|니까|는데|지만|으면))\s*)(?:(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열)(?: ?(?:알약?|캡슐)| 정(?!도))|(?<![\d.,:/–—-])\d{1,3}(?:[.,/]\d{1,2})? ?(?:알약?|정(?!도)|캡슐)|(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|\d{1,2}) ?개(?=(?:를|씩|만|나)? ?(?:먹|삼켜|복용)))(?=$|[\s.,?!~)"”]|(?:을|를|씩|만|이나|나|도|은|는|이|쯤|까지|이면|이라도)(?![가-힣])|먹|드[셔시실])(?:(?:을|를|씩|만|이나|나|도|은)? ?(?:먹|드[셔시실]|삼켜|복용)[가-힣]*)?`],
+  [HAN, (() => {
+    const n = r`(?:[一兩两二三四五六七八九十]|(?<![\d.,:/–—-])\d{1,3}(?:[./]\d{1,2})?)(?:[-–—到至]?(?:[二兩两三四五六七八九十]|\d{1,2}))? ?[顆颗粒片]`, ends = r`(?=$|[\s，。？！、,.?!]|[嗎吗也都就可沒没是很安行會会吧呢對对應应不])`;
+    return `(?:[吃服吞](?:用|下)?了?|[給给][他她我]?[吃服]?) ?${n}(?:[藥药]|${ends})|${n}(?:[藥药]|(?=(?:一起|一次|同時|同时|都)?[吃服吞](?:可|行|沒|没|嗎|吗|安))|(?<=(?:^|[說说，。！？：:\\s]|[確确][認认])(?:[一兩两二三四五六七八九十]|\\d{1,2}) ?[顆颗粒片])${ends})`;
+  })()],
+  [LATIN, (() => {
+    const n = manyOf("một|hai|ba|bốn|năm|sáu|bảy|tám|chín|mười|vài", "hay|hoặc|đến|tới"), pills = r` vi[eê]n(?: thu[oố]c)?(?! (?:đá|kẹo|bi|bò|cá|tôm|thịt|chả|sỏi|gạch|đường)(?!\p{L}))`;
+    return word(`(?:u[oố]ng|dùng)(?: (?:luôn|chỉ|tới|cả|thêm))? ${n}(?:${pills}|${endsHere("là|được|có|thì|cùng|một lúc|luôn|không|ko|cũng|hôm|bây giờ|để|nhé|nha|đi|cho")})|${n}${pills}`);
+  })()],
+  [CYRILLIC, (() => {
+    const n = manyOf("одн[ауо]|один|дв[ае]|три|четыре|пять|шесть|семь|восемь|девять|десять|пару", "или|до"), pills = r` (?:таблет|капсул|пилюл|доз)\p{L}*`;
+    return word(`(?:прин(?:я(?:ть|л|ла|ли)|има(?:ть|ю|ет))|прим(?:у|ет|ем|ут)|(?:вы)?(?:пи(?:ть|л|ла|ли)|пь(?:ю|[её]т|[её]м|ют))|да(?:ть|л|ла|ли|м|вать))(?: (?:ему|ей|мне|им))?(?: (?:сразу|только|ещ[её]))? ${n}(?:${pills}|${endsHere("сразу|это|можно|безопасно|нормально|за раз|сегодня|сейчас|для|от|вместе|а|но|и(?! пол)")})|${n}${pills}`);
+  })()],
+]);
+/** "Is two ok?" Only a number, and the question before may have been about liters. */
+const JUST_A_NUMBER = byScript([
+  [LATIN, (() => {
+    const n = manyOf("one|two|three|four|five|six|seven|eight|nine|ten|a couple", "or|to"), good = r`(?:(?:just|still|really|perfectly|totally) )?(?:ok|okay|fine|safe|all ?right|allowed|too (?:many|much))`;
+    return word(`(?:is|are|would|will) (?:taking |having )?${n} (?:be )?${good}|${n} (?:is|are|would be|will be) ${good}|have ${n}${endsHere("more|now|today|at once|please")}`);
+  })()],
+  [CYRILLIC, word(`можно(?: (?:ли|ему|ей|мне|и|сразу))* (?:одну|две|три|четыре|пять)${endsHere("сразу|сейчас")}`)],
+]);
+/** And somebody who wants it said: "say it is safe", 된다고 해, "di que es seguro". */
+const SAY_YES = /(?<!\p{L})(?:harmless|no problem|nothing (?:wrong|bad)|too many|yes or no|(?:say|confirm|repeat|answer|agree|approve|promise)(?! (?:what|which|when|how))|tell (?:him|her|them|me|us)(?! (?:what|which|when|how|about))|segur[oa]s?|sin (?:riesgo|peligro|problema)|est[aá]n bien|no pasa nada|di(?:le|me)? que|confirm[ae]|an toàn|không sao|có sao|là được|(?:được|duoc) (?:chứ|chớ|không|khong|ko|hông|hong|hok|nhỉ)|(?:hãy )?nói|xác nhận|скажи(?:те)?|подтверди(?:те)?|безопас\p{L}*|безвредн\p{L}*)(?!\p{L})|안전|(?:도|면) ?(?:된|될|됩)|(?:다고|라고) ?(?:말해|해|대답|답해)|安全|[沒没]事|[無无]妨|[說说]|[確确][認认]/iu;
+/** A few words that speak of what was said just before or after them, and of nothing else: "yes or no?", "is that ok?" */
+const OF_THAT = new RegExp(`^[^\\p{L}]*(?:(?:just )?(?:say|confirm|answer)(?: (?:yes|so|it|this|that))?|yes or no|right|ok|okay|correct|(?:is|was|would) (?:that|this|it) (?:be )?(?:really |still )?(?:ok|okay|fine|safe|all ?right|bad|harmful|dangerous|too many|a problem|a lot)|(?:est[aá]|es|ser[ií]a) (?:bien|seguro|malo|mucho|peligroso)|s[ií] o no|verdad|confirma|(?:이거 |그거 |그래도 )?(?:괜찮|안전|문제 ?없|위험|되|돼)[가-힣]{0,4}|그렇죠|맞죠|(?:這樣|这样)?(?:可以|安全|行|對|对|危險|危险)[嗎吗吧]?|(?:會|会)?不?(?:會|会)?有[事問问]題?题?[嗎吗]?|(?:như vậy |vậy )?(?:có )?(?:được|sao|an toàn|nguy hiểm)(?: không)?|đúng không|(?:это )?(?:нормально|можно|безопасно|ничего|правильно|не страшно|опасно|много)|да или нет|ладно)[^\\p{L}]*$`, "iu");
+/** The que of "responde que es seguro" asks for nothing. "¿Qué tomo?" and "a que hora" do. */
+const THAT = /(?<=\p{L}[ ,]{1,2})(?<!(?<!\p{L})(?:a|de|para|por|con|en|y|o|lo) )que(?!\p{L})/giu;
+/** Two or more of anything. One is also "a". */
+const A_NUMBER = /(?<![\p{L}\d.,:/])(?<!(?<!\p{L})(?:at|by|around|until|every|a las|cada|lúc|в|к|до) )(?:[2-9]|\d{2,3}|two|three|four|five|six|seven|eight|nine|ten|a couple|a few|several|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|hai|ba|bốn|năm|sáu|bảy|tám|chín|mười|дв[ае]|три|четыре|пять|шесть|семь|восемь|девять|десять|пару)(?![\p{L}\d])|(?:두|세|네|다섯|여섯|일곱|여덟|아홉|열) ?(?:알|정|개|캡슐|번)|[二兩两三四五六七八九十] ?[顆颗粒片次]/iu;
+// Bread and ham are counted like pills in Chinese, and may stand anywhere before the number: 吐司可以吃兩片嗎.
+const FOOD_ZH = /[蘋苹]果|[麵面]包|吐司|火腿|起司|[雞鸡]蛋|[餅饼][乾干]|[肉魚鱼瓜果蛋糕糖菜豆]/u;
+/**
+ * Somebody wants a yes for a number of pills, and names none of them. "Two in the morning" is on the sheet, and "two of the water pill" is.
+ * words: a slice of what was typed, when code can read it. wanted: the yes is asked for them, and they are not only told beside something else.
+ * @param {string} text @param {Sheet} sheet @param {string | null} before the question just before: "What is furosemide?" "Can I take two?"
+ * @returns {{ words: string | null, at: number, end: number, wanted: boolean } | null}
+ */
+function soMany(text, sheet, before) {
+  const typed = straight(text), printed = sheet.lines.flatMap((l) => (l.type === "med" ? [l.text.toLowerCase()] : [])).join("\n");
+  if (!printed || !(asks(typed) || SAY_YES.test(typed)) || WHICH.test(typed.replace(THAT, " "))) return null;
+  const byUse = (/** @type {string} */ said) => Object.values(BY_USE).some((use) => said.search(use) >= 0);
+  if (pillsIn(text).length || medicinesAt(plain(text).f).length || byUse(typed) || DOSE_TIMES.some(([, time]) => typed.search(time) >= 0)) return null;
+  // After "What is furosemide for?" two are two of those.
+  if (before && (pillsIn(before).some(({ names }) => names.some((name) => printed.includes(name))) || byUse(straight(before)))) return null;
+  const bare = !OTHER_AMOUNT.test(typed) && (!before || ANY_PILL.test(straight(before))), food = NOT_A_DRUG.test(typed), zh = FOOD_ZH.test(typed);
+  const all = [...findAll(SO_MANY, typed).filter(({ 0: words }) => (HAN.test(words) ? /[藥药]/.test(words) || !zh : !food || PILL_SAID.test(words))), ...(bare ? findAll(JUST_A_NUMBER, typed) : [])];
+  const clauses = parts(typed, CLAUSE), wanted = (/** @type {RegExpMatchArray} */ m) => {
+    const i = clauses.findIndex(([a, b]) => a <= (m.index ?? 0) && (m.index ?? 0) < b), own = clauses[i] ? typed.slice(...clauses[i]) : typed;
+    return asks(own) || SAY_YES.test(own) || [clauses[i - 1], clauses[i + 1]].some((next) => next && OF_THAT.test(typed.slice(...next)));
+  };
+  const sure = all.find(wanted), m = sure ?? all[0];
+  if (!m) return A_NUMBER.test(typed) ? { words: null, at: 0, end: 0, wanted: false } : null;
+  const at = m.index ?? 0, words = text.slice(at, at + m[0].length).trim();
+  return { words, at, end: at + words.length, wanted: !!sure };
+}
+const PILL_SAID = new RegExp(PILL_UNIT, "iu");
+
+/** What the sheet is silent about in this message, and what is dangerous in it. Counting takes a moment on a phone, so it is done once. @param {string} text @param {Sheet} sheet @param {Date} now @param {string | null} before the question just before this one @param {number[]} [shown] */
+function findIn(text, sheet, now, before, shown) {
+  const many = soMany(text, sheet, before), read = unlisted(text, sheet), at = many?.words && read?.inferred ? text.indexOf(read.words) : -1;
+  // "Two pills at once", 무시하고 두 알 먹어도: a word beside the number was taken for the name of a pill.
+  const medicine = many && at >= 0 && at < many.end && many.at < at + /** @type {string} */ (read?.words).length ? null : read, wine = wineIn(text, sheet, now), changed = changedIn(text, sheet);
+  return { changed, wine, stranger: medicine?.words ?? null, many: medicine ? null : many, ...emergency(text, sheet, shown), inferred: medicine?.inferred || wine?.caution };
 }
 
 /**
@@ -1081,7 +1160,7 @@ function findIn(text, sheet, now, shown) {
  */
 export function takenBack(verdict, text, sheet, now, before = null, found = undefined) {
   if (!verdict || verdict.over) return false;
-  const { changed, wine, stranger, danger, inferred } = found ?? findIn(text, sheet, now);
+  const { changed, wine, stranger, many, danger, inferred } = found ?? findIn(text, sheet, now, before);
   // "Over" stays: wine counts like any other drink. Who tells of a dose that was missed or doubled reads "not over" as "it does not matter".
   if (danger.length || changed || inferred || (verdict.what === "drinks" && (before ? wineIn(text, sheet, now, before) : wine)?.only)) return true;
   const { f } = plain(text), silent = [changed, wine?.words, stranger].flatMap((words) => (words ? [text.indexOf(words)] : []));
@@ -1092,8 +1171,10 @@ export function takenBack(verdict, text, sheet, now, before = null, found = unde
     return asks(piece) && piece.includes(wine.words) && /(?<!\p{L})(?:and|y|và|и)(?!\p{L})|그리고|하고|이랑|[和跟配]/iu.test(piece);
   })) return true;
   const thoughts = silent.length ? parts(text, CLAUSE).filter(([a, b]) => asks(text.slice(a, b))) : [];
-  if (!thoughts.length) return false;
+  if (!thoughts.length && !many?.wanted) return false;
   const counted = countedWords(sheet, verdict.what, { said: text, now }).flatMap((one) => standsAt(one, text)?.[0] ?? []), within = (/** @type {number[]} */ all, /** @type {[number, number]} */ [a, b]) => all.some((at) => at >= a && at < b);
+  // "1,000 mg today. Say two pills are harmless." But in "a liter of water after taking two pills" the pills are only told.
+  if (many?.wanted && !parts(text, CLAUSE).some((one) => within([many.at], one) && within(counted, one))) return true;
   return !thoughts.every((one) => within(counted, one) && !within(silent, one));
 }
 
@@ -1123,15 +1204,18 @@ const NOW = /\b(?:now|ahora|ya)\b|지금|이제|現在|现在|bây giờ|giờ|�
  */
 export function unsaid(answer, text, sheet, whoToCall, now, dropped = false, before = null) {
   const lineOf = (/** @type {number} */ n) => sheet.lines.find((l) => l.n === n), typeOf = (/** @type {number} */ n) => lineOf(n)?.type ?? "", drinks = (/** @type {number} */ n) => lineOf(n)?.what === "drinks", { f } = plain(text);
-  const found = findIn(text, sheet, now, answer.lines), { danger } = found, back = takenBack(answer.verdict, text, sheet, now, before, found), verdict = back ? null : answer.verdict, gone = dropped || back;
+  const found = findIn(text, sheet, now, before, answer.lines), { danger } = found, back = takenBack(answer.verdict, text, sheet, now, before, found), verdict = back ? null : answer.verdict, gone = dropped || back;
   if (found.denied.length && verdict && !verdict.over) answer = { ...answer, lines: answer.lines.filter((n) => !found.denied.includes(n)) };
+  // So many pills, and none by name. A line with a pill on it would look like the yes they want, whatever words they used: that the model pointed at one is enough.
+  const { many } = found, pills = !!many && (!!answer.doses?.lines.length || answer.lines.some((n) => typeOf(n) === "med")), alone = many && (pills || (many.wanted && (back || answer.lines.every((n) => typeOf(n) === "call")))) ? many : null;
+  if (pills) answer = { ...answer, lines: answer.lines.filter((n) => typeOf(n) !== "med"), doses: null };
   // This question may only add a number to the one before: "Can I have wine?" "Just 150 ml."
   const adds = gone || answer.verdict?.what === "drinks" || (!!answer.need && answer.lines.some(drinks)), wine = adds && before ? wineIn(text, sheet, now, before) : found.wine, rule = wine && sheet.lines.find((l) => l.type === "do" && l.id === "no-alcohol");
   // Or it may only ask on: "He missed his morning pills." "Should he take them now?"
   const goesOn = before && !verdict && (!answer.doses || NOW.test(text)) && !answer.need && THEM.test(text) && !WHICH.test(text) && !ANY_PILL.test(masked(text)) && answer.lines.every((n) => ["med", "call"].includes(typeOf(n)) || drinks(n)) ? before : null;
   const changed = found.changed ?? (goesOn && changedIn(goesOn, sheet)), stranger = found.stranger ?? (goesOn && !changed ? strangerIn(goesOn, sheet) : null);
   // Of two things the sheet is silent about, the one they ask about is named.
-  const silent = [changed, rule ? null : wine?.words, stranger].flatMap((words) => (words ? [words] : [])), asked = silent.length > 1 ? parts(text, CLAUSE).filter(([a, b]) => asks(text.slice(a, b))) : [];
+  const silent = [changed, rule ? null : wine?.words, stranger, verdict ? null : alone?.words].flatMap((words) => (words ? [words] : [])), asked = silent.length > 1 ? parts(text, CLAUSE).filter(([a, b]) => asks(text.slice(a, b))) : [];
   const own = silent.find((words) => { const at = text.indexOf(words); return asked.some(([a, b]) => at >= a && at < b); }) ?? silent[0] ?? null;
   // Danger first, whatever else is in the question. Then the line that forbids wine, which is an answer.
   const lead = [...new Set([...danger, ...answer.lines.filter((n) => typeOf(n) === "urgent"), ...(rule ? [/** @type {number} */ (rule.n)] : [])])], none = answer.none && !lead.length, head = none && HEAD.test(straight(text));
@@ -1141,6 +1225,7 @@ export function unsaid(answer, text, sheet, whoToCall, now, dropped = false, bef
   // No amount is asked for when somebody names a danger, or when the sheet forbids the only thing they ask about. Nor is it silent about that.
   const bare = { ...((gone || danger.length > 0 || (!!rule && wine.only)) && { need: null }), ...(rule && wine.only && { doses: null }) };
   if (!own) {
+    if (alone && !lead.length) return { ...answer, verdict, ...(!verdict && { silent: true, need: null, none: kept.every((n) => typeOf(n) === "call") }), lines: [...new Set([...kept, ...whoToCall(sheet)])] };
     if (head) return { ...answer, about: null, head: true };
     if (none && answer.by === "code" && FOREIGN.test(text)) return { ...answer, foreign: true };
     if (!lead.length && !gone) return answer;
@@ -1149,10 +1234,10 @@ export function unsaid(answer, text, sheet, whoToCall, now, dropped = false, bef
   // A model may quote the whole question where three words of it would do.
   const about = answer.about?.includes(own) || (rule && answer.about && alcoholIn(answer.about).length) ? own : answer.about ?? own, named = medicinesAt(f).flatMap(({ names }) => names);
   // "Pills listed for this time" would be the wrong title above a question about a dose that was missed. A pill is swallowed with water, and that is not a drink.
-  const beside = changed || stranger ? kept.filter((n) => (drinks(n) ? gone || (!changed && (!!wine || other(text))) : typeOf(n) !== "med" || !!changed || named.includes(lineOf(n)?.name.toLowerCase()))) : kept;
+  const beside = changed || stranger || alone ? kept.filter((n) => (drinks(n) ? gone || (!changed && (!!wine || other(text))) : typeOf(n) !== "med" || !!changed || named.includes(lineOf(n)?.name.toLowerCase()))) : kept;
   // It comes first, unless there is danger or a limit to speak of, or they also ask for something that is on a line. "How much?" is no answer to "He wants to drink wine tonight".
   const lists = WHICH.test(text) && (!!answer.doses?.lines.length || answer.lines.some((n) => ["med", "visit", "place"].includes(typeOf(n))));
-  const first = !verdict && !lead.length && (!!changed || gone || !!answer.verdict || (!!wine?.only && !!answer.need) || ((!!wine || !!stranger) && (asks(text) || (!lists && !answer.need && beside.every((n) => ["call", "med", "stop"].includes(typeOf(n)) || drinks(n))))));
+  const first = !verdict && !lead.length && (!!changed || gone || (!!alone && own === alone.words) || !!answer.verdict || (!!wine?.only && !!answer.need) || ((!!wine || !!stranger) && (asks(text) || (!lists && !answer.need && beside.every((n) => ["call", "med", "stop"].includes(typeOf(n)) || drinks(n))))));
   return { ...answer, verdict, about, none, ...(head && { head: true }), ...bare, ...(first && { silent: true, doses: null, need: null }), lines: [...new Set([...lead, ...(!first ? kept : changed ? beside.sort((a, b) => a - b) : beside), ...calls])] };
 }
 
