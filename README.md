@@ -12,8 +12,11 @@
 | Put any published agent on paper | https://works-on-paper.vercel.app/any/ |
 | How the square works | https://works-on-paper.vercel.app/spec/ |
 | The made-up hospital a sheet can ask | https://marrow-point-general.vercel.app |
+| The video, just under two minutes | https://youtu.be/N92bWiDgS4U |
 
 Made for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/). The town, the hospital, the people and the numbers are made up. This is not medical advice and not for real patients.
+
+The video shows recordings of the real site in a browser, made on December 30 with Gemini 3.5 Flash-Lite. Waiting for the network and the model is left out. In one scene the phone and the table around it are drawn. The narration was written for this entry and is spoken by a synthetic voice (Google Cloud Text-to-Speech).
 
 ## Why
 
@@ -71,7 +74,7 @@ The site has a button for each of these. You can also do all of them with a prin
 | Network address, manifest, exact name (§3.2) | What comes out of the ink is served to the unmodified runtime as a site of its own, `/ink/<digest>/` |
 | Site actions, validated, asked first (§3.1) | `doses_at` and `check_limit` read. `call_line` asks, then opens the phone |
 | Partner networks and consent (§3.2) | The sheet can ask the hospital's own site whether it is still current. A card comes first. "No" means that not one request is sent |
-| Default model and your own key (§4) | A free model run by the site, your own key, or the model in the browser, behind one address |
+| Default model and your own key (§4) | A free model run by the site, your own key, or the model in the browser. Your own key goes straight from your browser to the provider you choose and never to our server |
 | Private context by exception (§5) | The patient's name is in a second small square on a corner that folds away |
 | Observable execution (§5) | A receipt prints who asked whom, which tool ran and which line decided |
 | Calls from other sites (§3.2) | The two sheets are published networks too, and share their two reads with any site |
